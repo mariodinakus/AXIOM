@@ -11,3 +11,6 @@ No claim that any unsolved general conjecture is almost solved. Priority is a qu
 7. Biology/medicine: prioritize identifiability theorems under explicit assumptions. Abstract model results do not demonstrate clinical efficacy.
 
 Proof status: latest full successful CI was run #7 (65 theorem audit targets). Run #8 failed at the Mordell arithmetic reduction. This sprint fixes the reduction using a finite certificate and adds two draft Pascal lemmas; new CI pending.
+
+## Sprint 6 update
+CI #9 passed 81 audit targets. A335226 now has an exact NTT test through 1,000,000; no larger member than 22564 found, but an eventual inequality requires a quantitative analytic error bound, not computation alone. A343812 tested 50,000 values without collision. Erdős #7: 44 candidate periods remain through 100,000, down from 96; use exact residue-class covering solver on 3465 next. The stronger sieve groups mandatory pairwise coprime moduli into disjoint pairs/triples. EFX: small bundle certificate drafted; the existence of greedy allocation must still be formalized. Straus: prime-only hard-class reduction drafted. No general breakthrough or calibrated probability of resolution.

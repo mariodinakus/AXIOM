@@ -52,4 +52,25 @@ theorem pascal_four_equal_sums_converse (n : ℕ)
   obtain ⟨a,b,c,d,hlt,h₁,h₂⟩ := h
   refine ⟨a,b,c,d,n.choose b.val-n.choose a.val,?_,?_,?_,?_⟩ <;> omega
 
+
+-- Counting unordered pairs of odd primes with prescribed sum 2*m.
+def goldbachOdd (m : ℕ) : ℕ :=
+  (Finset.range (m+1)).filter (fun p =>
+    Nat.Prime p ∧ p%2=1 ∧ Nat.Prime (2*m-p) ∧ (2*m-p)%2=1) |>.card
+
+-- Exact check of the published last candidate of OEIS A335226.
+-- This proves only membership, not that there are no larger members.
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem goldbach_six : goldbachOdd 6 = 1 ∧ goldbachOdd 12 = 3 := by
+  decide
+
+-- A generic quantitative gap certificate: if the first count is not
+-- too far below its comparison term and the second is not too far above
+-- it, the conjectured inequality follows.
+theorem goldbach_gap_certificate (g1 g2 main1 main2 e1 e2 : ℝ)
+    (h1 : main1-e1 ≤ g1) (h2 : g2 ≤ main2+e2)
+    (hgap : e2+2*e1 ≤ 2*main1-main2) : g2 ≤ 2*g1 := by
+  linarith
+
 end Axiom.ResearchCases

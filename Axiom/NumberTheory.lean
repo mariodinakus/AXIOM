@@ -327,4 +327,27 @@ theorem straus_factor_certificate (n x y z d : ℚ)
   rw [hd] at hf
   nlinarith [hf]
 
+
+-- Positive multiples inherit solutions; it suffices to treat the primes
+-- in the six remaining Mordell classes.
+theorem straus_prime_mordell_equivalence :
+    ErdosStraus ↔ (∀ p : ℕ, Nat.Prime p → MordellClass p → Egyptian p) := by
+  constructor
+  · intro h p hp _
+    exact h p hp.two_le
+  · intro h n hn
+    obtain ⟨p,hp,hpn⟩ := Nat.exists_prime_and_dvd (show n ≠ 1 by omega)
+    obtain ⟨k,hk⟩ := hpn
+    have hkpos : 0 < k := by
+      by_contra hnpos
+      have hkzero : k = 0 := by omega
+      simp [hkzero] at hk
+      omega
+    have hep : Egyptian p := by
+      by_cases hr : MordellClass p
+      · exact h p hp hr
+      · exact straus_outside_mordell p hp.two_le hr
+    rw [hk]
+    exact straus_scale p k hkpos hep
+
 end Axiom

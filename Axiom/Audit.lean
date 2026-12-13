@@ -88,3 +88,7 @@ import Axiom.Medicine
 #print axioms Axiom.Medicine.two_channel_recovery
 #print axioms Axiom.ResearchCases.pascal_four_equal_sums
 #print axioms Axiom.ResearchCases.pascal_four_equal_sums_converse
+#print axioms Axiom.straus_prime_mordell_equivalence
+#print axioms Axiom.Economics.efx_small_bundle_certificate
+#print axioms Axiom.ResearchCases.goldbach_six
+#print axioms Axiom.ResearchCases.goldbach_gap_certificate

@@ -20,7 +20,7 @@
       "key": "Erdos7.erdos_7",
       "number": 7,
       "url": "https://www.erdosproblems.com/7",
-      "status": "density/mandatory-coprime-overlap exact sieve through 100000: 96 surviving candidate periods; all odd periods <3465 excluded; not Lean verified",
+      "status": "exact rational sieve: 49,955 exclusions, 44 survivors through 100000; 52 new exclusions by disjoint CRT pair/triple groups; smallest survivor 3465; not Lean certified",
       "evidence": "https://www.erdosproblems.com/7"
     },
     {
@@ -236,7 +236,8 @@
       "key": "A275460_is_integral",
       "id": "A275460",
       "url": "https://oeis.org/A275460",
-      "status": "candidate"
+      "status": "OEIS reports pre-existing integrality proof (Adamczewski abstract, Aug 2026 comment); exclude from discovery queue pending exact scope audit",
+      "evidence": "https://oeis.org/A275460"
     },
     {
       "key": "A277223_conjecture",
@@ -312,7 +313,8 @@
       "key": "A335226_conjecture",
       "id": "A335226",
       "url": "https://oeis.org/A335226",
-      "status": "candidate"
+      "status": "exact NTT finite experiment: no m from 22565 through 1000000 satisfying inequality; last 22564 with counts 293,588; small m convention differs; no general proof",
+      "evidence": "https://oeis.org/A335226"
     },
     {
       "key": "A335624_conjecture_zero_iff",
@@ -337,7 +339,7 @@
       "key": "A343812_conjecture",
       "id": "A343812",
       "url": "https://oeis.org/A343812",
-      "status": "exact computation first 20000 terms distinct; general injectivity still open in our work",
+      "status": "exact C++ integer search: first 50000 values distinct; no general proof",
       "evidence": "https://oeis.org/A343812"
     },
     {

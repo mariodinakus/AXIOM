@@ -110,4 +110,23 @@ theorem debt_interval_robust (b r g s R G B : ℝ)
   apply debt_robust b r g s R G hb hg hr hG
   exact le_trans (mul_le_mul_of_nonneg_left hbB hspr) hs
 
+
+-- Certificate for allocations with only singleton and doubleton bundles.
+-- Each remaining singleton after removal must be no more valuable than
+-- the comparing agent's own bundle. Empty residual bundles are harmless.
+theorem efx_small_bundle_certificate {n m : ℕ}
+    (v : Fin n → Fin m → ℝ) (a : Fin m → Fin n)
+    (hv : ∀ i g, 0 ≤ v i g)
+    (hc : ∀ (i j : Fin n) (g : Fin m), a g = j →
+      (Finset.univ.filter (fun h => a h = j ∧ h ≠ g) = ∅) ∨
+      (∃ h : Fin m, Finset.univ.filter (fun t => a t = j ∧ t ≠ g) = {h} ∧
+        v i h ≤ bundleValue v a i i)) : EFX v a := by
+  intro i j g hg
+  rcases hc i j g hg with h | ⟨h,hh,hv'⟩
+  · rw [h,Finset.sum_empty]
+    unfold bundleValue
+    exact Finset.sum_nonneg (fun t _ => hv i t)
+  · rw [hh,Finset.sum_singleton]
+    exact hv'
+
 end Axiom.Economics
