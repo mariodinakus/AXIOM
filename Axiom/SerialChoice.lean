@@ -65,7 +65,7 @@ theorem serial_choice (v : Fin n → Fin m → ℝ) (r : Fin n)
           ext h
           by_cases hh : h=p
           · subst h
-            simp [b,hj.symm]
+            simp [b,Ne.symm hj]
           · simp [b,hh]
         rw [he]
         exact hcard j
@@ -93,7 +93,7 @@ theorem efx_one_extra (hn : 0 < n) (hm : m = n+1)
   let S := (Finset.univ : Finset (Fin n)).erase r
   have hs : (Finset.univ : Finset (Fin m)).card = S.card+2 := by
     simp [S,Finset.card_erase_of_mem]
-    <;> omega
+    omega
   obtain ⟨a,_,hcard,hdom⟩ := serial_choice v r S Finset.univ (Finset.notMem_erase _ _) hs
   refine ⟨a,efx_small_bundle_certificate v a hv ?_⟩
   intro i j g hg

@@ -6,4 +6,12 @@ import Axiom.Economics
 import Axiom.Biology
 import Axiom.Medicine
 import Axiom.ResearchCases
+import Axiom.FairDivision
+import Axiom.SerialChoice
+import Axiom.Runners
+import Axiom.IntegerCertificates
+import Axiom.FiniteSieve
+import Axiom.SunSquares
+import Axiom.QuantumCases
+import Axiom.ModelBounds
 import Axiom.Audit
