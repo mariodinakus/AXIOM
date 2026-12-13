@@ -100,4 +100,14 @@ theorem debt_buffer (b r g s δ : ℝ) (hg : 0 < 1+g)
   apply debt_nonincrease b r g s hg
   linarith
 
+
+-- A fiscal buffer which covers all rate intervals even with uncertain debt
+-- uses the upper debt bound only when the worst spread is nonnegative.
+theorem debt_interval_robust (b r g s R G B : ℝ)
+    (hb : 0 ≤ b) (hbB : b ≤ B) (hg : 0 < 1+g)
+    (hr : r ≤ R) (hG : G ≤ g) (hspr : 0 ≤ R-G)
+    (hs : (R-G)*B ≤ s) : debtNext b r g s ≤ b := by
+  apply debt_robust b r g s R G hb hg hr hG
+  exact le_trans (mul_le_mul_of_nonneg_left hbB hspr) hs
+
 end Axiom.Economics

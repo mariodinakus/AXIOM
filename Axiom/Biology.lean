@@ -61,4 +61,20 @@ theorem selection_complement (p w₁ w₂ : ℝ) (hd : p*w₁+(1-p)*w₂ ≠ 0) 
   field_simp
   <;> ring
 
+
+-- Exact one-step odds transformation under positive fitness and interior frequency.
+theorem selection_odds (p w₁ w₂ : ℝ) (hp : 0 < p) (hp1 : p < 1)
+    (hw₁ : 0 < w₁) (hw₂ : 0 < w₂) :
+    selection p w₁ w₂ / (1-selection p w₁ w₂) =
+      (p/(1-p))*(w₁/w₂) := by
+  have hden : 0 < p*w₁+(1-p)*w₂ :=
+    add_pos (mul_pos hp hw₁) (mul_pos (sub_pos.mpr hp1) hw₂)
+  rw [selection_complement p w₁ w₂ (ne_of_gt hden)]
+  unfold selection
+  have h₁ : 1-p ≠ 0 := ne_of_gt (sub_pos.mpr hp1)
+  have h₂ : w₂ ≠ 0 := ne_of_gt hw₂
+  have h₃ : p*w₁+(1-p)*w₂ ≠ 0 := ne_of_gt hden
+  field_simp
+  <;> ring
+
 end Axiom.Biology

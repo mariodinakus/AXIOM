@@ -60,4 +60,10 @@ theorem purity_three_lower (a b c : ℝ) (h : a+b+c=1) :
     1/3 ≤ a^2+b^2+c^2 := by
   nlinarith [sq_nonneg (a-b),sq_nonneg (a-c),sq_nonneg (b-c),congrArg (fun x : ℝ => x*x) h]
 
+
+-- Exact rank-one condition for a real symmetric 2x2 trace-one matrix.
+theorem rank_one_trace_one (a b c : ℝ) (ht : a+c=1) (hd : a*c=b^2) :
+    a^2+2*b^2+c^2=1 := by
+  nlinarith [congrArg (fun t : ℝ => t*t) ht]
+
 end Axiom

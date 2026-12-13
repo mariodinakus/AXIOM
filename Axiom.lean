@@ -5,4 +5,5 @@ import Axiom.Dynamics
 import Axiom.Economics
 import Axiom.Biology
 import Axiom.Medicine
+import Axiom.ResearchCases
 import Axiom.Audit

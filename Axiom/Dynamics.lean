@@ -76,4 +76,13 @@ theorem periodic_monotone_constant {α : Type*} (T : α → α)
   rw [← Function.iterate_succ_apply, hk] at h
   exact le_antisymm h (hS x)
 
+
+-- A bijection on a finite state space has periodic trajectories; this
+-- lemma isolates the exact recurrence condition needed by the no-go.
+theorem recurrence_forbids_strict_growth {α : Type*} (T : α → α)
+    (S : α → ℝ) (x : α) (k : ℕ) (hk : (T^[k+1]) x=x)
+    (hS : ∀ y, S y ≤ S (T y)) : ¬ S x < S (T x) := by
+  rw [periodic_monotone_constant T S hS x k hk]
+  exact lt_irrefl _
+
 end Axiom

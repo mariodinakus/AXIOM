@@ -1,3 +1,4 @@
+import Axiom.ResearchCases
 import Axiom.NumberTheory
 import Axiom.Graphs
 import Axiom.Quantum
@@ -71,3 +72,17 @@ import Axiom.Medicine
 #print axioms Axiom.Economics.debt_buffer
 #print axioms Axiom.Biology.selection_complement
 #print axioms Axiom.Medicine.two_channel_identifiable
+#print axioms Axiom.straus_three_mod_seven
+#print axioms Axiom.straus_five_mod_seven
+#print axioms Axiom.straus_six_mod_seven
+#print axioms Axiom.straus_multiple_seven
+#print axioms Axiom.straus_outside_mordell
+#print axioms Axiom.straus_mordell_equivalence
+#print axioms Axiom.straus_factor_certificate
+#print axioms Axiom.ResearchCases.cover_from_period
+#print axioms Axiom.ResearchCases.pascal_row19_three
+#print axioms Axiom.recurrence_forbids_strict_growth
+#print axioms Axiom.rank_one_trace_one
+#print axioms Axiom.Economics.debt_interval_robust
+#print axioms Axiom.Biology.selection_odds
+#print axioms Axiom.Medicine.two_channel_recovery

@@ -230,4 +230,83 @@ theorem cuboid_two_multiples_three (a b c x y z : ℕ)
       exact cuboid_pair_mod_three a c y ha hc hxz
     exact Or.inr (Or.inr ⟨hb,hc⟩)
 
+
+-- Additional classical identities for the Mordell reduction.
+theorem straus_three_mod_seven (k : ℕ) : Egyptian (7*k+3) := by
+  refine ⟨2*k+1, 2*(7*k+3), 2*(7*k+3)*(2*k+1), by positivity, by positivity, by positivity, ?_⟩
+  push_cast
+  have h₁ : 2*(k : ℚ)+1 ≠ 0 := by positivity
+  have h₂ : 7*(k : ℚ)+3 ≠ 0 := by positivity
+  field_simp
+  <;> ring
+
+theorem straus_five_mod_seven (k : ℕ) : Egyptian (7*k+5) := by
+  refine ⟨2*(k+1), 2*(7*k+5), (7*k+5)*(k+1), by positivity, by positivity, by positivity, ?_⟩
+  push_cast
+  have h₁ : (k : ℚ)+1 ≠ 0 := by positivity
+  have h₂ : 7*(k : ℚ)+5 ≠ 0 := by positivity
+  field_simp
+  <;> ring
+
+theorem straus_six_mod_seven (k : ℕ) : Egyptian (7*k+6) := by
+  refine ⟨2*k+2, 2*(7*k+6), (7*k+6)*(2*k+2), by positivity, by positivity, by positivity, ?_⟩
+  push_cast
+  have h₁ : 2*(k : ℚ)+2 ≠ 0 := by positivity
+  have h₂ : 7*(k : ℚ)+6 ≠ 0 := by positivity
+  field_simp
+  <;> ring
+
+theorem straus_multiple_seven (k : ℕ) (hk : 0 < k) : Egyptian (7*k) :=
+  straus_scale 7 k hk (straus_three_mod_four 1)
+
+def MordellClass (n : ℕ) : Prop :=
+  n%840=1 ∨ n%840=121 ∨ n%840=169 ∨ n%840=289 ∨ n%840=361 ∨ n%840=529
+
+theorem straus_outside_mordell (n : ℕ) (hn : 2 ≤ n) (hr : ¬ MordellClass n) :
+    Egyptian n := by
+  by_cases h0 : n%7=0
+  · have he : n=7*(n/7) := by omega
+    rw [he]
+    exact straus_multiple_seven _ (by omega)
+  by_cases h3 : n%7=3
+  · have he : n=7*(n/7)+3 := by omega
+    rw [he]
+    exact straus_three_mod_seven _
+  by_cases h5 : n%7=5
+  · have he : n=7*(n/7)+5 := by omega
+    rw [he]
+    exact straus_five_mod_seven _
+  by_cases h6 : n%7=6
+  · have he : n=7*(n/7)+6 := by omega
+    rw [he]
+    exact straus_six_mod_seven _
+  have h120 : n%840%120=n%120 := Nat.mod_mod_of_dvd _ (by decide)
+  have h7 : n%840%7=n%7 := Nat.mod_mod_of_dvd _ (by decide)
+  unfold MordellClass at hr
+  apply straus_outside_two_mod_120 n hn <;> omega
+
+theorem straus_mordell_equivalence :
+    ErdosStraus ↔ (∀ n : ℕ, 2 ≤ n → MordellClass n → Egyptian n) := by
+  constructor
+  · intro h n hn _
+    exact h n hn
+  · intro h n hn
+    by_cases hr : MordellClass n
+    · exact h n hn hr
+    · exact straus_outside_mordell n hn hr
+
+-- Explicit factor-pair certificate useful in searching the hard classes.
+-- Polynomial form avoids subtraction in natural arithmetic.
+theorem straus_factor_certificate (n x y z d : ℚ)
+    (hn : 0 < n) (hx : 0 < x) (hy : 0 < y) (hz : 0 < z)
+    (hd : d=4*x-n) (hf : d*y*z=n*x*(y+z)) :
+    4/n=1/x+1/y+1/z := by
+  have hn' := ne_of_gt hn
+  have hx' := ne_of_gt hx
+  have hy' := ne_of_gt hy
+  have hz' := ne_of_gt hz
+  field_simp
+  rw [hd] at hf
+  nlinarith [hf]
+
 end Axiom

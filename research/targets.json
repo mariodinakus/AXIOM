@@ -20,7 +20,8 @@
       "key": "Erdos7.erdos_7",
       "number": 7,
       "url": "https://www.erdosproblems.com/7",
-      "status": "candidate"
+      "status": "open in indexed primary catalog; finite period reduction drafted; odd common periods <=1000 excluded by density/CRT argument outside Lean",
+      "evidence": "https://www.erdosproblems.com/7"
     },
     {
       "key": "Erdos20.erdos_20",
@@ -325,7 +326,8 @@
       "key": "A341092_conjecture_2",
       "id": "A341092",
       "url": "https://oeis.org/A341092",
-      "status": "candidate"
+      "status": "candidate; formal no-four statement drafted; exact Python check rows 0..100 found none",
+      "evidence": "https://oeis.org/A341092"
     },
     {
       "key": "A343812_conjecture",

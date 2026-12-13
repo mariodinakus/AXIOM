@@ -76,4 +76,18 @@ theorem two_channel_identifiable (q r x y u v : ℝ) (hqr : q ≠ r)
   · exact (hqr (sub_eq_zero.mp h)).elim
   · constructor <;> linarith
 
+
+-- Explicit recovery formula from two known independent measurements.
+theorem two_channel_recovery (q r x y s t : ℝ) (hqr : q ≠ r)
+    (hs : x+y=s) (ht : q*x+r*y=t) :
+    x=(t-r*s)/(q-r) ∧ y=(q*s-t)/(q-r) := by
+  have hn : q-r ≠ 0 := sub_ne_zero.mpr hqr
+  constructor
+  · apply (eq_div_iff hn).2
+    rw [← hs, ← ht]
+    ring
+  · apply (eq_div_iff hn).2
+    rw [← hs, ← ht]
+    ring
+
 end Axiom.Medicine
