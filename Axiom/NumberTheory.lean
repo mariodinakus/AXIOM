@@ -157,7 +157,7 @@ theorem erdos_straus_iff_primes_one_mod_24 :
     rw [e]
     apply straus_scale _ _ hpos
     by_cases h24 : Nat.minFac n % 24 = 1
-    · exact h hp h24
+    · exact h _ hp h24
     · exact straus_not_one_mod_24 _ hp.two_le h24
 
 -- Lonely runner with the true circle metric (distance to nearest integer):
