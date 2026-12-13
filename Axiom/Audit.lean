@@ -86,3 +86,5 @@ import Axiom.Medicine
 #print axioms Axiom.Economics.debt_interval_robust
 #print axioms Axiom.Biology.selection_odds
 #print axioms Axiom.Medicine.two_channel_recovery
+#print axioms Axiom.ResearchCases.pascal_four_equal_sums
+#print axioms Axiom.ResearchCases.pascal_four_equal_sums_converse

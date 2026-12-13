@@ -20,7 +20,7 @@
       "key": "Erdos7.erdos_7",
       "number": 7,
       "url": "https://www.erdosproblems.com/7",
-      "status": "open in indexed primary catalog; finite period reduction drafted; odd common periods <=1000 excluded by density/CRT argument outside Lean",
+      "status": "density/mandatory-coprime-overlap exact sieve through 100000: 96 surviving candidate periods; all odd periods <3465 excluded; not Lean verified",
       "evidence": "https://www.erdosproblems.com/7"
     },
     {
@@ -157,7 +157,8 @@
       "key": "A224515_conjecture_existence",
       "id": "A224515",
       "url": "https://oeis.org/A224515",
-      "status": "candidate"
+      "status": "existence conjecture reported proved externally; exclude from discovery queue",
+      "evidence": "https://oeis.org/A224515"
     },
     {
       "key": "A230241_conjecture",
@@ -278,13 +279,15 @@
       "key": "A308403.conjecture_1_verified_up_to_10_pow_10",
       "id": "A308403",
       "url": "https://oeis.org/A308403",
-      "status": "candidate"
+      "status": "counterexample 4551086841 already reported in original OEIS; separate bounded verification and unbounded conjecture; no novelty",
+      "evidence": "https://oeis.org/A308403"
     },
     {
       "key": "A308403.conjecture_2_counterexample",
       "id": "A308403",
       "url": "https://oeis.org/A308403",
-      "status": "candidate"
+      "status": "counterexample 4551086841 already reported in original OEIS; separate bounded verification and unbounded conjecture; no novelty",
+      "evidence": "https://oeis.org/A308403"
     },
     {
       "key": "A309132_conjecture_carmichael",
@@ -302,7 +305,8 @@
       "key": "A317940_f_nonnegative",
       "id": "A317940",
       "url": "https://oeis.org/A317940",
-      "status": "candidate"
+      "status": "nonnegativity reported proved externally; exclude from discovery queue",
+      "evidence": "https://oeis.org/A317940"
     },
     {
       "key": "A335226_conjecture",
@@ -326,14 +330,15 @@
       "key": "A341092_conjecture_2",
       "id": "A341092",
       "url": "https://oeis.org/A341092",
-      "status": "candidate; formal no-four statement drafted; exact Python check rows 0..100 found none",
+      "status": "additional exact Python check rows 101–400 found none; two-way finite equal-sums reduction drafted",
       "evidence": "https://oeis.org/A341092"
     },
     {
       "key": "A343812_conjecture",
       "id": "A343812",
       "url": "https://oeis.org/A343812",
-      "status": "candidate"
+      "status": "exact computation first 20000 terms distinct; general injectivity still open in our work",
+      "evidence": "https://oeis.org/A343812"
     },
     {
       "key": "A344989_conjecture_heuristic_zero",

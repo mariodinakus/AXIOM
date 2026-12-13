@@ -1,0 +1,13 @@
+# AXIOM research priorities — 2026-12-13
+
+No claim that any unsolved general conjecture is almost solved. Priority is a qualitative assessment of a tractable next experiment, not probability.
+
+1. OEIS: triage exact statements and prior AI proofs. Prefer smaller independently testable statements and construct proof/counterexample certificates. A343812: 20,000 distinct values tested, no proof. A341092: test exact equal-sums criterion, not merely distinct indices. A224515 and A317940 have external reported proofs and are not discovery candidates.
+2. EFX: known small cases; extend the Lean development to m=n+1. Elementary proof strategy (not yet formalized): for n>=1, m=n+1, fix the order of n agents. The first n-1 each select a most valuable remaining good; the last receives the final two goods. Comparing with a singleton is harmless after removal because all valuations nonnegative. Every singleton holder values their chosen good at least as highly as each of the two remaining goods. The last agent comparing with itself cannot gain from removal. This is a known/simple special case, not general EFX.
+3. Erdős–Straus: verified baseline modulo 120, modulo 840 correction pending CI; hard classes may still be genuinely difficult. Search divisor-pair certificates, not residue-class percentages.
+4. Erdős #7: finite common-period exclusions; next target 3465 and other sieve survivors. For each L, all moduli are distinct divisors >1. Total coverage <=sum 1/d. If omission of modulus d makes this sum <1, d is mandatory. Any pair of mandatory coprime moduli overlaps in exactly 1/(ab) of a common period by CRT, so subtract that intersection. Bound alone is not a solution.
+5. Perfect Cuboid: parity and mod-three obstructions are classical, no contradiction.
+6. Quantum/physics: specify full operator models before claiming SIC/AME results; dimensional uniqueness remains conditional.
+7. Biology/medicine: prioritize identifiability theorems under explicit assumptions. Abstract model results do not demonstrate clinical efficacy.
+
+Proof status: latest full successful CI was run #7 (65 theorem audit targets). Run #8 failed at the Mordell arithmetic reduction. This sprint fixes the reduction using a finite certificate and adds two draft Pascal lemmas; new CI pending.

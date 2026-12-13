@@ -36,4 +36,20 @@ theorem pascal_row19_three :
     Nat.choose 19 4 < Nat.choose 19 6 ∧ Nat.choose 19 6 < Nat.choose 19 7 := by
   decide
 
+
+-- An exact algebraic test, removing the unbounded step variable.
+theorem pascal_four_equal_sums (n : ℕ) (h : PascalAP4 n) :
+    ∃ a b c d : Fin (n+1), n.choose a.val < n.choose b.val ∧
+      n.choose a.val + n.choose c.val = 2*n.choose b.val ∧
+      n.choose b.val + n.choose d.val = 2*n.choose c.val := by
+  obtain ⟨a,b,c,d,delta,hd,h₁,h₂,h₃⟩ := h
+  exact ⟨a,b,c,d,by omega,by omega,by omega⟩
+
+theorem pascal_four_equal_sums_converse (n : ℕ)
+    (h : ∃ a b c d : Fin (n+1), n.choose a.val < n.choose b.val ∧
+      n.choose a.val+n.choose c.val=2*n.choose b.val ∧
+      n.choose b.val+n.choose d.val=2*n.choose c.val) : PascalAP4 n := by
+  obtain ⟨a,b,c,d,hlt,h₁,h₂⟩ := h
+  refine ⟨a,b,c,d,n.choose b.val-n.choose a.val,?_,?_,?_,?_⟩ <;> omega
+
 end Axiom.ResearchCases

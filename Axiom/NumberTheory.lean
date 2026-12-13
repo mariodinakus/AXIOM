@@ -262,6 +262,8 @@ theorem straus_multiple_seven (k : ℕ) (hk : 0 < k) : Egyptian (7*k) :=
 def MordellClass (n : ℕ) : Prop :=
   n%840=1 ∨ n%840=121 ∨ n%840=169 ∨ n%840=289 ∨ n%840=361 ∨ n%840=529
 
+set_option maxRecDepth 10000 in
+set_option maxHeartbeats 0 in
 theorem straus_outside_mordell (n : ℕ) (hn : 2 ≤ n) (hr : ¬ MordellClass n) :
     Egyptian n := by
   by_cases h0 : n%7=0
@@ -283,7 +285,23 @@ theorem straus_outside_mordell (n : ℕ) (hn : 2 ≤ n) (hr : ¬ MordellClass n)
   have h120 : n%840%120=n%120 := Nat.mod_mod_of_dvd _ (by decide)
   have h7 : n%840%7=n%7 := Nat.mod_mod_of_dvd _ (by decide)
   unfold MordellClass at hr
-  apply straus_outside_two_mod_120 n hn <;> omega
+  have cert : ∀ r : Fin 840,
+      (r.val%120=1 ∨ r.val%120=49) →
+      r.val%7≠0 → r.val%7≠3 → r.val%7≠5 → r.val%7≠6 →
+      r.val=1 ∨ r.val=121 ∨ r.val=169 ∨ r.val=289 ∨ r.val=361 ∨ r.val=529 := by
+    decide
+  have hc : ¬ (n%120=1 ∨ n%120=49) := by
+    intro he
+    have he' : n%840%120=1 ∨ n%840%120=49 := by
+      rw [h120]
+      exact he
+    have hf := cert ⟨n%840, Nat.mod_lt _ (by decide)⟩ he'
+      (by change n%840%7 ≠ 0; rw [h7]; exact h0)
+      (by change n%840%7 ≠ 3; rw [h7]; exact h3)
+      (by change n%840%7 ≠ 5; rw [h7]; exact h5)
+      (by change n%840%7 ≠ 6; rw [h7]; exact h6)
+    exact hr hf
+  exact straus_outside_two_mod_120 n hn (fun h => hc (Or.inl h)) (fun h => hc (Or.inr h))
 
 theorem straus_mordell_equivalence :
     ErdosStraus ↔ (∀ n : ℕ, 2 ≤ n → MordellClass n → Egyptian n) := by
