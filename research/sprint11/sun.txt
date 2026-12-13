@@ -1,0 +1,6 @@
+M=17000000000 y_max=128 triples=1870241635 distinct=1672068605
+gap 8
+gap 24
+gap 40
+gap 344
+reduced=15937500000 residual=6797398 max_late_w=1566 represented=15937499996 gaps=4 unexpected=0

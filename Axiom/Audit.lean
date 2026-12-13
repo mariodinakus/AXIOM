@@ -1,3 +1,6 @@
+import Axiom.AppliedSteps
+import Axiom.SharedRanking
+import Axiom.SunRange
 import Axiom.SunTransfer
 import Axiom.SunPositive
 import Axiom.SerialChoice
@@ -171,3 +174,14 @@ import Axiom.Medicine
 #print axioms Axiom.ResearchCases.sun_transfer_C
 #print axioms Axiom.ResearchCases.sun_transfer
 #print axioms Axiom.ResearchCases.sun_window_rep
+#print axioms Axiom.ResearchCases.sun_gate_avoids
+#print axioms Axiom.ResearchCases.sun_choose_step
+#print axioms Axiom.ResearchCases.sun_integer_interval
+#print axioms Axiom.ResearchCases.sun_large_choice
+#print axioms Axiom.Economics.efx_one_outlier
+#print axioms Axiom.Economics.efx_two_agents
+#print axioms Axiom.lag_pair_bound
+#print axioms Axiom.neutral_path
+#print axioms Axiom.two_mode_determinant
+#print axioms Axiom.two_mode_identifiable
+#print axioms Axiom.two_mode_three_samples_fail

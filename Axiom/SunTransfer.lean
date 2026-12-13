@@ -11,13 +11,14 @@ def SunClass (n s : ℤ) : Prop :=
 set_option maxHeartbeats 1500000 in
 theorem sun_mod_three (a b c : ℤ) (hs : (2*a^2+b^2+c^2)%3 ≠ 2) :
     3 ∣ a+b ∨ 3 ∣ a-b ∨ 3 ∣ a+c ∨ 3 ∣ a-c := by
-  have sq (x : ℤ) : (x%3=0 ∧ x^2%3=0) ∨ (x%3≠0 ∧ x^2%3=1) := by
-    rw [pow_two,Int.mul_emod]
-    rcases (show x%3=0 ∨ x%3=1 ∨ x%3=2 by omega) with hx|hx|hx <;> rw [hx] <;> decide
+  have residue (x : ℤ) : x%3=0 ∨ x%3=1 ∨ x%3=2 := by omega
+  have sq (x : ℤ) : x^2%3 = ((x%3)*(x%3))%3 := by rw [pow_two,Int.mul_emod]
   have ha := sq a
   have hb := sq b
   have hc := sq c
-  omega
+  rcases residue a with ra|ra|ra <;> rcases residue b with rb|rb|rb <;>
+    rcases residue c with rc|rc|rc <;> rw [ra] at ha <;> rw [rb] at hb <;>
+    rw [rc] at hc <;> norm_num at ha hb hc <;> omega
 
 set_option maxHeartbeats 1500000 in
 theorem sun_transfer_B (n s u v r h : ℤ) (hn : u^2+v^2+r^2+h^2=n)
