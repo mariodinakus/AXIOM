@@ -1,3 +1,4 @@
+import Axiom.SunPositive
 import Axiom.SerialChoice
 import Axiom.QuantumCases
 import Axiom.SunSquares
@@ -155,3 +156,12 @@ import Axiom.Medicine
 #print axioms Axiom.Economics.serial_choice
 #print axioms Axiom.Economics.efx_one_extra
 #print axioms Axiom.Economics.efx_up_to_one_extra
+#print axioms Axiom.ResearchCases.sun_abs_bound
+#print axioms Axiom.ResearchCases.sun_yz_sign
+#print axioms Axiom.ResearchCases.sun_to_nat
+#print axioms Axiom.ResearchCases.sun_sign_25
+#print axioms Axiom.ResearchCases.sun_even_dot
+#print axioms Axiom.ResearchCases.sun_even_reflect
+#print axioms Axiom.ResearchCases.sun_sign_even
+#print axioms Axiom.ResearchCases.sun_scale_16
+#print axioms Axiom.ResearchCases.sun_reduced_16
