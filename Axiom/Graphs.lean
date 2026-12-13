@@ -21,7 +21,8 @@ theorem complete_four_cycle : PowerCycle (fun i j : Fin 4 => i ≠ j) := by
   refine ⟨2, by decide, fun i => i, fun _ _ h => h, ?_⟩
   intro i j h
   intro he
+  change i = j at he
   subst j
-  fin_cases i <;> simp at h
+  fin_cases i <;> norm_num at h
 
 end Axiom
