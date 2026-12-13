@@ -1,0 +1,542 @@
+{
+  "as_of": "2026-12-13",
+  "scope": "49 sequence records for 50 benchmark keys. The optional Formal Conjectures field records research declarations found at the corresponding integer-named path. Upstream tags and proof pointers are metadata. Missing files and open tags do not establish novelty. Several files cover other conjectures about the same sequence.",
+  "records": [
+    {
+      "id": "A007406",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A007/A007406.seq",
+      "blob": "b5d9b1058dce56d133e7d863d2050ccebca54e2f",
+      "formal_conjectures": {
+        "file": "https://github.com/google-deepmind/formal-conjectures/blob/f35ed296fa0afc69dbb1706cc6f8f0120698d24e/FormalConjectures/OEIS/7406.lean",
+        "blob": "65fa15e79890ed5a4a9bc7df2f47d3be83e6e8b1",
+        "research_declarations": [
+          {
+            "declaration": "conjecture",
+            "tag": "open"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A055487",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A055/A055487.seq",
+      "blob": "808431bd53a2a255d1a91022f2cfa27df53f8275",
+      "formal_conjectures": {
+        "file": "https://github.com/google-deepmind/formal-conjectures/blob/f35ed296fa0afc69dbb1706cc6f8f0120698d24e/FormalConjectures/OEIS/55487.lean",
+        "blob": "5d15530a626c1255a84a76cd2f14f85e99673edf",
+        "research_declarations": [
+          {
+            "declaration": "conjecture",
+            "tag": "open"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A070823",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A070/A070823.seq",
+      "blob": "cdf67773b51bc933b2a0f43ad32d390f739d0a5b",
+      "formal_conjectures": {
+        "file": "https://github.com/google-deepmind/formal-conjectures/blob/f35ed296fa0afc69dbb1706cc6f8f0120698d24e/FormalConjectures/OEIS/70823.lean",
+        "blob": "db52bf1e734c352fcec0053b6ff04dd3ecb9f58f",
+        "research_declarations": [
+          {
+            "declaration": "conjecture",
+            "tag": "solved",
+            "pointer": "https://github.com/KitaKen1/oeis-a070823-counterexample/blob/51399770e734616c6463be034e41f7469991d752/lean/OeisA70823CounterexampleFC.lean#L72-L81"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A084046",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A084/A084046.seq",
+      "blob": "8ded749b2e79927cfe740ec25d9e6ce9ea741be3",
+      "formal_conjectures": {
+        "file": "https://github.com/google-deepmind/formal-conjectures/blob/f35ed296fa0afc69dbb1706cc6f8f0120698d24e/FormalConjectures/OEIS/84046.lean",
+        "blob": "fa810affa6d8d200a1f577a256105947f6ea4a6a",
+        "research_declarations": [
+          {
+            "declaration": "conjecture",
+            "tag": "solved",
+            "pointer": "https://github.com/epoch-research/LeanOpenProblems-results/blob/f02efd9a8c5fc6a735d2a90c33e24f7278ce0ffc/runs/oeis-full-50usd-oai-jajpvieznaevpoyg/a084046_conjecture_0/Submission/Spec.lean#L17"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A091669",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A091/A091669.seq",
+      "blob": "d32ced52b8c34c6daff23b23c633668f32924911",
+      "formal_conjectures": {
+        "file": "https://github.com/google-deepmind/formal-conjectures/blob/f35ed296fa0afc69dbb1706cc6f8f0120698d24e/FormalConjectures/OEIS/91669.lean",
+        "blob": "5fb4008655d11ea7b6bfe6911669d1eedc3e5f8c",
+        "research_declarations": [
+          {
+            "declaration": "prime_and_primitive_root_of_dvd",
+            "tag": "solved",
+            "pointer": "https://github.com/mo271/formal-conjectures/blob/a32396489dcb8f86c3549b93aa358ac6a10a3a1f/FormalConjectures/OEIS/91669.wip.lean#L250"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A096535",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A096/A096535.seq",
+      "blob": "824166f993de79729ab0e3ae3b6ce859c02e2ba5",
+      "formal_conjectures": {
+        "file": "https://github.com/google-deepmind/formal-conjectures/blob/f35ed296fa0afc69dbb1706cc6f8f0120698d24e/FormalConjectures/OEIS/96535.lean",
+        "blob": "c712a1f07d156dd7ba4526ecd94bab6f2b1bee95",
+        "research_declarations": [
+          {
+            "declaration": "conjecture",
+            "tag": "open"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A117545",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A117/A117545.seq",
+      "blob": "b88ff57a212b77c47fcb0dbda2cdd2572007f272",
+      "formal_conjectures": {
+        "file": "https://github.com/google-deepmind/formal-conjectures/blob/f35ed296fa0afc69dbb1706cc6f8f0120698d24e/FormalConjectures/OEIS/117545.lean",
+        "blob": "711a134cc2f0ed80ca1282be51d117090da33563",
+        "research_declarations": [
+          {
+            "declaration": "conjecture",
+            "tag": "open"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A211420",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A211/A211420.seq",
+      "blob": "9de63f67235b3ce1dfb933d392381f157ccfa630",
+      "formal_conjectures": {
+        "file": "https://github.com/google-deepmind/formal-conjectures/blob/f35ed296fa0afc69dbb1706cc6f8f0120698d24e/FormalConjectures/OEIS/211420.lean",
+        "blob": "73c0f15607a57a1d45f394259287a90d4b745406",
+        "research_declarations": [
+          {
+            "declaration": "conjecture_1",
+            "tag": "solved",
+            "pointer": "https://github.com/anshM123/OEIS-A211420/blob/2bd4dbf1185a9fa8edc2cb9a61d471583d018d08/lean/DMSolutions/OEIS_A211420/Solution.lean#L25-L28"
+          },
+          {
+            "declaration": "conjecture_2",
+            "tag": "solved",
+            "pointer": "https://github.com/anshM123/OEIS-A211420/blob/2bd4dbf1185a9fa8edc2cb9a61d471583d018d08/lean/DMSolutions/OEIS_A211420/Solution.lean#L25-L28"
+          },
+          {
+            "declaration": "conjecture_3",
+            "tag": "solved",
+            "pointer": "https://github.com/anshM123/OEIS-A211420/blob/2bd4dbf1185a9fa8edc2cb9a61d471583d018d08/lean/DMSolutions/OEIS_A211420/Solution.lean#L25-L28"
+          },
+          {
+            "declaration": "conjecture_4",
+            "tag": "solved",
+            "pointer": "https://github.com/anshM123/OEIS-A211420/blob/2bd4dbf1185a9fa8edc2cb9a61d471583d018d08/lean/DMSolutions/OEIS_A211420/Solution.lean#L30-L33"
+          },
+          {
+            "declaration": "conjecture_5",
+            "tag": "solved",
+            "pointer": "https://github.com/anshM123/OEIS-A211420/blob/2bd4dbf1185a9fa8edc2cb9a61d471583d018d08/lean/DMSolutions/OEIS_A211420/Solution.lean#L35-L38"
+          },
+          {
+            "declaration": "conjecture_6",
+            "tag": "solved",
+            "pointer": "https://github.com/anshM123/OEIS-A211420/blob/2bd4dbf1185a9fa8edc2cb9a61d471583d018d08/lean/DMSolutions/OEIS_A211420/Solution.lean#L40-L43"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A224515",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A224/A224515.seq",
+      "blob": "570030ce684e4a41d6e18b6e4cb927d1619e167a",
+      "formal_conjectures": {
+        "file": "https://github.com/google-deepmind/formal-conjectures/blob/f35ed296fa0afc69dbb1706cc6f8f0120698d24e/FormalConjectures/OEIS/224515.lean",
+        "blob": "f54053336f8e4fbb90fadc8583d6d3439f6c4643",
+        "research_declarations": [
+          {
+            "declaration": "exists_xor_sq_eq",
+            "tag": "solved",
+            "pointer": "https://github.com/mo271/formal-conjectures/blob/a32396489dcb8f86c3549b93aa358ac6a10a3a1f/FormalConjectures/OEIS/224515.wip.lean#L268"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A230241",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A230/A230241.seq",
+      "blob": "3cb501bd76d08aa21820bf8b5b636b21607fe24b",
+      "formal_conjectures": {
+        "file": "https://github.com/google-deepmind/formal-conjectures/blob/f35ed296fa0afc69dbb1706cc6f8f0120698d24e/FormalConjectures/OEIS/230241.lean",
+        "blob": "327bb8392eda0facc1404f1bb04a42fa515bda38",
+        "research_declarations": [
+          {
+            "declaration": "conjecture",
+            "tag": "open"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A230507",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A230/A230507.seq",
+      "blob": "d089ac2e29d1d0e5e067af1114802060f1ffc00e",
+      "formal_conjectures": {
+        "file": "https://github.com/google-deepmind/formal-conjectures/blob/f35ed296fa0afc69dbb1706cc6f8f0120698d24e/FormalConjectures/OEIS/230507.lean",
+        "blob": "4afa39c9bf4bed820f597c1b73b7ca29f49dc7b6",
+        "research_declarations": [
+          {
+            "declaration": "conjecture_1",
+            "tag": "open"
+          },
+          {
+            "declaration": "conjecture_2",
+            "tag": "open"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A233544",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A233/A233544.seq",
+      "blob": "a0176c0c4555395df1031e5f543f3421d03c9e76",
+      "formal_conjectures": {
+        "file": "https://github.com/google-deepmind/formal-conjectures/blob/f35ed296fa0afc69dbb1706cc6f8f0120698d24e/FormalConjectures/OEIS/233544.lean",
+        "blob": "a852e7f452b58895eff684f2c76f032e4669309d",
+        "research_declarations": [
+          {
+            "declaration": "conjecture_1",
+            "tag": "open"
+          },
+          {
+            "declaration": "conjecture_2",
+            "tag": "open"
+          },
+          {
+            "declaration": "conjecture_3",
+            "tag": "open"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A233864",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A233/A233864.seq",
+      "blob": "558acaba7dafcdbee263ce0d6e3aff8b47cb0e6c",
+      "formal_conjectures": {
+        "file": "https://github.com/google-deepmind/formal-conjectures/blob/f35ed296fa0afc69dbb1706cc6f8f0120698d24e/FormalConjectures/OEIS/233864.lean",
+        "blob": "ffc03abf0d54ba126c45eed66862d9c3a4d5169e",
+        "research_declarations": [
+          {
+            "declaration": "conjecture_1",
+            "tag": "open"
+          },
+          {
+            "declaration": "conjecture_2",
+            "tag": "open"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A251758",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A251/A251758.seq",
+      "blob": "6a73c2bcb825c8d1bcbd7f248270b3c97425e51c",
+      "formal_conjectures": {
+        "file": "https://github.com/google-deepmind/formal-conjectures/blob/f35ed296fa0afc69dbb1706cc6f8f0120698d24e/FormalConjectures/OEIS/251758.lean",
+        "blob": "464aedace55c44140545a1562f54bfbc8d06ac65",
+        "research_declarations": [
+          {
+            "declaration": "conjecture",
+            "tag": "open"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A253187",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A253/A253187.seq",
+      "blob": "cc59d006a9cdc004cf171f9895b0e997edc8bcee",
+      "formal_conjectures": {
+        "file": "https://github.com/google-deepmind/formal-conjectures/blob/f35ed296fa0afc69dbb1706cc6f8f0120698d24e/FormalConjectures/OEIS/253187.lean",
+        "blob": "867b323a8910c100bb4e864454c8982a44ffd6f0",
+        "research_declarations": [
+          {
+            "declaration": "conjecture_1",
+            "tag": "open"
+          },
+          {
+            "declaration": "conjecture_2",
+            "tag": "open"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A262403",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A262/A262403.seq",
+      "blob": "3831dd9a2678cc711252676638a672f402b4ccb6",
+      "formal_conjectures": {
+        "file": "https://github.com/google-deepmind/formal-conjectures/blob/f35ed296fa0afc69dbb1706cc6f8f0120698d24e/FormalConjectures/OEIS/262403.lean",
+        "blob": "b4d752e43c04876c7f1d08953fdbe06a90ce205f",
+        "research_declarations": [
+          {
+            "declaration": "conjecture_1",
+            "tag": "open"
+          },
+          {
+            "declaration": "conjecture_2",
+            "tag": "open"
+          },
+          {
+            "declaration": "conjecture_3",
+            "tag": "open"
+          },
+          {
+            "declaration": "conjecture_4",
+            "tag": "open"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A262446",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A262/A262446.seq",
+      "blob": "760f3a15fa1029f9d392342d0eba0f59ea66eca4",
+      "formal_conjectures": {
+        "file": "https://github.com/google-deepmind/formal-conjectures/blob/f35ed296fa0afc69dbb1706cc6f8f0120698d24e/FormalConjectures/OEIS/262446.lean",
+        "blob": "d24586e10c37337ca334175b1900f2754e6665eb",
+        "research_declarations": [
+          {
+            "declaration": "conjecture_1",
+            "tag": "open"
+          },
+          {
+            "declaration": "conjecture_2",
+            "tag": "open"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A264025",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A264/A264025.seq",
+      "blob": "d187d63eabfc2d8088f855e9f8a4fbe01a5dd3b2"
+    },
+    {
+      "id": "A270966",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A270/A270966.seq",
+      "blob": "0b80508ae5146e6224eef78ffd47da14a6e40aaa"
+    },
+    {
+      "id": "A273021",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A273/A273021.seq",
+      "blob": "32b0a4eb278cb47f91c326710602905a4fccd00a"
+    },
+    {
+      "id": "A273110",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A273/A273110.seq",
+      "blob": "7bd1f9b93d8ae9e77d9218df3cc190b17e481e20"
+    },
+    {
+      "id": "A274274",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A274/A274274.seq",
+      "blob": "63b95b1fe6a2745140493a2e399b018f543d6b87"
+    },
+    {
+      "id": "A275298",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A275/A275298.seq",
+      "blob": "40a1b9e4df6679b6acd86e17a9c1766e250ab331"
+    },
+    {
+      "id": "A275460",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A275/A275460.seq",
+      "blob": "dfab6df7af25da2c03a1e7199d34b3b514286269"
+    },
+    {
+      "id": "A277223",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A277/A277223.seq",
+      "blob": "8b55efa7c46fd82b2ca7959b9655e2c8e5e7c463"
+    },
+    {
+      "id": "A279056",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A279/A279056.seq",
+      "blob": "3f008f81f9d4074bef7519d8e449882c950d21ac"
+    },
+    {
+      "id": "A281977",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A281/A281977.seq",
+      "blob": "c957f579206e3b5f1b06e2a6f9a48c3ef2727843"
+    },
+    {
+      "id": "A289827",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A289/A289827.seq",
+      "blob": "f8c63ce83d871abc89dd68ea039083ad7f214f31"
+    },
+    {
+      "id": "A301376",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A301/A301376.seq",
+      "blob": "0d8c9004d44b0e21a85e9f922dfef60e072067de"
+    },
+    {
+      "id": "A306439",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A306/A306439.seq",
+      "blob": "cac7738dcd22cf7fde44a640fa62034d8438ec00"
+    },
+    {
+      "id": "A306477",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A306/A306477.seq",
+      "blob": "e111fab3980090e8098346ffd79157ff153fc09a",
+      "formal_conjectures": {
+        "file": "https://github.com/google-deepmind/formal-conjectures/blob/f35ed296fa0afc69dbb1706cc6f8f0120698d24e/FormalConjectures/OEIS/306477.lean",
+        "blob": "1928267afb66b3075fec7917df035cd946a7aff0",
+        "research_declarations": [
+          {
+            "declaration": "conjecture",
+            "tag": "solved",
+            "pointer": "https://github.com/epoch-research/LeanOpenProblems-results/blob/fd09021e79869476ef83cda231312f1a2a89c8d7/runs/oeis-open-lite-fable51-wm0v421z5ygi8f6b/oeis_306477_conjecture_1/Submission/Spec.lean#L793"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A308403",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A308/A308403.seq",
+      "blob": "6f0ba5bc3861f768eca26896b076825f49191ede"
+    },
+    {
+      "id": "A309132",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A309/A309132.seq",
+      "blob": "0b78547c0d616464fd86c3c67f4ceff381e73b1a",
+      "formal_conjectures": {
+        "file": "https://github.com/google-deepmind/formal-conjectures/blob/f35ed296fa0afc69dbb1706cc6f8f0120698d24e/FormalConjectures/OEIS/309132.lean",
+        "blob": "8cb53c5fcd5bfe6739d9ca8f63419fd15cfa8da7",
+        "research_declarations": [
+          {
+            "declaration": "carmichael_iff_squarefree_a",
+            "tag": "solved",
+            "pointer": "https://github.com/mo271/formal-conjectures/blob/a32396489dcb8f86c3549b93aa358ac6a10a3a1f/FormalConjectures/OEIS/309132.wip.lean#L353"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A309391",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A309/A309391.seq",
+      "blob": "20341ff54c9dbde8d0ad5da4866fced22e7e7fe9"
+    },
+    {
+      "id": "A317940",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A317/A317940.seq",
+      "blob": "f785f3ccff6a17a2401f5b5fa69c0834a172bfb9",
+      "formal_conjectures": {
+        "file": "https://github.com/google-deepmind/formal-conjectures/blob/f35ed296fa0afc69dbb1706cc6f8f0120698d24e/FormalConjectures/OEIS/317940.lean",
+        "blob": "c96135f6af06493cb3139f12d2b1a4a32c13f591",
+        "research_declarations": [
+          {
+            "declaration": "f_nonnegative",
+            "tag": "solved",
+            "pointer": "https://domthedeveloper.github.io/crl/math/a317940/proof/A317940_verified.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A325046",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A325/A325046.seq",
+      "blob": "a40306f56d87c1a5a5294ee27abbe8ed8fede4ee",
+      "formal_conjectures": {
+        "file": "https://github.com/google-deepmind/formal-conjectures/blob/f35ed296fa0afc69dbb1706cc6f8f0120698d24e/FormalConjectures/OEIS/325046.lean",
+        "blob": "95832905368f60a31cea8337640f7a6bac1b99b5",
+        "research_declarations": [
+          {
+            "declaration": "odd_a_implies_pronic",
+            "tag": "solved",
+            "pointer": "https://github.com/mo271/formal-conjectures/blob/a32396489dcb8f86c3549b93aa358ac6a10a3a1f/FormalConjectures/OEIS/325046.wip.lean#L166"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A335226",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A335/A335226.seq",
+      "blob": "5c2b62eec6486a700582e2ffa49c28577d3f9de0"
+    },
+    {
+      "id": "A335624",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A335/A335624.seq",
+      "blob": "b95745cc686e234a715bec0fc403230ada9766f5"
+    },
+    {
+      "id": "A338238",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A338/A338238.seq",
+      "blob": "0b9971d7f76cf7fecef7ea014177e3dfc46358bd"
+    },
+    {
+      "id": "A341092",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A341/A341092.seq",
+      "blob": "47a551ec446cfc66cd0e9a64f4f7ec3f9770b54c"
+    },
+    {
+      "id": "A343812",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A343/A343812.seq",
+      "blob": "a040f7b063ab895987890f730267817bc89aaf15"
+    },
+    {
+      "id": "A344989",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A344/A344989.seq",
+      "blob": "059f1e610ced667e07f99d9deba96c3646184f9a"
+    },
+    {
+      "id": "A357565",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A357/A357565.seq",
+      "blob": "ad681819ec29c327ba11cabd5c3ef559123702a7"
+    },
+    {
+      "id": "A357674",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A357/A357674.seq",
+      "blob": "ecea2fa7f9fac3be39780eb0fbe628d5d8015aeb"
+    },
+    {
+      "id": "A361711",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A361/A361711.seq",
+      "blob": "1494010f61b7221117f82cc7ae5fb4c326ca8482"
+    },
+    {
+      "id": "A365179",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A365/A365179.seq",
+      "blob": "dbd7800a72c54b6f21856c6c4dbc14a7b41a7ae1"
+    },
+    {
+      "id": "A379240",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A379/A379240.seq",
+      "blob": "402fe7826541e541bd0ff51a3ece827f324803c0"
+    },
+    {
+      "id": "A381358",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A381/A381358.seq",
+      "blob": "1dd3fa98dbd0c01461b0c03f44e1c40d133403c5"
+    },
+    {
+      "id": "A382590",
+      "record": "https://github.com/oeis/oeisdata/blob/a127d46de33c653c365bc87c6eea87620fd4dba7/seq/A382/A382590.seq",
+      "blob": "98080719f42894bf509061e17ac7875f4c1a2ef5",
+      "formal_conjectures": {
+        "file": "https://github.com/google-deepmind/formal-conjectures/blob/f35ed296fa0afc69dbb1706cc6f8f0120698d24e/FormalConjectures/OEIS/382590.lean",
+        "blob": "48308c2479a29e397d1ba0e8d2c5c76de6dc007e",
+        "research_declarations": [
+          {
+            "declaration": "kthPrimeFactor_periodic",
+            "tag": "solved",
+            "pointer": "https://github.com/VictorLiwentao/lean-oeis-proofs/blob/0a23974e54b90afd1453ef02c27cf8f617bad940/LeanOeisProofs/NewFormalization/A382590.lean#L201"
+          }
+        ]
+      }
+    }
+  ]
+}

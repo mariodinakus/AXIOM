@@ -61,7 +61,7 @@ theorem pascal_gap (n k l r : ℕ) (hk : k < l) (hl : l ≤ n/2)
       _ = (n.choose (i+1)-n.choose i)*(i+1) := by
         have h := Nat.choose_succ_right_eq n i
         have he : n-i = (n+1-2*(i+1))+(i+1) := by omega
-        rw [he,Nat.mul_add] at h
+        rw [he,Nat.mul_add (n.choose i) _ _] at h
         rw [Nat.sub_mul]
         omega
       _ ≤ _ := Nat.mul_le_mul_left _ (by omega)
