@@ -45,4 +45,22 @@ theorem reporting_nonidentifiable :
   refine ⟨1/2,1/4,2,4,?_⟩
   norm_num [observed]
 
+
+-- An additional known nonzero reporting fraction restores injectivity
+-- in the simple multiplicative observation model.
+theorem reporting_identifiable_fixed (q x y : ℝ) (hq : q ≠ 0)
+    (h : observed q x = observed q y) : x = y := by
+  unfold observed at h
+  have hz : q*(x-y)=0 := by nlinarith
+  rcases mul_eq_zero.mp hz with h₀ | h₀
+  · exact (hq h₀).elim
+  · linarith
+
+-- In a simplified SIR update, incidence no larger than removals
+-- is exactly the condition for nonincrease in the infected compartment.
+theorem sir_infected_nonincrease (s i r f g : ℝ) :
+    (sirStep s i r f g).2.1 ≤ i ↔ f ≤ g := by
+  change i+f-g ≤ i ↔ f ≤ g
+  constructor <;> intro h <;> linarith
+
 end Axiom.Medicine

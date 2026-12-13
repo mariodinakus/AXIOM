@@ -40,4 +40,17 @@ theorem selection_strict (p w₁ w₂ : ℝ) (hp : 0 < p) (hp1 : p < 1)
     mul_pos (mul_pos hp (sub_pos.mpr hp1)) (sub_pos.mpr hw)
   nlinarith [h]
 
+
+-- A two-type frequency update stays in the probability interval.
+theorem selection_interval (p w₁ w₂ : ℝ) (hp : 0 ≤ p) (hp1 : p ≤ 1)
+    (hw₁ : 0 ≤ w₁) (hw₂ : 0 ≤ w₂)
+    (hden : 0 < p*w₁+(1-p)*w₂) :
+    0 ≤ selection p w₁ w₂ ∧ selection p w₁ w₂ ≤ 1 := by
+  unfold selection
+  constructor
+  · exact div_nonneg (mul_nonneg hp hw₁) (le_of_lt hden)
+  · apply (div_le_iff₀ hden).2
+    have h := mul_nonneg (sub_nonneg.mpr hp1) hw₂
+    linarith
+
 end Axiom.Biology

@@ -87,4 +87,78 @@ theorem one_runner_positive (v : ℝ) (hv : v ≠ 0) :
   field_simp
   <;> ring
 
+
+-- Standard constructive congruence reductions; not new solutions.
+theorem straus_two_mod_three (k : ℕ) : Egyptian (3*k+2) := by
+  refine ⟨k+1, 3*k+2, (k+1)*(3*k+2), by omega, by omega, by positivity, ?_⟩
+  push_cast
+  have h₁ : (k : ℚ)+1 ≠ 0 := by positivity
+  have h₂ : 3*(k : ℚ)+2 ≠ 0 := by positivity
+  field_simp
+  <;> ring
+
+theorem straus_five_mod_eight (k : ℕ) : Egyptian (8*k+5) := by
+  refine ⟨2*(k+1), (k+1)*(8*k+5), 2*(k+1)*(8*k+5), by positivity, by positivity, by positivity, ?_⟩
+  push_cast
+  have h₁ : (k : ℚ)+1 ≠ 0 := by positivity
+  have h₂ : 8*(k : ℚ)+5 ≠ 0 := by positivity
+  field_simp
+  <;> ring
+
+-- All residue classes except 1 mod 24 are covered.
+theorem straus_outside_one_mod_24 (n : ℕ) (hn : 2 ≤ n) (hr : n % 24 ≠ 1) :
+    Egyptian n := by
+  by_cases h₂ : n % 2 = 0
+  · have h : n = 2*(n/2) := by omega
+    rw [h]
+    exact straus_even _ (by omega)
+  by_cases h₃ : n % 3 = 0
+  · have h : n = 3*(n/3) := by omega
+    rw [h]
+    exact straus_multiple_three _ (by omega)
+  by_cases h₄ : n % 3 = 2
+  · have h : n = 3*(n/3)+2 := by omega
+    rw [h]
+    exact straus_two_mod_three _
+  by_cases h₅ : n % 4 = 3
+  · have h : n = 4*(n/4)+3 := by omega
+    rw [h]
+    exact straus_three_mod_four _
+  by_cases h₆ : n % 8 = 5
+  · have h : n = 8*(n/8)+5 := by omega
+    rw [h]
+    exact straus_five_mod_eight _
+  omega
+
+theorem straus_remaining_class :
+    ErdosStraus ↔ (∀ n : ℕ, 2 ≤ n → n % 24 = 1 → Egyptian n) := by
+  constructor
+  · intro h n hn _
+    exact h n hn
+  · intro h n hn
+    by_cases hr : n % 24 = 1
+    · exact h n hn hr
+    · exact straus_outside_one_mod_24 n hn hr
+
+theorem square_mod_three (n : ℕ) : n^2 % 3 = 0 ∨ n^2 % 3 = 1 := by
+  rw [Nat.pow_mod]
+  have h : n % 3 < 3 := Nat.mod_lt _ (by decide)
+  interval_cases (n % 3) <;> decide
+
+theorem cuboid_pair_mod_three (a b c : ℕ) (ha : a % 3 ≠ 0)
+    (hb : b % 3 ≠ 0) : a^2+b^2 ≠ c^2 := by
+  intro he
+  have ha' : a^2 % 3 = 1 := by
+    rw [Nat.pow_mod]
+    have h : a % 3 < 3 := Nat.mod_lt _ (by decide)
+    interval_cases (a % 3) <;> omega
+  have hb' : b^2 % 3 = 1 := by
+    rw [Nat.pow_mod]
+    have h : b % 3 < 3 := Nat.mod_lt _ (by decide)
+    interval_cases (b % 3) <;> omega
+  have hh := congrArg (fun x : ℕ => x % 3) he
+  change (a^2+b^2)%3 = c^2%3 at hh
+  rw [Nat.add_mod,ha',hb'] at hh
+  rcases square_mod_three c with hc | hc <;> omega
+
 end Axiom

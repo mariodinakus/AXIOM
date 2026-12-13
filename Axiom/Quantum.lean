@@ -33,4 +33,19 @@ theorem dot3_symmetric (a b : ℝ × ℝ × ℝ) : dot3 a b = dot3 b a := by
   unfold dot3
   ring
 
+
+-- Algebraic purity bound for a normalized two-level spectrum.
+theorem binary_purity_lower (p : ℝ) : 1/2 ≤ p^2+(1-p)^2 := by
+  nlinarith [sq_nonneg (p-1/2)]
+
+theorem binary_purity_equality (p : ℝ) :
+    p^2+(1-p)^2 = 1/2 ↔ p = 1/2 := by
+  constructor
+  · intro h
+    have hz : (p-1/2)*(p-1/2)=0 := by nlinarith
+    rcases mul_eq_zero.mp hz with h | h <;> linarith
+  · intro h
+    rw [h]
+    norm_num
+
 end Axiom

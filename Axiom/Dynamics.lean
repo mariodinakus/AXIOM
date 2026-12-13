@@ -44,4 +44,19 @@ theorem two_dimensions_not_excluded (k : ℝ) (hk : 0 < k) :
     0 < k*(4-2) ∧ 0 < k*(4-3) := by
   constructor <;> nlinarith
 
+
+-- Explicit conditional dimension uniqueness. The independent lower bound
+-- is an assumption, not derived from the radial stability criterion.
+theorem dimension_three_conditional (d : ℕ) (hd : 3 ≤ d) (k : ℝ)
+    (hk : 0 < k) (hs : 0 < k*(4-(d : ℝ))) : d = 3 := by
+  have h := (radial_stability_dimension (d : ℝ) k hk).mp hs
+  have hn : d < 4 := by exact_mod_cast h
+  omega
+
+-- Monotonicity around any finite closed orbit forces no net change
+-- and every adjacent increment to vanish.
+theorem closed_chain_constant (a b c : ℝ)
+    (hab : a ≤ b) (hbc : b ≤ c) (hca : c ≤ a) : a = b ∧ b = c := by
+  constructor <;> linarith
+
 end Axiom

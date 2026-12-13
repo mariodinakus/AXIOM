@@ -71,4 +71,17 @@ theorem debt_nonincrease_iff (b r g s : ℝ) (hg : 0 < 1+g) :
   rw [div_le_iff₀ hg]
   constructor <;> intro h <;> nlinarith
 
+
+-- Worst-case robust one-period debt condition under independent rate bounds.
+theorem debt_robust (b r g s R G : ℝ) (hb : 0 ≤ b) (hg : 0 < 1+g)
+    (hr : r ≤ R) (hG : G ≤ g) (hs : (R-G)*b ≤ s) :
+    debtNext b r g s ≤ b := by
+  apply debt_nonincrease b r g s hg
+  exact le_trans (mul_le_mul_of_nonneg_right (by linarith) hb) hs
+
+-- If all agents receive at most one good then EFX follows (including zero values).
+theorem efx_four_at_most_four (m : ℕ) (hm : m ≤ 4)
+    (v : Fin 4 → Fin m → ℝ) (hv : ∀ i g, 0 ≤ v i g) :
+    ∃ a : Fin m → Fin 4, EFX v a := efx_small_goods 4 m hm v hv
+
 end Axiom.Economics

@@ -7,7 +7,8 @@
       "key": "Erdos3.erdos_3",
       "number": 3,
       "url": "https://www.erdosproblems.com/3",
-      "status": "candidate"
+      "status": "open in indexed primary catalog; exact formal statement pending",
+      "evidence": "https://www.erdosproblems.com/3 (catalog snapshot June 2026; retrieved 2026-12-13)"
     },
     {
       "key": "Erdos5.erdos_5",
@@ -25,7 +26,8 @@
       "key": "Erdos20.erdos_20",
       "number": 20,
       "url": "https://www.erdosproblems.com/20",
-      "status": "candidate"
+      "status": "open in indexed primary catalog; exact formal statement pending",
+      "evidence": "https://www.erdosproblems.com/20 (catalog snapshot June 2026; retrieved 2026-12-13)"
     },
     {
       "key": "Erdos23.erdos_23",
@@ -417,8 +419,8 @@
       "key": "a325046_odd_terms_at_k_times_k_plus_1",
       "id": "A325046",
       "url": "https://oeis.org/A325046",
-      "status": "prior proof reported; exact scope review required",
-      "evidence": "https://oeis.org/A325046 (links to Sela Fried, 2025 proof of a conjecture; compare exact implication before removing)"
+      "status": "reported solved externally; excluded from original discovery queue pending exact proof review",
+      "evidence": "https://lefttosolve.com/p/oeis-a325046 and https://oeis.org/A325046"
     },
     {
       "key": "a_n_is_defined_for_all_n",

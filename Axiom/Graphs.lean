@@ -31,4 +31,16 @@ theorem powerCycle_supergraph {n : ℕ} {a b : Fin n → Fin n → Prop}
   obtain ⟨k,hk,f,hf,he⟩ := hc
   exact ⟨k,hk,f,hf,fun i j hij => h _ _ (he i j hij)⟩
 
+
+-- Any graph containing an injective adjacency-preserving K4 has a power cycle.
+theorem powerCycle_embedding {n m : ℕ} {a : Fin n → Fin n → Prop}
+    {b : Fin m → Fin m → Prop} (f : Fin n → Fin m) (hf : Function.Injective f)
+    (he : ∀ i j, a i j → b (f i) (f j)) (hc : PowerCycle a) : PowerCycle b := by
+  obtain ⟨k,hk,g,hg,hh⟩ := hc
+  refine ⟨k,hk,fun i => f (g i), ?_, ?_⟩
+  · intro i j hij
+    exact hg (hf hij)
+  · intro i j hij
+    exact he _ _ (hh i j hij)
+
 end Axiom
