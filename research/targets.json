@@ -1,130 +1,290 @@
 {
   "as_of": "2026-12-13",
-  "status": "candidate; current literature and exact formal statement must be checked before proof search",
+  "status": "Research intake. The 20 Erdős entries and 50 OEIS benchmark keys were matched to their source metadata. Upstream labels, local proof status and novelty are separate.",
   "source": "https://github.com/epoch-research/LeanOpenProblems-results",
   "erdos": [
     {
       "key": "Erdos3.erdos_3",
       "number": 3,
       "url": "https://www.erdosproblems.com/3",
-      "status": "open in indexed primary catalog; exact formal statement pending",
-      "evidence": "https://www.erdosproblems.com/3 (catalog snapshot June 2026; retrieved 2026-12-13)"
+      "status": "External Lean proof linked by Formal Conjectures. Exclude from discovery pending independent audit.",
+      "evidence": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean#L38",
+      "upstream": {
+        "path": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/3.lean",
+        "blob": "cc25e92a595e910bd941f344443f118e79fdbd7e",
+        "theorem": "erdos_3",
+        "category": "solved",
+        "catalog": "open (Lean)",
+        "external_proof": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean#L38"
+      }
     },
     {
       "key": "Erdos5.erdos_5",
       "number": 5,
       "url": "https://www.erdosproblems.com/5",
-      "status": "candidate"
+      "status": "Named statement marked open upstream, independent literature review pending",
+      "upstream": {
+        "path": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/5.lean",
+        "blob": "1a67b5ec94a4bcbab6ee4721c05fefb94852e594",
+        "theorem": "erdos_5",
+        "category": "open",
+        "catalog": "open"
+      },
+      "evidence": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/5.lean"
     },
     {
       "key": "Erdos7.erdos_7",
       "number": 7,
       "url": "https://www.erdosproblems.com/7",
-      "status": "Local exact sieve: 49,979 exclusions, 20 survivors <=100000, min 10395. Literature has stronger bound: six distinct odd primes (BFF 1987), so all these periods are already excluded by known result; reproduction, no novelty.",
-      "evidence": "https://doi.org/10.4064/aa-48-1-73-79; https://erdosproblems.ai/wiki/problems/covering_systems/E0007/claims"
+      "status": "Formal density bound and common-period sufficiency. Previous finite sieve reproduces weaker known exclusions.",
+      "evidence": "https://doi.org/10.4064/aa-48-1-73-79; https://erdosproblems.ai/wiki/problems/covering_systems/E0007/claims",
+      "upstream": {
+        "path": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/7.lean",
+        "blob": "234f8c82195cc04d141adc843bfb6f409b9554f0",
+        "theorem": "erdos_7",
+        "category": "open",
+        "catalog": "verifiable"
+      }
     },
     {
       "key": "Erdos20.erdos_20",
       "number": 20,
       "url": "https://www.erdosproblems.com/20",
-      "status": "open in indexed primary catalog; exact formal statement pending",
-      "evidence": "https://www.erdosproblems.com/20 (catalog snapshot June 2026; retrieved 2026-12-13)"
+      "status": "Named statement marked open upstream, independent literature review pending",
+      "evidence": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/20.lean",
+      "upstream": {
+        "path": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/20.lean",
+        "blob": "9eec1c7c438bbceccf318e00bd891755a4a1aa50",
+        "theorem": "erdos_20",
+        "category": "open",
+        "catalog": "open"
+      }
     },
     {
       "key": "Erdos23.erdos_23",
       "number": 23,
       "url": "https://www.erdosproblems.com/23",
-      "status": "candidate"
+      "status": "Named statement marked open upstream, independent literature review pending",
+      "upstream": {
+        "path": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/23.lean",
+        "blob": "25817f80e5b5c22e333d8cee8aa35db89ca0e03c",
+        "theorem": "erdos_23",
+        "category": "open",
+        "catalog": "falsifiable"
+      },
+      "evidence": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/23.lean"
     },
     {
       "key": "Erdos28.erdos_28",
       "number": 28,
       "url": "https://www.erdosproblems.com/28",
-      "status": "candidate"
+      "status": "Named statement marked open upstream, independent literature review pending",
+      "upstream": {
+        "path": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/28.lean",
+        "blob": "0ad5d5fb8fee38bf3630d851a73097421364552c",
+        "theorem": "erdos_28",
+        "category": "open",
+        "catalog": "open"
+      },
+      "evidence": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/28.lean"
     },
     {
       "key": "Erdos30.erdos_30",
       "number": 30,
       "url": "https://www.erdosproblems.com/30",
-      "status": "candidate"
+      "status": "Named statement marked open upstream, independent literature review pending",
+      "upstream": {
+        "path": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/30.lean",
+        "blob": "407b746f2953b2366e7f700cbd61fe7ab8301dda",
+        "theorem": "erdos_30",
+        "category": "open",
+        "catalog": "open"
+      },
+      "evidence": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/30.lean"
     },
     {
       "key": "Erdos39.erdos_39",
       "number": 39,
       "url": "https://www.erdosproblems.com/39",
-      "status": "candidate"
+      "status": "Named statement marked open upstream, independent literature review pending",
+      "upstream": {
+        "path": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/39.lean",
+        "blob": "14ccfa443598311408d471de8ec3625c100f7c21",
+        "theorem": "erdos_39",
+        "category": "open",
+        "catalog": "open"
+      },
+      "evidence": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/39.lean"
     },
     {
       "key": "Erdos41.erdos_41",
       "number": 41,
       "url": "https://www.erdosproblems.com/41",
-      "status": "candidate"
+      "status": "Named statement marked open upstream, independent literature review pending",
+      "upstream": {
+        "path": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/41.lean",
+        "blob": "2a1bd1f521325e36aaaf50a3a3feffc9c426aaf6",
+        "theorem": "erdos_41",
+        "category": "open",
+        "catalog": "open"
+      },
+      "evidence": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/41.lean"
     },
     {
       "key": "Erdos52.erdos_52",
       "number": 52,
       "url": "https://www.erdosproblems.com/52",
-      "status": "candidate"
+      "status": "Named statement marked open upstream, independent literature review pending",
+      "upstream": {
+        "path": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/52.lean",
+        "blob": "1f332d3a62b4f027741bbdecf8db9a2ddf2050a2",
+        "theorem": "erdos_52",
+        "category": "open",
+        "catalog": "open"
+      },
+      "evidence": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/52.lean"
     },
     {
       "key": "Erdos61.erdos_61",
       "number": 61,
       "url": "https://www.erdosproblems.com/61",
-      "status": "candidate"
+      "status": "Named statement marked open upstream, independent literature review pending",
+      "upstream": {
+        "path": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/61.lean",
+        "blob": "eb84ed35ff4243b9b2650e00158e29b8458143bf",
+        "theorem": "erdos_61",
+        "category": "open",
+        "catalog": "open"
+      },
+      "evidence": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/61.lean"
     },
     {
       "key": "Erdos68.erdos_68",
       "number": 68,
       "url": "https://www.erdosproblems.com/68",
-      "status": "candidate"
+      "status": "Named statement marked open upstream, independent literature review pending",
+      "upstream": {
+        "path": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/68.lean",
+        "blob": "885d6bab6adc546c6625deca457766450778b07c",
+        "theorem": "erdos_68",
+        "category": "open",
+        "catalog": "open"
+      },
+      "evidence": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/68.lean"
     },
     {
       "key": "Erdos86.erdos_86",
       "number": 86,
       "url": "https://www.erdosproblems.com/86",
-      "status": "candidate"
+      "status": "Named statement marked open upstream, independent literature review pending",
+      "upstream": {
+        "path": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/86.lean",
+        "blob": "1fdc48c327c62ad64918391cd9752e7941589e4b",
+        "theorem": "erdos_86",
+        "category": "open",
+        "catalog": "open"
+      },
+      "evidence": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/86.lean"
     },
     {
       "key": "Erdos89.erdos_89",
       "number": 89,
       "url": "https://www.erdosproblems.com/89",
-      "status": "candidate"
+      "status": "Named statement marked open upstream, independent literature review pending",
+      "upstream": {
+        "path": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/89.lean",
+        "blob": "710a3ea77cbbbab5a72b91537deb0791c0dec6e5",
+        "theorem": "erdos_89",
+        "category": "open",
+        "catalog": "open"
+      },
+      "evidence": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/89.lean"
     },
     {
       "key": "Erdos107.erdos_107",
       "number": 107,
       "url": "https://www.erdosproblems.com/107",
-      "status": "candidate"
+      "status": "Named statement marked open upstream, independent literature review pending",
+      "upstream": {
+        "path": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/107.lean",
+        "blob": "e5c39d468bedd28df1c209601d1bcfae3e1c4288",
+        "theorem": "erdos_107",
+        "category": "open",
+        "catalog": "falsifiable"
+      },
+      "evidence": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/107.lean"
     },
     {
       "key": "Erdos120.erdos_120",
       "number": 120,
       "url": "https://www.erdosproblems.com/120",
-      "status": "candidate"
+      "status": "Named statement marked open upstream, independent literature review pending",
+      "upstream": {
+        "path": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/120.lean",
+        "blob": "9cdab2c3121c5b4f695c1f0773fcfa3bc66df998",
+        "theorem": "erdos_120",
+        "category": "open",
+        "catalog": "open"
+      },
+      "evidence": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/120.lean"
     },
     {
       "key": "Erdos128.erdos_128",
       "number": 128,
       "url": "https://www.erdosproblems.com/128",
-      "status": "candidate"
+      "status": "Named statement marked open upstream, independent literature review pending",
+      "upstream": {
+        "path": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/128.lean",
+        "blob": "9e817362ddfe93460285feaa134c09257b4d5dc6",
+        "theorem": "erdos_128",
+        "category": "open",
+        "catalog": "falsifiable"
+      },
+      "evidence": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/128.lean"
     },
     {
       "key": "Erdos172.erdos_172",
       "number": 172,
       "url": "https://www.erdosproblems.com/172",
-      "status": "candidate"
+      "status": "External Lean proof linked by Formal Conjectures. Exclude from discovery pending independent audit.",
+      "upstream": {
+        "path": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/172.lean",
+        "blob": "c78ebf09a77f37d36e3d89d24201cae11ebcb0d5",
+        "theorem": "erdos_172",
+        "category": "solved",
+        "catalog": "open (Lean)",
+        "external_proof": "https://github.com/cadamcat/hindman-sums-products-lean4/blob/3064cac5f9133a968482886ab1c7a1d69c16207f/audit/Erdos172.lean#L18"
+      },
+      "evidence": "https://github.com/cadamcat/hindman-sums-products-lean4/blob/3064cac5f9133a968482886ab1c7a1d69c16207f/audit/Erdos172.lean#L18"
     },
     {
       "key": "Erdos181.erdos_181",
       "number": 181,
       "url": "https://www.erdosproblems.com/181",
-      "status": "candidate"
+      "status": "External Lean proof linked by Formal Conjectures. Exclude from discovery pending independent audit.",
+      "upstream": {
+        "path": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/181.lean",
+        "blob": "2434219175a96fc089c65fa4463ac9ca82d7239c",
+        "theorem": "erdos_181",
+        "category": "solved",
+        "catalog": "open (Lean)",
+        "external_proof": "https://github.com/cadamcat/hypercube-ramsey-lean4/blob/ad206e1bf8240c28b538dfe72f10364cbc1591da/HypercubeRamsey/Main.lean#L14"
+      },
+      "evidence": "https://github.com/cadamcat/hypercube-ramsey-lean4/blob/ad206e1bf8240c28b538dfe72f10364cbc1591da/HypercubeRamsey/Main.lean#L14"
     },
     {
       "key": "Erdos208.erdos_208.parts.i",
       "number": 208,
       "url": "https://www.erdosproblems.com/208",
-      "status": "candidate"
+      "status": "Named statement marked open upstream, independent literature review pending",
+      "upstream": {
+        "path": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/208.lean",
+        "blob": "583274da1491631f8a79f24a8d12bfbb56f1b7a8",
+        "theorem": "erdos_208.parts.i",
+        "category": "open",
+        "catalog": "open"
+      },
+      "evidence": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/208.lean"
     }
   ],
   "oeis": [
@@ -132,313 +292,389 @@
       "key": "A055487_conjecture",
       "id": "A055487",
       "url": "https://oeis.org/A055487",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A070823_conjecture",
       "id": "A070823",
       "url": "https://oeis.org/A070823",
       "status": "external counterexample reported to squarefree-factor subclaim; scope and divisibility subclaim pending",
-      "evidence": "https://github.com/KitaKen1/oeis-a070823-counterexample/blob/51399770e734616c6463be034e41f7469991d752/lean/OeisA70823CounterexampleFC.lean"
+      "evidence": "https://github.com/KitaKen1/oeis-a070823-counterexample/blob/51399770e734616c6463be034e41f7469991d752/lean/OeisA70823CounterexampleFC.lean",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A096535_occurs_infinitely_often",
       "id": "A096535",
       "url": "https://oeis.org/A096535",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A211420_general_divisibility_conjecture",
       "id": "A211420",
       "url": "https://oeis.org/A211420",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A224515_conjecture_existence",
       "id": "A224515",
       "url": "https://oeis.org/A224515",
       "status": "existence conjecture reported proved externally; exclude from discovery queue",
-      "evidence": "https://oeis.org/A224515"
+      "evidence": "https://oeis.org/A224515",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A230241_conjecture",
       "id": "A230241",
       "url": "https://oeis.org/A230241",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A230507_conjecture_part_ii",
       "id": "A230507",
       "url": "https://oeis.org/A230507",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A233544_conjecture_i",
       "id": "A233544",
       "url": "https://oeis.org/A233544",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A233864_conjecture_i",
       "id": "A233864",
       "url": "https://oeis.org/A233864",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A253187.universal_sum_conjecture",
       "id": "A253187",
       "url": "https://oeis.org/A253187",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A262403_conjecture_ii_distinctness",
       "id": "A262403",
       "url": "https://oeis.org/A262403",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A262446_conjecture_verified_upto_10e5",
       "id": "A262446",
       "url": "https://oeis.org/A262446",
-      "status": "candidate"
+      "status": "Reproduced 4..100000. All counts positive and seven listed singleton indices recovered.",
+      "benchmark_scope": "finite 4..100000",
+      "evidence": "research/SPRINT10.md and https://oeis.org/A262446"
     },
     {
       "key": "A264025_conjecture_i",
       "id": "A264025",
       "url": "https://oeis.org/A264025",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A270966_conjecture",
       "id": "A270966",
       "url": "https://oeis.org/A270966",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A273021_conjecture_i",
       "id": "A273021",
       "url": "https://oeis.org/A273021",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A273110_conjecture",
       "id": "A273110",
       "url": "https://oeis.org/A273110",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A274274_conjecture_i",
       "id": "A274274",
       "url": "https://oeis.org/A274274",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A275460_is_integral",
       "id": "A275460",
       "url": "https://oeis.org/A275460",
       "status": "OEIS reports pre-existing integrality proof (Adamczewski abstract, Aug 2026 comment); exclude from discovery queue pending exact scope audit",
-      "evidence": "https://oeis.org/A275460"
+      "evidence": "https://oeis.org/A275460",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A277223_conjecture",
       "id": "A277223",
       "url": "https://oeis.org/A277223",
       "status": "external Lean refutation reported 2026-11-28; excluded pending statement audit",
-      "evidence": "https://lefttosolve.com/p/oeis-a277223"
+      "evidence": "https://lefttosolve.com/p/oeis-a277223",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A279056_conjecture_ii",
       "id": "A279056",
       "url": "https://oeis.org/A279056",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A281977_verified_up_to_1e6",
       "id": "A281977",
       "url": "https://oeis.org/A281977",
-      "status": "candidate"
+      "status": "Rechecked 1000001 witnesses, 0..1000000. OEIS reports previous work to 10^8.",
+      "benchmark_scope": "finite 0..1000000",
+      "evidence": "research/SPRINT10.md and https://oeis.org/A281977"
     },
     {
       "key": "A289827_conjecture_bounded_by_10",
       "id": "A289827",
       "url": "https://oeis.org/A289827",
-      "status": "Exact wheels exclude all lengths 11..398 and 72 additional lengths within 399..1000; 530 unexcluded within 301..1000. Wheel 23 attempt timed out; no claim.",
-      "evidence": "scripts/sprint9.py; https://oeis.org/A289827"
+      "status": "Lean establishes the prime-count bridge for lengths 11..14. Exact residue branching excludes 11..1288 for unbounded starts.",
+      "evidence": "research/SPRINT10.md and https://oeis.org/A289827",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A301376_conjecture",
       "id": "A301376",
       "url": "https://oeis.org/A301376",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A306477_conjecture",
       "id": "A306477",
       "url": "https://oeis.org/A306477",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A308403.conjecture_1_verified_up_to_10_pow_10",
       "id": "A308403",
       "url": "https://oeis.org/A308403",
-      "status": "counterexample 4551086841 already reported in original OEIS; separate bounded verification and unbounded conjecture; no novelty",
-      "evidence": "https://oeis.org/A308403"
+      "status": "Reproduced Resta’s 2019 check through 10^10 with bases 6 and 3. No unbounded proof.",
+      "evidence": "research/SPRINT10.md and https://oeis.org/A308403",
+      "benchmark_scope": "finite 3..10^10 for bases 6 and 3"
     },
     {
       "key": "A308403.conjecture_2_counterexample",
       "id": "A308403",
       "url": "https://oeis.org/A308403",
-      "status": "counterexample 4551086841 already reported in original OEIS; separate bounded verification and unbounded conjecture; no novelty",
-      "evidence": "https://oeis.org/A308403"
+      "status": "Reproduced Resta’s 2019 counterexample 4551086841 for bases 2 and 12. All 296 eligible residuals excluded.",
+      "evidence": "research/SPRINT10.md and https://oeis.org/A308403",
+      "benchmark_scope": "fixed counterexample for bases 2 and 12"
     },
     {
       "key": "A309132_conjecture_carmichael",
       "id": "A309132",
       "url": "https://oeis.org/A309132",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A309391_conjecture",
       "id": "A309391",
       "url": "https://oeis.org/A309391",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A317940_f_nonnegative",
       "id": "A317940",
       "url": "https://oeis.org/A317940",
       "status": "nonnegativity reported proved externally; exclude from discovery queue",
-      "evidence": "https://oeis.org/A317940"
+      "evidence": "https://oeis.org/A317940",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A335226_conjecture",
       "id": "A335226",
       "url": "https://oeis.org/A335226",
       "status": "exact NTT finite experiment: no m from 22565 through 1000000 satisfying inequality; last 22564 with counts 293,588; small m convention differs; no general proof",
-      "evidence": "https://oeis.org/A335226"
+      "evidence": "https://oeis.org/A335226",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A335624_conjecture_zero_iff",
       "id": "A335624",
       "url": "https://oeis.org/A335624",
-      "status": "candidate"
+      "status": "Lean proves every predicted exceptional family and reduces the converse to 32 ∤ n. Separate exact C++ check 0..10^9, 27 zeros, zero mismatches.",
+      "benchmark_scope": "general statement",
+      "evidence": "research/SPRINT10.md and https://oeis.org/A335624"
     },
     {
       "key": "A338238_infinitely_often_primorial_conjecture",
       "id": "A338238",
       "url": "https://oeis.org/A338238",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A341092_conjecture_2",
       "id": "A341092",
       "url": "https://oeis.org/A341092",
-      "status": "Exact Python search rows 0..800: no four distinct values in positive-step AP; Sprint 9 checked 18,726,700 pairs in rows 401..800. General proof open in our work.",
-      "evidence": "scripts/sprint9.py; https://oeis.org/A341092"
+      "status": "Lean excludes consecutive quadruples in every row. Exact search through row 20000, 144862569 candidate middle pairs, zero four-term progressions.",
+      "evidence": "research/SPRINT10.md and https://oeis.org/A341092",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A343812_conjecture",
       "id": "A343812",
       "url": "https://oeis.org/A343812",
       "status": "exact C++ integer search: first 50000 values distinct; no general proof",
-      "evidence": "https://oeis.org/A343812"
+      "evidence": "https://oeis.org/A343812",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A344989_conjecture_heuristic_zero",
       "id": "A344989",
       "url": "https://oeis.org/A344989",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A357565_conjecture_2",
       "id": "A357565",
       "url": "https://oeis.org/A357565",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A357674_conjecture_1",
       "id": "A357674",
       "url": "https://oeis.org/A357674",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A361711_conjecture",
       "id": "A361711",
       "url": "https://oeis.org/A361711",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A365179_conjecture_1",
       "id": "A365179",
       "url": "https://oeis.org/A365179",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A379240_conjecture_equality",
       "id": "A379240",
       "url": "https://oeis.org/A379240",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A381358_limit_exists",
       "id": "A381358",
       "url": "https://oeis.org/A381358",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "A382590_conjecture_kth_prime_factor_is_eventually_periodic",
       "id": "A382590",
       "url": "https://oeis.org/A382590",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "a007406_conjecture_0",
       "id": "A007406",
       "url": "https://oeis.org/A007406",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "a084046_conjecture_0",
       "id": "A084046",
       "url": "https://oeis.org/A084046",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "a091669_conjecture_primitive_root",
       "id": "A091669",
       "url": "https://oeis.org/A091669",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "a251758_conjecture_first_occurrences",
       "id": "A251758",
       "url": "https://oeis.org/A251758",
-      "status": "candidate"
+      "status": "Reproduced all 16 requested first occurrences through 6678671 by exact divisor sieve.",
+      "benchmark_scope": "finite first occurrences",
+      "evidence": "research/SPRINT10.md and https://oeis.org/A251758"
     },
     {
       "key": "a275298_conjecture_i_positivity",
       "id": "A275298",
       "url": "https://oeis.org/A275298",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "a306439_conjecture_1",
       "id": "A306439",
       "url": "https://oeis.org/A306439",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "a325046_odd_terms_at_k_times_k_plus_1",
       "id": "A325046",
       "url": "https://oeis.org/A325046",
       "status": "reported solved externally; excluded from original discovery queue pending exact proof review",
-      "evidence": "https://lefttosolve.com/p/oeis-a325046 and https://oeis.org/A325046"
+      "evidence": "https://lefttosolve.com/p/oeis-a325046 and https://oeis.org/A325046",
+      "benchmark_scope": "general statement"
     },
     {
       "key": "a_n_is_defined_for_all_n",
       "id": "A117545",
       "url": "https://oeis.org/A117545",
-      "status": "candidate"
+      "status": "candidate",
+      "benchmark_scope": "general statement"
     }
-  ]
+  ],
+  "provenance": {
+    "checked_on": "2026-12-13",
+    "metadata": {
+      "metadata/erdos/conjectures.json": {
+        "url": "https://github.com/epoch-research/LeanOpenProblems-results/blob/main/metadata/erdos/conjectures.json",
+        "blob": "93292c0152f561b388028a88665e3c29d7c60529"
+      },
+      "metadata/oeis/conjectures.json": {
+        "url": "https://github.com/epoch-research/LeanOpenProblems-results/blob/main/metadata/oeis/conjectures.json",
+        "blob": "dab6f2f384d39a0eb4175a2c5cba8ffc7fd7e280"
+      },
+      "metadata/oeis/sequences.json": {
+        "url": "https://github.com/epoch-research/LeanOpenProblems-results/blob/main/metadata/oeis/sequences.json",
+        "blob": "f278c80881f59e2f16b9f9e7f1a9eada6fde9717"
+      }
+    },
+    "erdos_database": {
+      "url": "https://github.com/teorth/erdosproblems/blob/main/data/problems.yaml",
+      "blob": "64823aca319ec605ec0b234a1b1b8a1fdb687825"
+    },
+    "scope": "Registry keys matched against benchmark metadata. Formal Conjectures categories are attached to the named theorem only. An external proof link records provenance, not an independent rebuild."
+  }
 }

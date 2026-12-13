@@ -1,5 +1,11 @@
 # Research ledger — 2026-12-13
 
+**Current snapshot** · [Sprint 10](research/SPRINT10.md) · [Verified Lean run](https://github.com/mariodinakus/AXIOM/actions/runs/49099779983) · [All 102 targets](research/progress.csv)
+
+Earlier entries and the opening table record the state at the time of each sprint. The newest evidence supersedes older draft labels.
+
+## Initial scope
+
 Proof status: DRAFT → kernel checked → statement fidelity reviewed. Novelty is a separate axis: known / reproduction / candidate new / independently reviewed. A passing build is not evidence of novelty. Never label an unresolved theorem solved on a finite test or weakened statement.
 
 | Track | Initial output | Status | Novelty |
@@ -58,3 +64,9 @@ Run #14 passed 86 targets. A289827: exact integer wheel computations excluded le
 
 ## Sprint 9
 CI #16 passed 93 theorem targets. Seven new drafts (100 total), including EFX gap equivalence and ranked greedy step, exact harmonic runner witness, calibrated two-channel noise, selection endpoints and two-step growth. Actual exact finite experiments: A289827 excludes 170 additional lengths (301..1000 range, 530 remaining), through 398 contiguous; 23-wheel attempt timed out. Pascal rows 401..800, 18,726,700 pairs, zero counterexamples. No novelty claim; no full open problem solved. See research/SPRINT9.md.
+
+## Sprint 10 · 13 December 2026
+
+[Run 17](https://github.com/mariodinakus/AXIOM/actions/runs/49048638283) had already passed the previous 100 declarations. [Run 24](https://github.com/mariodinakus/AXIOM/actions/runs/49099779983) verified 140 distinct theorem names and their dependencies. The 40 additions include the A335624 exceptional-family implication and converse reduction, a uniform consecutive-column obstruction in Pascal rows, two complete EFX special cases, positive-speed runner bounds, exact arithmetic and graph certificates, quantum constructions and explicit model bounds.
+
+The C++ searches independently cover A335624 through one billion, Pascal rows through 20,000, and prime-window lengths 11 through 1,288 with unbounded starts. Five finite OEIS benchmark statements were reproduced. No numerical experiment was counted as a Lean proof. Upstream metadata identified three externally proved Erdős targets, which remain separate from AXIOM contributions. The general A335624 converse and the general EFX problem are unresolved here. The spatial-dimension conclusion still depends on an independent lower bound. [Detailed assumptions, prior work, failed checks and next steps](research/SPRINT10.md).

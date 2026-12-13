@@ -1,4 +1,17 @@
-# AXIOM research priorities — 2026-12-13
+# AXIOM research priorities · 13 December 2026
+
+## Current queue after Sprint 10
+
+1. **A335624.** The exceptional families are proved. Produce witnesses for nonexceptional numbers outside multiples of 32. A worthwhile first split is by the exponent of two, from zero to four. Keep nonnegativity in the linear-form constraint.
+2. **A341092.** Address nonconsecutive triples of index gaps. The current all-row proof only handles gaps (1,1,1). Investigate uniform restrictions before extending brute force.
+3. **EFX.** Preserve the verified unenvied-bundle argument and weaken the condition on the next good. Study a checker for the four-agent literature. The serial choice theorem now covers at most n+1 goods.
+4. **Number theory and graphs.** Formalize a compressed admissibility certificate for A289827. For Erdős 7, bound forced overlaps. For Erdős–Straus, control both factor congruences. For power cycles, restrict attention to graphs without a pair of vertices sharing two neighbors.
+5. **Physics and applied models.** Extend the Hermitian representation to matrix operators. Investigate four-party balanced cuts. Separate unproved dimensional selection and statistical initial conditions from conditional calculations. See [all applied targets](APPLIED.md).
+6. **Sources.** Audit the three external Erdős proofs independently. The 50 OEIS entries refer to 49 sequences. Retain the five bounded targets as reproductions and keep them separate from unbounded questions.
+
+The [latest report](SPRINT10.md) supersedes the earlier queue below. The index is ordinal. It does not estimate the odds of solving any conjecture.
+
+## Previous priorities and decisions
 
 No claim that any unsolved general conjecture is almost solved. Priority is a qualitative assessment of a tractable next experiment, not probability.
 

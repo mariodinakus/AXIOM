@@ -1,0 +1,3 @@
+primes=882284769 last_prime=20001852067 terminal_pair=10001852051,10000000016
+2,12 residuals checked at 4551086841=296, matches=0
+6,3 all integers 3..10000000000 represented

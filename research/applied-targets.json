@@ -7,25 +7,27 @@
       "title": "EFX existence for four additive agents and arbitrary finite goods",
       "status": "open documented",
       "source": "https://arxiv.org/abs/2608.08590",
-      "next": "Formal universal statement; extend finite goods cases or find counterexample.",
+      "next": "Study how to formalize published four-agent, nine-good certificates.",
       "proof_status": "not solved",
-      "novelty": "none"
+      "novelty": "none",
+      "partial_result": "Lean existence for m ≤ n+1 and arbitrary nonnegative additive valuations. All m under common minima. Complete allocations with zeros allowed."
     },
     {
       "id": "E02",
       "title": "EFX existence for arbitrary number of additive agents",
       "status": "open documented",
       "source": "https://arxiv.org/abs/2601.03438",
-      "next": "Generalize E01; avoid general monotone and chores variants.",
+      "next": "Extend the unenvied recipient step beyond the shared-minimum assumption.",
       "proof_status": "not solved",
-      "novelty": "none"
+      "novelty": "none",
+      "partial_result": "Lean existence for m ≤ n+1 and arbitrary nonnegative additive valuations. All m under common minima. Complete allocations with zeros allowed."
     },
     {
       "id": "E03",
       "title": "Market equilibrium with indivisible goods",
       "status": "research direction",
       "source": "https://ordos-problems.github.io/",
-      "next": "Find precise valuation restrictions guaranteeing existence.",
+      "next": "For unit-demand agents, link maximum-weight matchings to nonnegative supporting prices.",
       "proof_status": "not solved",
       "novelty": "none"
     },
@@ -34,7 +36,7 @@
       "title": "Nash social welfare approximation",
       "status": "candidate open frontier",
       "source": "https://ordos-problems.github.io/",
-      "next": "Pin current approximation bounds and valuation model.",
+      "next": "Fix additive positive valuations and compare a discrete allocation with a fractional product upper bound.",
       "proof_status": "not solved",
       "novelty": "none"
     },
@@ -43,7 +45,7 @@
       "title": "Dynamic market stability with adjustment lags",
       "status": "research direction",
       "source": null,
-      "next": "Specify nonlinear supply and demand and prove convergence or cycles.",
+      "next": "Classify stability of the lagged scalar recurrence x(t+1)=a x(t)−b x(t−1).",
       "proof_status": "not solved",
       "novelty": "none"
     },
@@ -52,16 +54,17 @@
       "title": "Public debt sustainability under growth and interest uncertainty",
       "status": "research direction",
       "source": null,
-      "next": "Bound debt trajectories under explicit stochastic/interval assumptions.",
+      "next": "Replace uniform contraction by an explicit multi-period bound.",
       "proof_status": "not solved",
-      "novelty": "none"
+      "novelty": "none",
+      "partial_result": "Uniform deterministic envelope over all horizons for time-dependent signed debt dynamics under a contraction and disturbance bound."
     },
     {
       "id": "E07",
       "title": "Systemic financial contagion",
       "status": "research direction",
       "source": null,
-      "next": "Study clearing network uniqueness under bankruptcy costs.",
+      "next": "Identify a contraction condition for a finite capped-payment map with fixed liabilities.",
       "proof_status": "not solved",
       "novelty": "none"
     },
@@ -70,7 +73,7 @@
       "title": "Fair and efficient taxation under heterogeneous responses",
       "status": "research direction",
       "source": null,
-      "next": "Define social welfare, incentives and feasible tax rules; derive impossibility or bounds.",
+      "next": "Define a two-type income model and bound implementable transfers under individual rationality.",
       "proof_status": "not solved",
       "novelty": "none"
     },
@@ -79,7 +82,7 @@
       "title": "Phylogenetic network identifiability beyond restricted classes",
       "status": "documented open direction",
       "source": "https://doi.org/10.1007/s11538-025-01545-8",
-      "next": "Derive identifiable subclasses or prove indistinguishability.",
+      "next": "Compare rooted-tree distance matrices with a one-reticulation convex mixture.",
       "proof_status": "not solved",
       "novelty": "none"
     },
@@ -88,7 +91,7 @@
       "title": "Full phylogenetic network identifiability",
       "status": "candidate open frontier",
       "source": "https://arxiv.org/abs/2607.12919",
-      "next": "Review hypotheses and extend finite graph results.",
+      "next": "Isolate an exact network class and test whether the specified marginal map is injective.",
       "proof_status": "not solved",
       "novelty": "none"
     },
@@ -97,7 +100,7 @@
       "title": "Evolutionary fixation on heterogeneous graphs",
       "status": "research direction",
       "source": null,
-      "next": "Bound absorption probabilities for specified graph families.",
+      "next": "Bound absorption probabilities of a finite neutral random walk using a harmonic function.",
       "proof_status": "not solved",
       "novelty": "none"
     },
@@ -106,16 +109,17 @@
       "title": "Coexistence in ecological interaction networks",
       "status": "research direction",
       "source": null,
-      "next": "Find sufficient persistence conditions for specified discrete dynamics.",
+      "next": "Generalize the invariant-box argument to finite nonnegative interaction matrices.",
       "proof_status": "not solved",
-      "novelty": "none"
+      "novelty": "none",
+      "partial_result": "Verified positive invariant box for two competitive coordinates with time-varying bounded coefficients."
     },
     {
       "id": "B05",
       "title": "Gene regulatory network identifiability",
       "status": "research direction",
       "source": null,
-      "next": "Construct input-output equivalence and distinguishing experiments.",
+      "next": "Classify indistinguishable states in an abstract linear observation system of dimension two.",
       "proof_status": "not solved",
       "novelty": "none"
     },
@@ -124,7 +128,7 @@
       "title": "Protein folding inverse problems",
       "status": "research direction",
       "source": null,
-      "next": "Define a discrete energy landscape and uniqueness/complexity questions; not a claim to predict real proteins.",
+      "next": "Determine when a finite graph energy has a unique minimizer up to graph automorphisms.",
       "proof_status": "not solved",
       "novelty": "none"
     },
@@ -133,7 +137,7 @@
       "title": "Multicellular pattern formation",
       "status": "research direction",
       "source": null,
-      "next": "Study linear stability and nonlinear pattern persistence in reaction diffusion models.",
+      "next": "Give a spectral stability bound for a two-component linear system on an undirected graph.",
       "proof_status": "not solved",
       "novelty": "none"
     },
@@ -142,7 +146,7 @@
       "title": "Aging and damage accumulation",
       "status": "research direction",
       "source": null,
-      "next": "Specify stochastic repair/damage processes and derive lifetime bounds, not human lifespan forecasts.",
+      "next": "Bound expected hitting times in a finite nonnegative Markov chain with a reset state.",
       "proof_status": "not solved",
       "novelty": "none"
     },
@@ -151,7 +155,7 @@
       "title": "Adaptive cancer therapy under evolutionary resistance",
       "status": "documented open direction",
       "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10036119/",
-      "next": "Prove properties of abstract population models and robust control, not treatment recommendations.",
+      "next": "Test a symbolic two-coordinate control invariant under bounded disturbances, without clinical calibration.",
       "proof_status": "not solved",
       "novelty": "none"
     },
@@ -160,7 +164,7 @@
       "title": "Tumor model identifiability",
       "status": "documented open direction",
       "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10036119/",
-      "next": "Test parameter symmetries and observation requirements.",
+      "next": "Characterize scaling symmetries of a sum of two unknown exponential curves.",
       "proof_status": "not solved",
       "novelty": "none"
     },
@@ -169,7 +173,7 @@
       "title": "Epidemic identifiability with prior immunity and under-reporting",
       "status": "documented extension",
       "source": "https://doi.org/10.1007/s11538-026-01656-w",
-      "next": "Known nonidentifiability result is baseline; seek additional measurement conditions.",
+      "next": "Test which observations remove parameter symmetries in a partially observed compartment model.",
       "proof_status": "not solved",
       "novelty": "none"
     },
@@ -178,7 +182,7 @@
       "title": "Robust epidemic control on heterogeneous networks",
       "status": "research direction",
       "source": "https://doi.org/10.1186/s12879-026-12905-7",
-      "next": "Derive thresholds and worst-case bounds for explicit model.",
+      "next": "Derive an abstract contraction bound for products of nonnegative matrices under a common norm.",
       "proof_status": "not solved",
       "novelty": "none"
     },
@@ -187,7 +191,7 @@
       "title": "Antimicrobial resistance population dynamics",
       "status": "research direction",
       "source": null,
-      "next": "Analyze coexistence and selection under abstract assumptions, no experimental protocol.",
+      "next": "Classify fixed points of a two-state stochastic matrix under a fixed transition law.",
       "proof_status": "not solved",
       "novelty": "none"
     },
@@ -196,7 +200,7 @@
       "title": "Alzheimer disease progression models",
       "status": "research direction",
       "source": null,
-      "next": "Study identifiability and stability of abstract progression models, no diagnostic claim.",
+      "next": "Find observationally equivalent parameterizations of a finite hidden-state progression model.",
       "proof_status": "not solved",
       "novelty": "none"
     },
@@ -205,7 +209,7 @@
       "title": "Cardiac electrophysiology and arrhythmia dynamics",
       "status": "research direction",
       "source": null,
-      "next": "Study existence and stability of simplified excitable systems.",
+      "next": "Bound local stability of a discrete two-dimensional excitable map for symbolic parameter intervals.",
       "proof_status": "not solved",
       "novelty": "none"
     },
@@ -214,9 +218,10 @@
       "title": "Medical diagnostic decision theory and identifiability",
       "status": "research direction",
       "source": null,
-      "next": "Bound predictive value under prevalence uncertainty; no individual diagnosis.",
+      "next": "Extend the probability model to correlated uncertainty with explicit feasible sets.",
       "proof_status": "not solved",
-      "novelty": "none"
+      "novelty": "none",
+      "partial_result": "Verified exact worst-corner predictive-value threshold under interval uncertainty. No patient inference or validation."
     }
   ]
 }
