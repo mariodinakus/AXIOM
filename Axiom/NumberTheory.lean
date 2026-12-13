@@ -87,4 +87,94 @@ theorem one_runner_positive (v : ℝ) (hv : v ≠ 0) :
   field_simp
   <;> ring
 
+
+-- A perfect cuboid has at most one odd edge.
+theorem cuboid_at_most_one_odd (a b c x y z : ℕ)
+    (hab : a^2+b^2=x^2) (hac : a^2+c^2=y^2) (hbc : b^2+c^2=z^2) :
+    ¬ (a % 2 = 1 ∧ b % 2 = 1) ∧ ¬ (a % 2 = 1 ∧ c % 2 = 1) ∧
+      ¬ (b % 2 = 1 ∧ c % 2 = 1) := by
+  have odd4 : ∀ n : ℕ, n % 2 = 1 → n % 4 = 1 ∨ n % 4 = 3 := by omega
+  refine ⟨?_, ?_, ?_⟩ <;> rintro ⟨h₁, h₂⟩
+  · exact no_two_odd_squares a b x (odd4 a h₁) (odd4 b h₂) hab
+  · exact no_two_odd_squares a c y (odd4 a h₁) (odd4 c h₂) hac
+  · exact no_two_odd_squares b c z (odd4 b h₁) (odd4 c h₂) hbc
+
+-- Classical residue class n = 2 mod 3:
+-- 4/(3k+2) = 1/(3k+2) + 1/(k+1) + 1/((3k+2)(k+1)).
+theorem straus_two_mod_three (k : ℕ) : Egyptian (3*k+2) := by
+  refine ⟨3*k+2, k+1, (3*k+2)*(k+1), by omega, by omega, by positivity, ?_⟩
+  push_cast
+  have h₁ : (k : ℚ)+1 ≠ 0 := by positivity
+  have h₂ : 3*(k : ℚ)+2 ≠ 0 := by positivity
+  field_simp
+  ring
+
+-- Classical residue class n = 5 mod 8:
+-- 4/(8k+5) = 1/(2k+2) + 1/((8k+5)(k+1)) + 1/(2(8k+5)(k+1)).
+theorem straus_five_mod_eight (k : ℕ) : Egyptian (8*k+5) := by
+  refine ⟨2*k+2, (8*k+5)*(k+1), 2*(8*k+5)*(k+1), by omega, by positivity,
+    by positivity, ?_⟩
+  push_cast
+  have h₁ : (k : ℚ)+1 ≠ 0 := by positivity
+  have h₂ : 8*(k : ℚ)+5 ≠ 0 := by positivity
+  field_simp
+  ring
+
+-- Every n ≥ 2 outside the class 1 mod 24 has an elementary decomposition.
+theorem straus_not_one_mod_24 (n : ℕ) (hn : 2 ≤ n) (h : n % 24 ≠ 1) :
+    Egyptian n := by
+  by_cases h2 : n % 2 = 0
+  · have e : n = 2*(n/2) := by omega
+    rw [e]; exact straus_even _ (by omega)
+  by_cases h3 : n % 3 = 0
+  · have e : n = 3*(n/3) := by omega
+    rw [e]; exact straus_multiple_three _ (by omega)
+  by_cases h4 : n % 4 = 3
+  · have e : n = 4*(n/4)+3 := by omega
+    rw [e]; exact straus_three_mod_four _
+  by_cases h5 : n % 3 = 2
+  · have e : n = 3*(n/3)+2 := by omega
+    rw [e]; exact straus_two_mod_three _
+  by_cases h6 : n % 8 = 5
+  · have e : n = 8*(n/8)+5 := by omega
+    rw [e]; exact straus_five_mod_eight _
+  omega
+
+-- Reduction (known): Erdős–Straus is equivalent to its prime cases p ≡ 1 mod 24.
+-- This is a reformulation, not a proof of the conjecture.
+theorem erdos_straus_iff_primes_one_mod_24 :
+    ErdosStraus ↔ ∀ p : ℕ, p.Prime → p % 24 = 1 → Egyptian p := by
+  constructor
+  · intro h p hp _
+    exact h p hp.two_le
+  · intro h n hn
+    have hp : (Nat.minFac n).Prime := Nat.minFac_prime (by omega)
+    have hdvd := Nat.minFac_dvd n
+    have hpos : 0 < n / Nat.minFac n :=
+      Nat.div_pos (Nat.minFac_le (by omega)) hp.pos
+    have e : n = Nat.minFac n * (n / Nat.minFac n) :=
+      (Nat.mul_div_cancel' hdvd).symm
+    rw [e]
+    apply straus_scale _ _ hpos
+    by_cases h24 : Nat.minFac n % 24 = 1
+    · exact h hp h24
+    · exact straus_not_one_mod_24 _ hp.two_le h24
+
+-- Lonely runner with the true circle metric (distance to nearest integer):
+-- a single nonzero relative speed reaches the maximal distance 1/2.
+noncomputable def distNearest (x : ℝ) : ℝ := |x - round x|
+
+theorem one_runner_nearest (v : ℝ) (hv : v ≠ 0) :
+    ∃ t : ℝ, 0 < t ∧ distNearest (t*v) = 1/2 := by
+  refine ⟨1/(2*|v|), by positivity, ?_⟩
+  rcases lt_or_gt_of_ne hv with h | h
+  · have hv' : 1/(2*|v|)*v = -1/2 := by
+      rw [abs_of_neg h]; field_simp
+    rw [hv', distNearest, round_eq]
+    norm_num
+  · have hv' : 1/(2*|v|)*v = 1/2 := by
+      rw [abs_of_pos h]; field_simp
+    rw [hv', distNearest, round_eq]
+    norm_num
+
 end Axiom

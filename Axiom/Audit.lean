@@ -42,3 +42,9 @@ import Axiom.Medicine
 #print axioms Axiom.Biology.selection_strict
 #print axioms Axiom.Medicine.sir_nonnegative
 #print axioms Axiom.Medicine.reporting_nonidentifiable
+#print axioms Axiom.cuboid_at_most_one_odd
+#print axioms Axiom.straus_two_mod_three
+#print axioms Axiom.straus_five_mod_eight
+#print axioms Axiom.straus_not_one_mod_24
+#print axioms Axiom.erdos_straus_iff_primes_one_mod_24
+#print axioms Axiom.one_runner_nearest

@@ -62,7 +62,7 @@ theorem efx_small_goods (n m : ℕ) (hm : m ≤ n) (v : Fin n → Fin m → ℝ)
   refine ⟨a, efx_injective v a hv ?_⟩
   intro i j h
   apply Fin.ext
-  exact congrArg Fin.val h
+  simpa [a] using congrArg Fin.val h
 
 -- The debt stabilization inequality is necessary as well as sufficient.
 theorem debt_nonincrease_iff (b r g s : ℝ) (hg : 0 < 1+g) :
