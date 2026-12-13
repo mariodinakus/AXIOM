@@ -28,7 +28,8 @@ theorem radial_force_linearization (d : ℕ) (c : ℝ) :
   · have h := (((hasDerivAt_pow d (1 : ℝ)).sub (hasDerivAt_pow 4 1)).const_mul c).div
       (hasDerivAt_pow (d+3) 1) (by simp)
     unfold radialForce
-    convert h using 1 <;> norm_num
+    convert h using 1
+    norm_num
 
 theorem radial_restoring_iff (d : ℕ) (c : ℝ) (hc : 0 < c) :
     deriv (radialForce d c) 1 < 0 ↔ d < 4 := by
@@ -131,7 +132,7 @@ theorem predictive_worst_corner (P S F τ : ℝ)
 -- Both readings can now have an independent, bounded error.
 theorem two_channel_both_noisy (q r x y u v ε δ : ℝ) (hqr : q ≠ r)
     (hs : |(x+y)-(u+v)| ≤ δ) (hw : |(q*x+r*y)-(q*u+r*v)| ≤ ε) :
-    |x-u| ≤ (ε+|r|*δ)/|q-r| ∧ |y-v| ≤ (ε+|q|*δ)/|q-r| := by
+    |x-u| ≤ (ε+|r| * δ)/|q-r| ∧ |y-v| ≤ (ε+|q| * δ)/|q-r| := by
   have hp := abs_pos.mpr (sub_ne_zero.mpr hqr)
   constructor
   · apply (le_div_iff₀ hp).mpr

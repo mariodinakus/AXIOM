@@ -1,3 +1,4 @@
+import Axiom.SunSquares
 import Axiom.FiniteSieve
 import Axiom.ModelBounds
 import Axiom.IntegerCertificates
@@ -139,3 +140,9 @@ import Axiom.Medicine
 #print axioms Axiom.ResearchCases.cover_density
 #print axioms Axiom.ResearchCases.prime_window_six
 #print axioms Axiom.ResearchCases.prime_window_11_to_14
+#print axioms Axiom.ResearchCases.eight_four_even
+#print axioms Axiom.ResearchCases.sun_half
+#print axioms Axiom.ResearchCases.sun_descent
+#print axioms Axiom.ResearchCases.sun_base_exclusion
+#print axioms Axiom.ResearchCases.sun_exceptional_zero
+#print axioms Axiom.ResearchCases.sun_reduced_iff
