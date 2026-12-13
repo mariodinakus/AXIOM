@@ -1,0 +1,429 @@
+{
+  "as_of": "2026-12-13",
+  "status": "candidate; current literature and exact formal statement must be checked before proof search",
+  "source": "https://github.com/epoch-research/LeanOpenProblems-results",
+  "erdos": [
+    {
+      "key": "Erdos3.erdos_3",
+      "number": 3,
+      "url": "https://www.erdosproblems.com/3",
+      "status": "candidate"
+    },
+    {
+      "key": "Erdos5.erdos_5",
+      "number": 5,
+      "url": "https://www.erdosproblems.com/5",
+      "status": "candidate"
+    },
+    {
+      "key": "Erdos7.erdos_7",
+      "number": 7,
+      "url": "https://www.erdosproblems.com/7",
+      "status": "candidate"
+    },
+    {
+      "key": "Erdos20.erdos_20",
+      "number": 20,
+      "url": "https://www.erdosproblems.com/20",
+      "status": "candidate"
+    },
+    {
+      "key": "Erdos23.erdos_23",
+      "number": 23,
+      "url": "https://www.erdosproblems.com/23",
+      "status": "candidate"
+    },
+    {
+      "key": "Erdos28.erdos_28",
+      "number": 28,
+      "url": "https://www.erdosproblems.com/28",
+      "status": "candidate"
+    },
+    {
+      "key": "Erdos30.erdos_30",
+      "number": 30,
+      "url": "https://www.erdosproblems.com/30",
+      "status": "candidate"
+    },
+    {
+      "key": "Erdos39.erdos_39",
+      "number": 39,
+      "url": "https://www.erdosproblems.com/39",
+      "status": "candidate"
+    },
+    {
+      "key": "Erdos41.erdos_41",
+      "number": 41,
+      "url": "https://www.erdosproblems.com/41",
+      "status": "candidate"
+    },
+    {
+      "key": "Erdos52.erdos_52",
+      "number": 52,
+      "url": "https://www.erdosproblems.com/52",
+      "status": "candidate"
+    },
+    {
+      "key": "Erdos61.erdos_61",
+      "number": 61,
+      "url": "https://www.erdosproblems.com/61",
+      "status": "candidate"
+    },
+    {
+      "key": "Erdos68.erdos_68",
+      "number": 68,
+      "url": "https://www.erdosproblems.com/68",
+      "status": "candidate"
+    },
+    {
+      "key": "Erdos86.erdos_86",
+      "number": 86,
+      "url": "https://www.erdosproblems.com/86",
+      "status": "candidate"
+    },
+    {
+      "key": "Erdos89.erdos_89",
+      "number": 89,
+      "url": "https://www.erdosproblems.com/89",
+      "status": "candidate"
+    },
+    {
+      "key": "Erdos107.erdos_107",
+      "number": 107,
+      "url": "https://www.erdosproblems.com/107",
+      "status": "candidate"
+    },
+    {
+      "key": "Erdos120.erdos_120",
+      "number": 120,
+      "url": "https://www.erdosproblems.com/120",
+      "status": "candidate"
+    },
+    {
+      "key": "Erdos128.erdos_128",
+      "number": 128,
+      "url": "https://www.erdosproblems.com/128",
+      "status": "candidate"
+    },
+    {
+      "key": "Erdos172.erdos_172",
+      "number": 172,
+      "url": "https://www.erdosproblems.com/172",
+      "status": "candidate"
+    },
+    {
+      "key": "Erdos181.erdos_181",
+      "number": 181,
+      "url": "https://www.erdosproblems.com/181",
+      "status": "candidate"
+    },
+    {
+      "key": "Erdos208.erdos_208.parts.i",
+      "number": 208,
+      "url": "https://www.erdosproblems.com/208",
+      "status": "candidate"
+    }
+  ],
+  "oeis": [
+    {
+      "key": "A055487_conjecture",
+      "id": "A055487",
+      "url": "https://oeis.org/A055487",
+      "status": "candidate"
+    },
+    {
+      "key": "A070823_conjecture",
+      "id": "A070823",
+      "url": "https://oeis.org/A070823",
+      "status": "candidate"
+    },
+    {
+      "key": "A096535_occurs_infinitely_often",
+      "id": "A096535",
+      "url": "https://oeis.org/A096535",
+      "status": "candidate"
+    },
+    {
+      "key": "A211420_general_divisibility_conjecture",
+      "id": "A211420",
+      "url": "https://oeis.org/A211420",
+      "status": "candidate"
+    },
+    {
+      "key": "A224515_conjecture_existence",
+      "id": "A224515",
+      "url": "https://oeis.org/A224515",
+      "status": "candidate"
+    },
+    {
+      "key": "A230241_conjecture",
+      "id": "A230241",
+      "url": "https://oeis.org/A230241",
+      "status": "candidate"
+    },
+    {
+      "key": "A230507_conjecture_part_ii",
+      "id": "A230507",
+      "url": "https://oeis.org/A230507",
+      "status": "candidate"
+    },
+    {
+      "key": "A233544_conjecture_i",
+      "id": "A233544",
+      "url": "https://oeis.org/A233544",
+      "status": "candidate"
+    },
+    {
+      "key": "A233864_conjecture_i",
+      "id": "A233864",
+      "url": "https://oeis.org/A233864",
+      "status": "candidate"
+    },
+    {
+      "key": "A253187.universal_sum_conjecture",
+      "id": "A253187",
+      "url": "https://oeis.org/A253187",
+      "status": "candidate"
+    },
+    {
+      "key": "A262403_conjecture_ii_distinctness",
+      "id": "A262403",
+      "url": "https://oeis.org/A262403",
+      "status": "candidate"
+    },
+    {
+      "key": "A262446_conjecture_verified_upto_10e5",
+      "id": "A262446",
+      "url": "https://oeis.org/A262446",
+      "status": "candidate"
+    },
+    {
+      "key": "A264025_conjecture_i",
+      "id": "A264025",
+      "url": "https://oeis.org/A264025",
+      "status": "candidate"
+    },
+    {
+      "key": "A270966_conjecture",
+      "id": "A270966",
+      "url": "https://oeis.org/A270966",
+      "status": "candidate"
+    },
+    {
+      "key": "A273021_conjecture_i",
+      "id": "A273021",
+      "url": "https://oeis.org/A273021",
+      "status": "candidate"
+    },
+    {
+      "key": "A273110_conjecture",
+      "id": "A273110",
+      "url": "https://oeis.org/A273110",
+      "status": "candidate"
+    },
+    {
+      "key": "A274274_conjecture_i",
+      "id": "A274274",
+      "url": "https://oeis.org/A274274",
+      "status": "candidate"
+    },
+    {
+      "key": "A275460_is_integral",
+      "id": "A275460",
+      "url": "https://oeis.org/A275460",
+      "status": "candidate"
+    },
+    {
+      "key": "A277223_conjecture",
+      "id": "A277223",
+      "url": "https://oeis.org/A277223",
+      "status": "candidate"
+    },
+    {
+      "key": "A279056_conjecture_ii",
+      "id": "A279056",
+      "url": "https://oeis.org/A279056",
+      "status": "candidate"
+    },
+    {
+      "key": "A281977_verified_up_to_1e6",
+      "id": "A281977",
+      "url": "https://oeis.org/A281977",
+      "status": "candidate"
+    },
+    {
+      "key": "A289827_conjecture_bounded_by_10",
+      "id": "A289827",
+      "url": "https://oeis.org/A289827",
+      "status": "candidate"
+    },
+    {
+      "key": "A301376_conjecture",
+      "id": "A301376",
+      "url": "https://oeis.org/A301376",
+      "status": "candidate"
+    },
+    {
+      "key": "A306477_conjecture",
+      "id": "A306477",
+      "url": "https://oeis.org/A306477",
+      "status": "candidate"
+    },
+    {
+      "key": "A308403.conjecture_1_verified_up_to_10_pow_10",
+      "id": "A308403",
+      "url": "https://oeis.org/A308403",
+      "status": "candidate"
+    },
+    {
+      "key": "A308403.conjecture_2_counterexample",
+      "id": "A308403",
+      "url": "https://oeis.org/A308403",
+      "status": "candidate"
+    },
+    {
+      "key": "A309132_conjecture_carmichael",
+      "id": "A309132",
+      "url": "https://oeis.org/A309132",
+      "status": "candidate"
+    },
+    {
+      "key": "A309391_conjecture",
+      "id": "A309391",
+      "url": "https://oeis.org/A309391",
+      "status": "candidate"
+    },
+    {
+      "key": "A317940_f_nonnegative",
+      "id": "A317940",
+      "url": "https://oeis.org/A317940",
+      "status": "candidate"
+    },
+    {
+      "key": "A335226_conjecture",
+      "id": "A335226",
+      "url": "https://oeis.org/A335226",
+      "status": "candidate"
+    },
+    {
+      "key": "A335624_conjecture_zero_iff",
+      "id": "A335624",
+      "url": "https://oeis.org/A335624",
+      "status": "candidate"
+    },
+    {
+      "key": "A338238_infinitely_often_primorial_conjecture",
+      "id": "A338238",
+      "url": "https://oeis.org/A338238",
+      "status": "candidate"
+    },
+    {
+      "key": "A341092_conjecture_2",
+      "id": "A341092",
+      "url": "https://oeis.org/A341092",
+      "status": "candidate"
+    },
+    {
+      "key": "A343812_conjecture",
+      "id": "A343812",
+      "url": "https://oeis.org/A343812",
+      "status": "candidate"
+    },
+    {
+      "key": "A344989_conjecture_heuristic_zero",
+      "id": "A344989",
+      "url": "https://oeis.org/A344989",
+      "status": "candidate"
+    },
+    {
+      "key": "A357565_conjecture_2",
+      "id": "A357565",
+      "url": "https://oeis.org/A357565",
+      "status": "candidate"
+    },
+    {
+      "key": "A357674_conjecture_1",
+      "id": "A357674",
+      "url": "https://oeis.org/A357674",
+      "status": "candidate"
+    },
+    {
+      "key": "A361711_conjecture",
+      "id": "A361711",
+      "url": "https://oeis.org/A361711",
+      "status": "candidate"
+    },
+    {
+      "key": "A365179_conjecture_1",
+      "id": "A365179",
+      "url": "https://oeis.org/A365179",
+      "status": "candidate"
+    },
+    {
+      "key": "A379240_conjecture_equality",
+      "id": "A379240",
+      "url": "https://oeis.org/A379240",
+      "status": "candidate"
+    },
+    {
+      "key": "A381358_limit_exists",
+      "id": "A381358",
+      "url": "https://oeis.org/A381358",
+      "status": "candidate"
+    },
+    {
+      "key": "A382590_conjecture_kth_prime_factor_is_eventually_periodic",
+      "id": "A382590",
+      "url": "https://oeis.org/A382590",
+      "status": "candidate"
+    },
+    {
+      "key": "a007406_conjecture_0",
+      "id": "A007406",
+      "url": "https://oeis.org/A007406",
+      "status": "candidate"
+    },
+    {
+      "key": "a084046_conjecture_0",
+      "id": "A084046",
+      "url": "https://oeis.org/A084046",
+      "status": "candidate"
+    },
+    {
+      "key": "a091669_conjecture_primitive_root",
+      "id": "A091669",
+      "url": "https://oeis.org/A091669",
+      "status": "candidate"
+    },
+    {
+      "key": "a251758_conjecture_first_occurrences",
+      "id": "A251758",
+      "url": "https://oeis.org/A251758",
+      "status": "candidate"
+    },
+    {
+      "key": "a275298_conjecture_i_positivity",
+      "id": "A275298",
+      "url": "https://oeis.org/A275298",
+      "status": "candidate"
+    },
+    {
+      "key": "a306439_conjecture_1",
+      "id": "A306439",
+      "url": "https://oeis.org/A306439",
+      "status": "candidate"
+    },
+    {
+      "key": "a325046_odd_terms_at_k_times_k_plus_1",
+      "id": "A325046",
+      "url": "https://oeis.org/A325046",
+      "status": "candidate"
+    },
+    {
+      "key": "a_n_is_defined_for_all_n",
+      "id": "A117545",
+      "url": "https://oeis.org/A117545",
+      "status": "candidate"
+    }
+  ]
+}

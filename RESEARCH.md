@@ -1,0 +1,30 @@
+# Research ledger — 2026-12-13
+
+Proof status: DRAFT → kernel checked → statement fidelity reviewed. Novelty is a separate axis: known / reproduction / candidate new / independently reviewed. A passing build is not evidence of novelty. Never label an unresolved theorem solved on a finite test or weakened statement.
+
+| Track | Initial output | Status | Novelty |
+|---|---|---|---|
+| Erdős (20) | Candidate IDs in research/targets.json; excludes accepted cases listed in benchmark README | literature triage | none |
+| OEIS (50) | Candidate IDs in research/targets.json; not verified open today | literature triage | none |
+| Perfect cuboid | mod-4 obstruction | draft | known |
+| Erdős–Gyárfás | K4 base case, full statement | draft | known |
+| Erdős–Straus | multiples of 2 and 3, full statement | draft | known |
+| Lonely runner | one relative runner | draft | known |
+| SIC-POVM | tetrahedral Bloch geometry | draft | known |
+| Maximal entanglement | Bell reduced entries | draft | known |
+| Spatial dimension | conditional radial stability sign | draft | known, conditional |
+| Arrow of time | reversible counterexample to universal monotonicity | draft | elementary |
+
+Next: reconcile each candidate against current primary catalog, copy exact upstream formal specification with provenance and license, exclude previously solved cases, develop reductions and independent proof attempts. For cuboid, strengthen parity to at most one odd edge. For Straus, cover more residue classes. For lonely runner, use distance-to-nearest-integer and positive time. For SIC, bridge Bloch geometry to positive rank-one operators and extend dimensions. For AME, specify (n,d) and all balanced reductions. For dimension selection, derive stability from an explicit effective potential and test d=2; do not claim uniqueness. For arrow of time, define entropy and coarse-graining and identify necessary initial-condition assumptions.
+
+## Literature and sources
+- https://arxiv.org/abs/2605.22763 — AI-driven formal proof search, 9/353 Erdős and 44/492 OEIS reported.
+- https://arxiv.org/abs/2608.11941 — OEIS Open benchmark.
+- https://github.com/epoch-research/LeanOpenProblems-results — candidate provenance and accepted attempts. Benchmark snapshot is not the current mathematical status.
+- https://www.erdosproblems.com/ — current Erdős catalog.
+- https://oeis.org/ — original sequence and conjecture provenance.
+- https://github.com/google-deepmind/formal-conjectures — upstream formal statements.
+- https://github.com/leanprover-community/physlib/commit/9dca6d9983e26ee5c4f7d78fb76cc866ce4b37f0 — pinned physics dependency; physics library not yet used by the initial algebraic modules.
+
+## Verification
+Build and print axioms; reject placeholders and nonstandard axioms. Initial proof scripts are not yet verified. No claim of original mathematical discovery.

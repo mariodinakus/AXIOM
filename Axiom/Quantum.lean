@@ -1,0 +1,25 @@
+import Mathlib
+namespace Axiom
+
+-- Unnormalized tetrahedral Bloch vectors (squared norm 3).
+def dot3 (a b : ℝ × ℝ × ℝ) : ℝ :=
+  a.1*b.1 + a.2.1*b.2.1 + a.2.2*b.2.2
+
+-- Known qubit SIC geometry: pairwise dot product -1 before normalization.
+theorem tetrahedral_geometry :
+    let a : ℝ × ℝ × ℝ := (1,1,1)
+    let b : ℝ × ℝ × ℝ := (1,-1,-1)
+    let c : ℝ × ℝ × ℝ := (-1,1,-1)
+    let d : ℝ × ℝ × ℝ := (-1,-1,1)
+    dot3 a a = 3 ∧ dot3 b b = 3 ∧ dot3 c c = 3 ∧ dot3 d d = 3 ∧
+    dot3 a b = -1 ∧ dot3 a c = -1 ∧ dot3 a d = -1 ∧
+    dot3 b c = -1 ∧ dot3 b d = -1 ∧ dot3 c d = -1 := by
+  norm_num [dot3]
+
+-- Bell-state reduced density matrix entries, real amplitudes and one subsystem.
+-- This is an elementary algebraic precursor, not a multipartite AME proof.
+theorem bell_reduced_entries (a : ℝ) (ha : a*a = 1/2) :
+    a*a + 0*0 = 1/2 ∧ a*0 + 0*a = 0 ∧ 0*0 + a*a = 1/2 := by
+  simpa [ha]
+
+end Axiom

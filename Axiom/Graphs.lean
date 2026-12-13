@@ -1,0 +1,27 @@
+import Mathlib
+namespace Axiom
+
+-- A finite undirected graph with min-degree at least three should contain
+-- a simple cycle whose length is a power of two (at least four).
+-- This model uses a symmetric irreflexive adjacency relation on Fin n.
+def PowerCycle {n : ℕ} (adj : Fin n → Fin n → Prop) : Prop :=
+  ∃ k : ℕ, 2 ≤ k ∧ ∃ f : Fin (2^k) → Fin n,
+    Function.Injective f ∧
+    ∀ i j : Fin (2^k), j.val = (i.val+1) % (2^k) → adj (f i) (f j)
+
+def ErdosGyarfas : Prop :=
+  ∀ n : ℕ, 0 < n → ∀ adj : Fin n → Fin n → Prop,
+    (∀ i j, adj i j ↔ adj j i) →
+    (∀ i, ¬ adj i i) →
+    (∀ i, ∃ a b c, a ≠ b ∧ a ≠ c ∧ b ≠ c ∧ adj i a ∧ adj i b ∧ adj i c) →
+    PowerCycle adj
+
+-- Known base case: K4 has a 4-cycle.
+theorem complete_four_cycle : PowerCycle (fun i j : Fin 4 => i ≠ j) := by
+  refine ⟨2, by decide, fun i => i, fun _ _ h => h, ?_⟩
+  intro i j h
+  intro he
+  subst j
+  fin_cases i <;> simp at h
+
+end Axiom

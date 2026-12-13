@@ -1,0 +1,58 @@
+import Mathlib
+namespace Axiom
+
+-- Classical perfect cuboid equations; all lengths strictly positive.
+def PerfectCuboid : Prop :=
+  ∃ a b c x y z w : ℕ, 0 < a ∧ 0 < b ∧ 0 < c ∧
+    a^2+b^2=x^2 ∧ a^2+c^2=y^2 ∧ b^2+c^2=z^2 ∧ a^2+b^2+c^2=w^2
+
+-- Known obstruction: the sum of two odd squares cannot be a square.
+theorem square_mod_four (n : ℕ) : n^2 % 4 = 0 ∨ n^2 % 4 = 1 := by
+  rw [Nat.pow_mod]
+  have h : n % 4 < 4 := Nat.mod_lt _ (by decide)
+  interval_cases (n % 4) <;> decide
+
+theorem no_two_odd_squares (a b c : ℕ) (ha : a % 4 = 1 ∨ a % 4 = 3)
+    (hb : b % 4 = 1 ∨ b % 4 = 3) : a^2 + b^2 ≠ c^2 := by
+  intro h
+  have ha' : a^2 % 4 = 1 := by
+    rw [Nat.pow_mod]
+    rcases ha with ha | ha <;> rw [ha] <;> decide
+  have hb' : b^2 % 4 = 1 := by
+    rw [Nat.pow_mod]
+    rcases hb with hb | hb <;> rw [hb] <;> decide
+  have hh := congrArg (fun n : ℕ => n % 4) h
+  change (a^2 + b^2) % 4 = c^2 % 4 at hh
+  rw [Nat.add_mod, ha', hb'] at hh
+  rcases square_mod_four c with hc | hc <;> omega
+
+-- Rational form of Erdős–Straus, with positive integer denominators.
+def Egyptian (n : ℕ) : Prop :=
+  ∃ x y z : ℕ, 0 < x ∧ 0 < y ∧ 0 < z ∧
+    (4 : ℚ) / n = 1 / x + 1 / y + 1 / z
+
+def ErdosStraus : Prop := ∀ n : ℕ, 2 ≤ n → Egyptian n
+
+-- Standard families: 4/(2k) = 1/k+1/(2k)+1/(2k).
+theorem straus_even (k : ℕ) (hk : 0 < k) : Egyptian (2*k) := by
+  refine ⟨k, 2*k, 2*k, hk, by omega, by omega, ?_⟩
+  have hq : (k : ℚ) ≠ 0 := by exact_mod_cast (Nat.ne_of_gt hk)
+  push_cast
+  field_simp
+  <;> ring
+
+-- 4/(3k) = 1/k + 1/(6k) + 1/(6k).
+theorem straus_multiple_three (k : ℕ) (hk : 0 < k) : Egyptian (3*k) := by
+  refine ⟨k, 6*k, 6*k, hk, by omega, by omega, ?_⟩
+  have hq : (k : ℚ) ≠ 0 := by exact_mod_cast (Nat.ne_of_gt hk)
+  push_cast
+  field_simp
+  <;> ring
+
+-- One relative runner; full conjecture has multiple simultaneous constraints.
+theorem one_runner (v : ℝ) (hv : v ≠ 0) : ∃ t : ℝ, t*v = 1/2 := by
+  refine ⟨1/(2*v), ?_⟩
+  field_simp
+  <;> ring
+
+end Axiom

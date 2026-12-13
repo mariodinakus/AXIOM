@@ -1,0 +1,16 @@
+name = "axiom"
+version = "0.1.0"
+defaultTargets = ["Axiom"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.36.0"
+
+[[require]]
+name = "Physlib"
+git = "https://github.com/leanprover-community/physlib.git"
+rev = "9dca6d9983e26ee5c4f7d78fb76cc866ce4b37f0"
+
+[[lean_lib]]
+name = "Axiom"
