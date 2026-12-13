@@ -143,4 +143,71 @@ theorem identical_efx_transfer_descent (x y w : ℝ)
 theorem zero_transfer_potential (x y : ℝ) :
     (x+0)^2+(y-0)^2=x^2+y^2 := by ring
 
+
+-- Equivalent additive EFX certificate in terms of whole-bundle values.
+theorem efx_iff_bundle_gap {n m : ℕ} (v : Fin n → Fin m → ℝ)
+    (a : Fin m → Fin n) :
+    EFX v a ↔ ∀ (i j : Fin n) (g : Fin m), a g = j →
+      bundleValue v a i j ≤ bundleValue v a i i + v i g := by
+  have he (i j : Fin n) (g : Fin m) (hg : a g=j) :
+      Finset.sum (Finset.univ.filter (fun h => a h=j ∧ h≠g)) (v i)
+        + v i g = bundleValue v a i j := by
+    let B : Finset (Fin m) := Finset.univ.filter (fun h => a h=j)
+    have hm : g ∈ B := by simp [B,hg]
+    have hs : B.erase g = Finset.univ.filter (fun h => a h=j ∧ h≠g) := by
+      ext h
+      simp [B,and_comm]
+    unfold bundleValue
+    change _ = B.sum (v i)
+    rw [← hs]
+    exact Finset.sum_erase_add _ _ hm
+  constructor
+  · intro h i j g hg
+    have hh := h i j g hg
+    linarith [he i j g hg]
+  · intro h i j g hg
+    have hh := h i j g hg
+    linarith [he i j g hg]
+
+-- Greedy induction at the utility-matrix level. An unenvied recipient
+-- receives the next good, whose value to every observer is no greater
+-- than any previously assigned good. This preserves the EFX inequalities.
+def utilityUpdate {α : Type*} [DecidableEq α]
+    (L : α → α → ℝ) (w : α → ℝ) (r : α) (i j : α) : ℝ :=
+  L i j + if j=r then w i else 0
+
+theorem ranked_efx_step {α β : Type*} [DecidableEq α]
+    (L : α → α → ℝ) (v : α → β → ℝ) (A : α → β → Prop)
+    (r : α) (g : β)
+    (hn : ∀ i, 0 ≤ v i g)
+    (hprev : ∀ i j h, A j h → L i j ≤ L i i+v i h)
+    (hunenvied : ∀ i, L i r ≤ L i i)
+    (hrank : ∀ i j h, A j h → v i g ≤ v i h) :
+    ∀ i j h, (A j h ∨ (j=r ∧ h=g)) →
+      utilityUpdate L (fun k => v k g) r i j ≤
+        utilityUpdate L (fun k => v k g) r i i+v i h := by
+  intro i j h hh
+  have hown : L i i ≤ utilityUpdate L (fun k => v k g) r i i := by
+    unfold utilityUpdate
+    split <;> linarith [hn i]
+  rcases hh with ha | ⟨hj,hg⟩
+  · by_cases hj : j=r
+    · subst j
+      have hu : utilityUpdate L (fun k => v k g) r i r = L i r+v i g := by
+        simp [utilityUpdate]
+      rw [hu]
+      linarith [hunenvied i,hrank i r h ha]
+    · have hp := hprev i j h ha
+      have hu : utilityUpdate L (fun k => v k g) r i j = L i j := by
+        simp [utilityUpdate,hj]
+      rw [hu]
+      linarith
+  · subst j
+    subst h
+    have hp := hunenvied i
+    have hu : utilityUpdate L (fun k => v k g) r i r = L i r+v i g := by
+      simp [utilityUpdate]
+    rw [hu]
+    linarith
+
 end Axiom.Economics

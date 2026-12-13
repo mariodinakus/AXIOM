@@ -100,3 +100,10 @@ import Axiom.Medicine
 #print axioms Axiom.Biology.transfer_difference
 #print axioms Axiom.Medicine.calibrated_observation_error
 #print axioms Axiom.involution_uniform_growth_impossible
+#print axioms Axiom.Economics.efx_iff_bundle_gap
+#print axioms Axiom.Economics.ranked_efx_step
+#print axioms Axiom.third_integer_distance
+#print axioms Axiom.harmonic_two_runners
+#print axioms Axiom.Medicine.two_channel_noise_bound
+#print axioms Axiom.Biology.selection_endpoints
+#print axioms Axiom.two_step_growth_bound

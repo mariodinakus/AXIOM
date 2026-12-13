@@ -95,4 +95,12 @@ theorem involution_uniform_growth_impossible {α : Type*} (T : α → α)
   rw [hT x] at h₂
   linarith
 
+
+-- Even without exact recurrence, a uniform growth bound forces a
+-- corresponding lower bound on the observable after two steps.
+theorem two_step_growth_bound {α : Type*} (T : α → α) (S : α → ℝ)
+    (x : α) (δ : ℝ) (h : ∀ y, S y+δ ≤ S (T y)) :
+    S x+2*δ ≤ S (T (T x)) := by
+  linarith [h x,h (T x)]
+
 end Axiom

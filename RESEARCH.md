@@ -55,3 +55,6 @@ CI #12 successful (85 theorem targets). Exact local covering sieve reduces 44 su
 
 ## Sprint 8
 Run #14 passed 86 targets. A289827: exact integer wheel computations excluded lengths 11..300 for starts n>=m; longer lengths remain, novelty not established. Seven Lean drafts added (93 audit targets), including small wheel and EFX potential lemmas, model error bound, population identity and reversible obstruction. Updated progress registry. No full open conjecture resolved. See research/SPRINT8.md.
+
+## Sprint 9
+CI #16 passed 93 theorem targets. Seven new drafts (100 total), including EFX gap equivalence and ranked greedy step, exact harmonic runner witness, calibrated two-channel noise, selection endpoints and two-step growth. Actual exact finite experiments: A289827 excludes 170 additional lengths (301..1000 range, 530 remaining), through 398 contiguous; 23-wheel attempt timed out. Pascal rows 401..800, 18,726,700 pairs, zero counterexamples. No novelty claim; no full open problem solved. See research/SPRINT9.md.

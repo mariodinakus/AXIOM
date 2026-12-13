@@ -101,4 +101,20 @@ theorem calibrated_observation_error (q x y ε : ℝ) (hq : 0 < q)
   rw [he] at h
   linarith
 
+
+-- Stability of the first component in two-channel linear recovery.
+-- Difference in the weighted observation is amplified by 1/|q-r|
+-- when the total observation is exact.
+theorem two_channel_noise_bound (q r x y u v ε : ℝ)
+    (hqr : q ≠ r) (ht : x+y=u+v)
+    (hnoise : |(q*x+r*y)-(q*u+r*v)| ≤ ε) :
+    |x-u| ≤ ε/|q-r| := by
+  have hp : 0 < |q-r| := abs_pos.mpr (sub_ne_zero.mpr hqr)
+  have he : (q*x+r*y)-(q*u+r*v)=(q-r)*(x-u) := by
+    have hz : r*(x+y-u-v)=0 := by rw [show x+y-u-v=0 by linarith]; ring
+    nlinarith
+  rw [he,abs_mul] at hnoise
+  apply (le_div_iff₀ hp).2
+  linarith [hnoise]
+
 end Axiom.Medicine

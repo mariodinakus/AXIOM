@@ -84,4 +84,10 @@ theorem transfer_difference (x y p : ℝ) :
   simp [transfer]
   <;> ring
 
+
+-- With positive fitness, selection preserves exact endpoints.
+theorem selection_endpoints (w₁ w₂ : ℝ) (h₁ : w₁ ≠ 0) :
+    selection 0 w₁ w₂ = 0 ∧ selection 1 w₁ w₂ = 1 := by
+  constructor <;> simp [selection,h₁]
+
 end Axiom.Biology

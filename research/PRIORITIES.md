@@ -20,3 +20,6 @@ CI #12 passed 85 targets. Progress tracker covers all 102 entries. Local Erdős 
 
 ## Sprint 8
 A289827 added to active work (index 20), finite-length but unbounded-start wheel bound; literature connects the full target to prime tuple conjectures, so do not equate 290 exclusions with nearness to full proof. Run #14 passed 86 targets. Seven new drafts pending CI.
+
+## Sprint 9
+EFX gap equivalence and ranked greedy invariant drafted; no general allocation construction yet. A289827 wheel 19 excludes 170 additional lengths, but further extension is expensive and the universal claim faces a prime-tuples obstruction. A341092 checked through row 800. No progress stage upgrades. CI #16 passed 93 targets.

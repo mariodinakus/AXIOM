@@ -262,8 +262,8 @@
       "key": "A289827_conjecture_bounded_by_10",
       "id": "A289827",
       "url": "https://oeis.org/A289827",
-      "status": "Exact periodic wheel exclusion for all 290 candidate lengths m=11..300 and n>=m; longer lengths remain; novelty not established",
-      "evidence": "scripts/sprint8_wheel.py; https://oeis.org/A289827"
+      "status": "Exact wheels exclude all lengths 11..398 and 72 additional lengths within 399..1000; 530 unexcluded within 301..1000. Wheel 23 attempt timed out; no claim.",
+      "evidence": "scripts/sprint9.py; https://oeis.org/A289827"
     },
     {
       "key": "A301376_conjecture",
@@ -333,8 +333,8 @@
       "key": "A341092_conjecture_2",
       "id": "A341092",
       "url": "https://oeis.org/A341092",
-      "status": "additional exact Python check rows 101–400 found none; two-way finite equal-sums reduction drafted",
-      "evidence": "https://oeis.org/A341092"
+      "status": "Exact Python search rows 0..800: no four distinct values in positive-step AP; Sprint 9 checked 18,726,700 pairs in rows 401..800. General proof open in our work.",
+      "evidence": "scripts/sprint9.py; https://oeis.org/A341092"
     },
     {
       "key": "A343812_conjecture",

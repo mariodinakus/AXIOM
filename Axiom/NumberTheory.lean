@@ -350,4 +350,33 @@ theorem straus_prime_mordell_equivalence :
     rw [hk]
     exact straus_scale p k hkpos hep
 
+
+-- Two relative runners with speeds v and 2v: an exact witness at t=1/(3v).
+-- Distance to every integer is at least one third for both positions.
+theorem third_integer_distance (z : ℤ) :
+    (1/3 : ℝ) ≤ |(1/3 : ℝ)-(z : ℝ)| ∧
+    (1/3 : ℝ) ≤ |(2/3 : ℝ)-(z : ℝ)| := by
+  by_cases hz : z ≤ 0
+  · have h : (z : ℝ) ≤ 0 := by exact_mod_cast hz
+    rw [abs_of_nonneg (by linarith : 0 ≤ (1/3 : ℝ)-(z : ℝ)),
+      abs_of_nonneg (by linarith : 0 ≤ (2/3 : ℝ)-(z : ℝ))]
+    constructor <;> linarith
+  · have hz' : 1 ≤ z := by omega
+    have h : (1 : ℝ) ≤ (z : ℝ) := by exact_mod_cast hz'
+    rw [abs_of_nonpos (by linarith : (1/3 : ℝ)-(z : ℝ) ≤ 0),
+      abs_of_nonpos (by linarith : (2/3 : ℝ)-(z : ℝ) ≤ 0)]
+    constructor <;> linarith
+
+theorem harmonic_two_runners (v : ℝ) (hv : 0 < v) :
+    ∃ t : ℝ, 0 < t ∧ ∀ z : ℤ,
+      (1/3 : ℝ) ≤ |t*v-(z : ℝ)| ∧
+      (1/3 : ℝ) ≤ |t*(2*v)-(z : ℝ)| := by
+  refine ⟨1/(3*v),by positivity,?_⟩
+  have hn := ne_of_gt hv
+  have h₁ : 1/(3*v)*v = 1/3 := by field_simp
+  have h₂ : 1/(3*v)*(2*v) = 2/3 := by field_simp
+  intro z
+  rw [h₁,h₂]
+  exact third_integer_distance z
+
 end Axiom

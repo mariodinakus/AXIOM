@@ -2,9 +2,9 @@
   "as_of": "2026-12-13",
   "note": "Ordinal milestone index, not probability of truth, percentage of proof, or guaranteed distance to solution. 0 registered/scope needed; 20 precise statement or exact finite experiment/special case; 40 verified partial reduction; 60 full approach with explicit independently attackable gaps; 80 full candidate proof pending kernel/scope audit; 100 verified complete solution with exact scope. null means external result/scope review. Broad research directions cannot earn progress for unrelated model lemmas.",
   "verified_baseline": {
-    "commit": "a8a4a5b750dc2bff78ee97ab3b0c225558572126",
-    "run": 49047849095,
-    "theorems": 86
+    "commit": "c7ec9bebf49f22ac7a3a9b8471770d7670a177f8",
+    "run": 49048236412,
+    "theorems": 93
   },
   "counts": {
     "0": 82,
@@ -388,7 +388,7 @@
       "name": "A289827",
       "progress_index": 20,
       "phase": "exact periodic finite certificate",
-      "evidence": "Exact periodic wheel exclusion for all 290 candidate lengths m=11..300 and n>=m; longer lengths remain; novelty not established",
+      "evidence": "Exact wheels exclude all lengths 11..398 and 72 additional lengths within 399..1000; 530 unexcluded within 301..1000. Wheel 23 attempt timed out; no claim.",
       "next": "Extend wheel or analytic bounds to m>300; check literature before novelty claim; Lean bridge from wheel to prime counts pending"
     },
     {
@@ -487,7 +487,7 @@
       "name": "A341092",
       "progress_index": 40,
       "phase": "verified partial reduction",
-      "evidence": "additional exact Python check rows 101–400 found none; two-way finite equal-sums reduction drafted",
+      "evidence": "Exact Python search rows 0..800: no four distinct values in positive-step AP; Sprint 9 checked 18,726,700 pairs in rows 401..800. General proof open in our work.",
       "next": "Seek uniform argument for binomial coefficients"
     },
     {
@@ -676,7 +676,7 @@
       "name": "Lonely Runner",
       "progress_index": 20,
       "phase": "special case only",
-      "evidence": "CI #12 one relative runner; full specification not yet formalized",
+      "evidence": "CI #12 one relative runner; full specification not yet formalized; draft witness for relative speeds v and 2v, distance to all integers.",
       "next": "Specify modular distance and simultaneous runners"
     },
     {
@@ -721,7 +721,7 @@
       "name": "EFX existence for four additive agents and arbitrary finite goods",
       "progress_index": 40,
       "phase": "verified partial reduction",
-      "evidence": "CI #12 EFX small-goods case and bundle certificate; published frontier four agents nine goods; serial greedy proof m=n+1 below",
+      "evidence": "CI #12 EFX small-goods case and bundle certificate; published frontier four agents nine goods; serial greedy proof m=n+1 below; Sprint 9 draft: whole-bundle gap equivalence and ranked greedy invariant. No existence proof for arbitrary valuations.",
       "next": "Formal universal statement; extend finite goods cases or find counterexample."
     },
     {
@@ -730,7 +730,7 @@
       "name": "EFX existence for arbitrary number of additive agents",
       "progress_index": 40,
       "phase": "verified partial reduction",
-      "evidence": "CI #12 EFX small-goods case and bundle certificate; published frontier four agents nine goods; serial greedy proof m=n+1 below",
+      "evidence": "CI #12 EFX small-goods case and bundle certificate; published frontier four agents nine goods; serial greedy proof m=n+1 below; Sprint 9 draft: whole-bundle gap equivalence and ranked greedy invariant. No existence proof for arbitrary valuations.",
       "next": "Generalize E01; avoid general monotone and chores variants."
     },
     {
