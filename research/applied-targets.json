@@ -1,0 +1,222 @@
+{
+  "as_of": "2026-12-13",
+  "note": "Only E01/E02 are explicitly stated open conjectures here; other entries are documented open directions or proposed research questions requiring precise scope and literature review. Clinical validity is separate from proof validity.",
+  "targets": [
+    {
+      "id": "E01",
+      "title": "EFX existence for four additive agents and arbitrary finite goods",
+      "status": "open documented",
+      "source": "https://arxiv.org/abs/2608.08590",
+      "next": "Formal universal statement; extend finite goods cases or find counterexample.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "E02",
+      "title": "EFX existence for arbitrary number of additive agents",
+      "status": "open documented",
+      "source": "https://arxiv.org/abs/2601.03438",
+      "next": "Generalize E01; avoid general monotone and chores variants.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "E03",
+      "title": "Market equilibrium with indivisible goods",
+      "status": "research direction",
+      "source": "https://ordos-problems.github.io/",
+      "next": "Find precise valuation restrictions guaranteeing existence.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "E04",
+      "title": "Nash social welfare approximation",
+      "status": "candidate open frontier",
+      "source": "https://ordos-problems.github.io/",
+      "next": "Pin current approximation bounds and valuation model.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "E05",
+      "title": "Dynamic market stability with adjustment lags",
+      "status": "research direction",
+      "source": null,
+      "next": "Specify nonlinear supply and demand and prove convergence or cycles.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "E06",
+      "title": "Public debt sustainability under growth and interest uncertainty",
+      "status": "research direction",
+      "source": null,
+      "next": "Bound debt trajectories under explicit stochastic/interval assumptions.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "E07",
+      "title": "Systemic financial contagion",
+      "status": "research direction",
+      "source": null,
+      "next": "Study clearing network uniqueness under bankruptcy costs.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "E08",
+      "title": "Fair and efficient taxation under heterogeneous responses",
+      "status": "research direction",
+      "source": null,
+      "next": "Define social welfare, incentives and feasible tax rules; derive impossibility or bounds.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "B01",
+      "title": "Phylogenetic network identifiability beyond restricted classes",
+      "status": "documented open direction",
+      "source": "https://doi.org/10.1007/s11538-025-01545-8",
+      "next": "Derive identifiable subclasses or prove indistinguishability.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "B02",
+      "title": "Full phylogenetic network identifiability",
+      "status": "candidate open frontier",
+      "source": "https://arxiv.org/abs/2607.12919",
+      "next": "Review hypotheses and extend finite graph results.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "B03",
+      "title": "Evolutionary fixation on heterogeneous graphs",
+      "status": "research direction",
+      "source": null,
+      "next": "Bound absorption probabilities for specified graph families.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "B04",
+      "title": "Coexistence in ecological interaction networks",
+      "status": "research direction",
+      "source": null,
+      "next": "Find sufficient persistence conditions for specified discrete dynamics.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "B05",
+      "title": "Gene regulatory network identifiability",
+      "status": "research direction",
+      "source": null,
+      "next": "Construct input-output equivalence and distinguishing experiments.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "B06",
+      "title": "Protein folding inverse problems",
+      "status": "research direction",
+      "source": null,
+      "next": "Define a discrete energy landscape and uniqueness/complexity questions; not a claim to predict real proteins.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "B07",
+      "title": "Multicellular pattern formation",
+      "status": "research direction",
+      "source": null,
+      "next": "Study linear stability and nonlinear pattern persistence in reaction diffusion models.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "B08",
+      "title": "Aging and damage accumulation",
+      "status": "research direction",
+      "source": null,
+      "next": "Specify stochastic repair/damage processes and derive lifetime bounds, not human lifespan forecasts.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "M01",
+      "title": "Adaptive cancer therapy under evolutionary resistance",
+      "status": "documented open direction",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10036119/",
+      "next": "Prove properties of abstract population models and robust control, not treatment recommendations.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "M02",
+      "title": "Tumor model identifiability",
+      "status": "documented open direction",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10036119/",
+      "next": "Test parameter symmetries and observation requirements.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "M03",
+      "title": "Epidemic identifiability with prior immunity and under-reporting",
+      "status": "documented extension",
+      "source": "https://doi.org/10.1007/s11538-026-01656-w",
+      "next": "Known nonidentifiability result is baseline; seek additional measurement conditions.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "M04",
+      "title": "Robust epidemic control on heterogeneous networks",
+      "status": "research direction",
+      "source": "https://doi.org/10.1186/s12879-026-12905-7",
+      "next": "Derive thresholds and worst-case bounds for explicit model.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "M05",
+      "title": "Antimicrobial resistance population dynamics",
+      "status": "research direction",
+      "source": null,
+      "next": "Analyze coexistence and selection under abstract assumptions, no experimental protocol.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "M06",
+      "title": "Alzheimer disease progression models",
+      "status": "research direction",
+      "source": null,
+      "next": "Study identifiability and stability of abstract progression models, no diagnostic claim.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "M07",
+      "title": "Cardiac electrophysiology and arrhythmia dynamics",
+      "status": "research direction",
+      "source": null,
+      "next": "Study existence and stability of simplified excitable systems.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    },
+    {
+      "id": "M08",
+      "title": "Medical diagnostic decision theory and identifiability",
+      "status": "research direction",
+      "source": null,
+      "next": "Bound predictive value under prevalence uncertainty; no individual diagnosis.",
+      "proof_status": "not solved",
+      "novelty": "none"
+    }
+  ]
+}

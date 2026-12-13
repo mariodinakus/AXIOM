@@ -28,3 +28,6 @@ Next: reconcile each candidate against current primary catalog, copy exact upstr
 
 ## Verification
 Build and print axioms; reject placeholders and nonstandard axioms. Initial proof scripts are not yet verified. No claim of original mathematical discovery.
+
+## Applied research expansion — 2026-12-13
+Added 24 targets, including the documented EFX open conjecture family, and nine baseline theorem drafts. See [applied ledger](research/APPLIED.md). No new scientific discoveries claimed; all nine drafts require CI.

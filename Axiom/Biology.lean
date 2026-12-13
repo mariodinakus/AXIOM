@@ -1,0 +1,32 @@
+import Mathlib
+namespace Axiom.Biology
+
+-- Two-state population model with a fraction p moving between compartments.
+def transfer (x y p : ℝ) : ℝ × ℝ := ((1-p)*x, y+p*x)
+
+theorem transfer_conserves (x y p : ℝ) :
+    (transfer x y p).1 + (transfer x y p).2 = x+y := by
+  simp [transfer]
+  <;> ring
+
+theorem transfer_nonnegative (x y p : ℝ) (hx : 0 ≤ x) (hy : 0 ≤ y)
+    (hp : 0 ≤ p) (hp1 : p ≤ 1) :
+    0 ≤ (transfer x y p).1 ∧ 0 ≤ (transfer x y p).2 := by
+  constructor
+  · exact mul_nonneg (sub_nonneg.mpr hp1) hx
+  · exact add_nonneg hy (mul_nonneg hp hx)
+
+-- One-step selection in a two-type population, no mutation or density effects.
+def selection (p w₁ w₂ : ℝ) : ℝ :=
+  p*w₁ / (p*w₁+(1-p)*w₂)
+
+theorem selection_advantage (p w₁ w₂ : ℝ) (hp : 0 ≤ p) (hp1 : p ≤ 1)
+    (hw : w₂ ≤ w₁) (hden : 0 < p*w₁+(1-p)*w₂) :
+    p ≤ selection p w₁ w₂ := by
+  unfold selection
+  apply (le_div_iff₀ hden).2
+  have h : 0 ≤ p*(1-p)*(w₁-w₂) :=
+    mul_nonneg (mul_nonneg hp (sub_nonneg.mpr hp1)) (sub_nonneg.mpr hw)
+  nlinarith [h]
+
+end Axiom.Biology
