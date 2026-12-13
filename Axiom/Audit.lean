@@ -1,3 +1,4 @@
+import Axiom.QuantumCases
 import Axiom.SunSquares
 import Axiom.FiniteSieve
 import Axiom.ModelBounds
@@ -146,3 +147,7 @@ import Axiom.Medicine
 #print axioms Axiom.ResearchCases.sun_base_exclusion
 #print axioms Axiom.ResearchCases.sun_exceptional_zero
 #print axioms Axiom.ResearchCases.sun_reduced_iff
+#print axioms Axiom.tetra_effects_sic
+#print axioms Axiom.qubit_sic_exists
+#print axioms Axiom.diagonal_flat
+#print axioms Axiom.ame_three_all_dimensions

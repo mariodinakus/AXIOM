@@ -1,4 +1,4 @@
-import Mathlib
+import Axiom.ResearchCases
 
 namespace Axiom.ResearchCases
 
@@ -38,7 +38,11 @@ theorem sun_half (m : ℕ) (h : SunRep (8*m)) :
     have he : t^2%2=0 := by omega
     rw [Nat.pow_mod] at he
     have hm : t%2<2 := Nat.mod_lt _ (by decide)
-    interval_cases (t%2) <;> norm_num at he <;> omega
+    apply Nat.dvd_of_mod_eq_zero
+    by_contra hn
+    have heq : t%2 = 1 := by omega
+    rw [heq] at he
+    norm_num at he
   obtain ⟨u,rfl⟩ := ht
   exact ⟨a,b,c,d,u,by nlinarith,by nlinarith⟩
 
@@ -100,7 +104,7 @@ theorem sun_exceptional_zero (n : ℕ) (h : SunExceptional n) : ¬ SunRep n := b
 
 -- It remains to produce witnesses outside the four bases and 32ℕ.
 theorem sun_reduced_iff :
-    SunZeroIff ↔ ∀ n : ℕ, 32 ∤ n → ¬ SunExceptional n → SunRep n := by
+    SunZeroIff ↔ ∀ n : ℕ, (¬ 32 ∣ n) → ¬ SunExceptional n → SunRep n := by
   constructor
   · intro h n _ hn
     by_contra hn'
