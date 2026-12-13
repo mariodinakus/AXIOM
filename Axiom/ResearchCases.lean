@@ -73,4 +73,10 @@ theorem goldbach_gap_certificate (g1 g2 main1 main2 e1 e2 : ℝ)
     (hgap : e2+2*e1 ≤ 2*main1-main2) : g2 ≤ 2*g1 := by
   linarith
 
+
+-- Numerical certificate for the 3465 bound; does not formalize CRT counting.
+theorem cover_3465_arithmetic_certificate :
+    (1617 : ℕ) + (264+308+168+231+132+84+66+77+42+44+24+28+33+21+12+11+6+7+4+3+1) = 3183 ∧
+    (3183 : ℕ) < 3465 := by decide
+
 end Axiom.ResearchCases

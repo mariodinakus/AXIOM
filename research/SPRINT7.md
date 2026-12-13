@@ -1,0 +1,17 @@
+# Sprint 7 — evidence and progress index
+
+## Covering system bound (local reproduction)
+
+For a common period L, let D be the eligible distinct odd divisors >1. Total coverage density is at most sum of 1/d over D. If omitting a divisor makes this upper bound less than one, that divisor is mandatory. Choose pairwise coprime mandatory moduli M. By CRT their union density is 1 - product(1-1/a) over a in M, irrespective of residues. For another modulus d, the uncovered portion of its residue class has density at most (1/d) product(1-1/a) over a in M coprime to d: the congruence modulo d is independent of that coprime subset by CRT, and dropping the remaining constraints gives an upper bound. Add these bounds for all other d, allowing overlaps, to obtain an upper bound for total coverage. When it is below one, no cover exists.
+
+At L=3465, 3 and 5 are mandatory (total density 447/385; omitting either drops it below one). Their union covers 1617 points out of 3465. The remaining eligible moduli contribute at most 1566 additional points by the formula above, so at most 3183 points can be covered. At least 282 points remain uncovered. Exact rational sieve through 100000 gives buckets 49789,114,52,23,1, leaving 20 (least 10395). The Python computation was executed; the generic inequality has not been Lean-formalized.
+
+**Novelty correction:** This does not improve the literature. Berger–Felzenbaum–Fraenkel, Acta Arithmetica 48 (1987), 73–79, DOI https://doi.org/10.4064/aa-48-1-73-79, are reported to exclude odd covers with fewer than six distinct prime divisors (see https://erdosproblems.ai/wiki/problems/covering_systems/E0007/claims). The product of the six smallest odd primes is 255255, so even this older result makes the search through 100000 redundant as a novelty claim. A more recent preprint reports exclusions through 2,000,000; https://www.researchgate.net/publication/412318119_Certified_coverage_bounds_and_a_nonexistence_range_for_odd_covering_systems_the_Erdos-Selfridge_problem_Erdos_Problem_7 . Treat as reported, not independently validated. Shift from low-period brute force to formalizing or extending known structural bounds.
+
+## EFX with n+1 goods — complete special-case mathematical argument
+
+Let n>=1, m=n+1, and all additive valuations nonnegative. Fix an order. Each of the first n-1 agents takes a highest-valued remaining good according to that agent's own valuation. The last agent receives both remaining goods. For comparison with a singleton bundle, removing its only good gives value zero. When an earlier agent compares their own singleton with the last agent's bundle after removing either good, the remaining good was available when the earlier agent chose a maximum; hence its value cannot exceed the chosen good. The last agent comparing with itself satisfies EFX by nonnegativity. This proves EFX for m=n+1, including zero valuations, but is a known/simple special case, not a resolution of general EFX. The general greedy existence proof is not yet formalized in Lean. Published preprint frontier for four agents is nine goods: https://arxiv.org/abs/2608.08590.
+
+## Progress percentages
+
+See progress.csv and progress.json for all 102 rows. They use an ordinal milestone index, not probabilities or a fraction of an infinite proof. Broad questions need scope before being scored above zero. No 60, 80 or 100 claim is made for an open target. External solutions do not count as AXIOM discoveries. Model lemma verification remains separately recorded.

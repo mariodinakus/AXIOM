@@ -14,3 +14,6 @@ Proof status: latest full successful CI was run #7 (65 theorem audit targets). R
 
 ## Sprint 6 update
 CI #9 passed 81 audit targets. A335226 now has an exact NTT test through 1,000,000; no larger member than 22564 found, but an eventual inequality requires a quantitative analytic error bound, not computation alone. A343812 tested 50,000 values without collision. Erdős #7: 44 candidate periods remain through 100,000, down from 96; use exact residue-class covering solver on 3465 next. The stronger sieve groups mandatory pairwise coprime moduli into disjoint pairs/triples. EFX: small bundle certificate drafted; the existence of greedy allocation must still be formalized. Straus: prime-only hard-class reduction drafted. No general breakthrough or calibrated probability of resolution.
+
+## Sprint 7
+CI #12 passed 85 targets. Progress tracker covers all 102 entries. Local Erdős #7 sieve improves to 20 survivors, but literature already excludes the entire range; downgrade brute force as a novelty strategy. EFX serial greedy m=n+1 proof written, not kernel formalized. See SPRINT7.md.

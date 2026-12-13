@@ -20,8 +20,8 @@
       "key": "Erdos7.erdos_7",
       "number": 7,
       "url": "https://www.erdosproblems.com/7",
-      "status": "exact rational sieve: 49,955 exclusions, 44 survivors through 100000; 52 new exclusions by disjoint CRT pair/triple groups; smallest survivor 3465; not Lean certified",
-      "evidence": "https://www.erdosproblems.com/7"
+      "status": "Local exact sieve: 49,979 exclusions, 20 survivors <=100000, min 10395. Literature has stronger bound: six distinct odd primes (BFF 1987), so all these periods are already excluded by known result; reproduction, no novelty.",
+      "evidence": "https://doi.org/10.4064/aa-48-1-73-79; https://erdosproblems.ai/wiki/problems/covering_systems/E0007/claims"
     },
     {
       "key": "Erdos20.erdos_20",

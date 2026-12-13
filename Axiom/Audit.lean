@@ -92,3 +92,4 @@ import Axiom.Medicine
 #print axioms Axiom.Economics.efx_small_bundle_certificate
 #print axioms Axiom.ResearchCases.goldbach_six
 #print axioms Axiom.ResearchCases.goldbach_gap_certificate
+#print axioms Axiom.ResearchCases.cover_3465_arithmetic_certificate

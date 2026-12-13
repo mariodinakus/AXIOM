@@ -1,0 +1,935 @@
+{
+  "as_of": "2026-12-13",
+  "note": "Ordinal milestone index, not probability of truth, percentage of proof, or guaranteed distance to solution. 0 registered/scope needed; 20 precise statement or exact finite experiment/special case; 40 verified partial reduction; 60 full approach with explicit independently attackable gaps; 80 full candidate proof pending kernel/scope audit; 100 verified complete solution with exact scope. null means external result/scope review. Broad research directions cannot earn progress for unrelated model lemmas.",
+  "verified_baseline": {
+    "commit": "c76ca5b8d04a4c266dcfa3dd2eb90a2755428774",
+    "run": 49047487799,
+    "theorems": 85
+  },
+  "counts": {
+    "0": 83,
+    "20": 4,
+    "40": 7,
+    "null": 8
+  },
+  "targets": [
+    {
+      "id": "Erdos3.erdos_3",
+      "field": "Erdos",
+      "name": "Erdős #3",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate registry",
+      "next": "Check latest status and exact statement; independently attempt proof"
+    },
+    {
+      "id": "Erdos5.erdos_5",
+      "field": "Erdos",
+      "name": "Erdős #5",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate registry",
+      "next": "Check latest status and exact statement; independently attempt proof"
+    },
+    {
+      "id": "Erdos7.erdos_7",
+      "field": "Erdos",
+      "name": "Erdős #7",
+      "progress_index": 40,
+      "phase": "verified partial reduction",
+      "evidence": "CI #12: common-period reduction; exact local sieve; stronger external literature",
+      "next": "Study published six-prime condition and stronger literature before new search"
+    },
+    {
+      "id": "Erdos20.erdos_20",
+      "field": "Erdos",
+      "name": "Erdős #20",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate registry",
+      "next": "Check latest status and exact statement; independently attempt proof"
+    },
+    {
+      "id": "Erdos23.erdos_23",
+      "field": "Erdos",
+      "name": "Erdős #23",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate registry",
+      "next": "Check latest status and exact statement; independently attempt proof"
+    },
+    {
+      "id": "Erdos28.erdos_28",
+      "field": "Erdos",
+      "name": "Erdős #28",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate registry",
+      "next": "Check latest status and exact statement; independently attempt proof"
+    },
+    {
+      "id": "Erdos30.erdos_30",
+      "field": "Erdos",
+      "name": "Erdős #30",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate registry",
+      "next": "Check latest status and exact statement; independently attempt proof"
+    },
+    {
+      "id": "Erdos39.erdos_39",
+      "field": "Erdos",
+      "name": "Erdős #39",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate registry",
+      "next": "Check latest status and exact statement; independently attempt proof"
+    },
+    {
+      "id": "Erdos41.erdos_41",
+      "field": "Erdos",
+      "name": "Erdős #41",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate registry",
+      "next": "Check latest status and exact statement; independently attempt proof"
+    },
+    {
+      "id": "Erdos52.erdos_52",
+      "field": "Erdos",
+      "name": "Erdős #52",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate registry",
+      "next": "Check latest status and exact statement; independently attempt proof"
+    },
+    {
+      "id": "Erdos61.erdos_61",
+      "field": "Erdos",
+      "name": "Erdős #61",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate registry",
+      "next": "Check latest status and exact statement; independently attempt proof"
+    },
+    {
+      "id": "Erdos68.erdos_68",
+      "field": "Erdos",
+      "name": "Erdős #68",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate registry",
+      "next": "Check latest status and exact statement; independently attempt proof"
+    },
+    {
+      "id": "Erdos86.erdos_86",
+      "field": "Erdos",
+      "name": "Erdős #86",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate registry",
+      "next": "Check latest status and exact statement; independently attempt proof"
+    },
+    {
+      "id": "Erdos89.erdos_89",
+      "field": "Erdos",
+      "name": "Erdős #89",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate registry",
+      "next": "Check latest status and exact statement; independently attempt proof"
+    },
+    {
+      "id": "Erdos107.erdos_107",
+      "field": "Erdos",
+      "name": "Erdős #107",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate registry",
+      "next": "Check latest status and exact statement; independently attempt proof"
+    },
+    {
+      "id": "Erdos120.erdos_120",
+      "field": "Erdos",
+      "name": "Erdős #120",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate registry",
+      "next": "Check latest status and exact statement; independently attempt proof"
+    },
+    {
+      "id": "Erdos128.erdos_128",
+      "field": "Erdos",
+      "name": "Erdős #128",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate registry",
+      "next": "Check latest status and exact statement; independently attempt proof"
+    },
+    {
+      "id": "Erdos172.erdos_172",
+      "field": "Erdos",
+      "name": "Erdős #172",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate registry",
+      "next": "Check latest status and exact statement; independently attempt proof"
+    },
+    {
+      "id": "Erdos181.erdos_181",
+      "field": "Erdos",
+      "name": "Erdős #181",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate registry",
+      "next": "Check latest status and exact statement; independently attempt proof"
+    },
+    {
+      "id": "Erdos208.erdos_208.parts.i",
+      "field": "Erdos",
+      "name": "Erdős #208",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate registry",
+      "next": "Check latest status and exact statement; independently attempt proof"
+    },
+    {
+      "id": "A055487_conjecture",
+      "field": "OEIS",
+      "name": "A055487",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A070823_conjecture",
+      "field": "OEIS",
+      "name": "A070823",
+      "progress_index": null,
+      "phase": "external result or scope review",
+      "evidence": "external counterexample reported to squarefree-factor subclaim; scope and divisibility subclaim pending",
+      "next": "Audit external proof and exact scope, replace resolved discovery target"
+    },
+    {
+      "id": "A096535_occurs_infinitely_often",
+      "field": "OEIS",
+      "name": "A096535",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A211420_general_divisibility_conjecture",
+      "field": "OEIS",
+      "name": "A211420",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A224515_conjecture_existence",
+      "field": "OEIS",
+      "name": "A224515",
+      "progress_index": null,
+      "phase": "external result or scope review",
+      "evidence": "existence conjecture reported proved externally; exclude from discovery queue",
+      "next": "Audit external proof and exact scope, replace resolved discovery target"
+    },
+    {
+      "id": "A230241_conjecture",
+      "field": "OEIS",
+      "name": "A230241",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A230507_conjecture_part_ii",
+      "field": "OEIS",
+      "name": "A230507",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A233544_conjecture_i",
+      "field": "OEIS",
+      "name": "A233544",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A233864_conjecture_i",
+      "field": "OEIS",
+      "name": "A233864",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A253187.universal_sum_conjecture",
+      "field": "OEIS",
+      "name": "A253187",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A262403_conjecture_ii_distinctness",
+      "field": "OEIS",
+      "name": "A262403",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A262446_conjecture_verified_upto_10e5",
+      "field": "OEIS",
+      "name": "A262446",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A264025_conjecture_i",
+      "field": "OEIS",
+      "name": "A264025",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A270966_conjecture",
+      "field": "OEIS",
+      "name": "A270966",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A273021_conjecture_i",
+      "field": "OEIS",
+      "name": "A273021",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A273110_conjecture",
+      "field": "OEIS",
+      "name": "A273110",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A274274_conjecture_i",
+      "field": "OEIS",
+      "name": "A274274",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A275460_is_integral",
+      "field": "OEIS",
+      "name": "A275460",
+      "progress_index": null,
+      "phase": "external result or scope review",
+      "evidence": "OEIS reports pre-existing integrality proof (Adamczewski abstract, Aug 2026 comment); exclude from discovery queue pending exact scope audit",
+      "next": "Audit external proof and exact scope, replace resolved discovery target"
+    },
+    {
+      "id": "A277223_conjecture",
+      "field": "OEIS",
+      "name": "A277223",
+      "progress_index": null,
+      "phase": "external result or scope review",
+      "evidence": "external Lean refutation reported 2026-11-28; excluded pending statement audit",
+      "next": "Audit external proof and exact scope, replace resolved discovery target"
+    },
+    {
+      "id": "A279056_conjecture_ii",
+      "field": "OEIS",
+      "name": "A279056",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A281977_verified_up_to_1e6",
+      "field": "OEIS",
+      "name": "A281977",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A289827_conjecture_bounded_by_10",
+      "field": "OEIS",
+      "name": "A289827",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A301376_conjecture",
+      "field": "OEIS",
+      "name": "A301376",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A306477_conjecture",
+      "field": "OEIS",
+      "name": "A306477",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A308403.conjecture_1_verified_up_to_10_pow_10",
+      "field": "OEIS",
+      "name": "A308403",
+      "progress_index": null,
+      "phase": "external result or scope review",
+      "evidence": "counterexample 4551086841 already reported in original OEIS; separate bounded verification and unbounded conjecture; no novelty",
+      "next": "Audit external proof and exact scope, replace resolved discovery target"
+    },
+    {
+      "id": "A308403.conjecture_2_counterexample",
+      "field": "OEIS",
+      "name": "A308403",
+      "progress_index": null,
+      "phase": "external result or scope review",
+      "evidence": "counterexample 4551086841 already reported in original OEIS; separate bounded verification and unbounded conjecture; no novelty",
+      "next": "Audit external proof and exact scope, replace resolved discovery target"
+    },
+    {
+      "id": "A309132_conjecture_carmichael",
+      "field": "OEIS",
+      "name": "A309132",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A309391_conjecture",
+      "field": "OEIS",
+      "name": "A309391",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A317940_f_nonnegative",
+      "field": "OEIS",
+      "name": "A317940",
+      "progress_index": null,
+      "phase": "external result or scope review",
+      "evidence": "nonnegativity reported proved externally; exclude from discovery queue",
+      "next": "Audit external proof and exact scope, replace resolved discovery target"
+    },
+    {
+      "id": "A335226_conjecture",
+      "field": "OEIS",
+      "name": "A335226",
+      "progress_index": 20,
+      "phase": "precise finite experiment",
+      "evidence": "exact NTT finite experiment: no m from 22565 through 1000000 satisfying inequality; last 22564 with counts 293,588; small m convention differs; no general proof",
+      "next": "Find a general mechanism or counterexample"
+    },
+    {
+      "id": "A335624_conjecture_zero_iff",
+      "field": "OEIS",
+      "name": "A335624",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A338238_infinitely_often_primorial_conjecture",
+      "field": "OEIS",
+      "name": "A338238",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A341092_conjecture_2",
+      "field": "OEIS",
+      "name": "A341092",
+      "progress_index": 40,
+      "phase": "verified partial reduction",
+      "evidence": "additional exact Python check rows 101–400 found none; two-way finite equal-sums reduction drafted",
+      "next": "Seek uniform argument for binomial coefficients"
+    },
+    {
+      "id": "A343812_conjecture",
+      "field": "OEIS",
+      "name": "A343812",
+      "progress_index": 20,
+      "phase": "precise finite experiment",
+      "evidence": "exact C++ integer search: first 50000 values distinct; no general proof",
+      "next": "Find a general mechanism or counterexample"
+    },
+    {
+      "id": "A344989_conjecture_heuristic_zero",
+      "field": "OEIS",
+      "name": "A344989",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A357565_conjecture_2",
+      "field": "OEIS",
+      "name": "A357565",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A357674_conjecture_1",
+      "field": "OEIS",
+      "name": "A357674",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A361711_conjecture",
+      "field": "OEIS",
+      "name": "A361711",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A365179_conjecture_1",
+      "field": "OEIS",
+      "name": "A365179",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A379240_conjecture_equality",
+      "field": "OEIS",
+      "name": "A379240",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A381358_limit_exists",
+      "field": "OEIS",
+      "name": "A381358",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "A382590_conjecture_kth_prime_factor_is_eventually_periodic",
+      "field": "OEIS",
+      "name": "A382590",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "a007406_conjecture_0",
+      "field": "OEIS",
+      "name": "A007406",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "a084046_conjecture_0",
+      "field": "OEIS",
+      "name": "A084046",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "a091669_conjecture_primitive_root",
+      "field": "OEIS",
+      "name": "A091669",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "a251758_conjecture_first_occurrences",
+      "field": "OEIS",
+      "name": "A251758",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "a275298_conjecture_i_positivity",
+      "field": "OEIS",
+      "name": "A275298",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "a306439_conjecture_1",
+      "field": "OEIS",
+      "name": "A306439",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "a325046_odd_terms_at_k_times_k_plus_1",
+      "field": "OEIS",
+      "name": "A325046",
+      "progress_index": null,
+      "phase": "external result or scope review",
+      "evidence": "reported solved externally; excluded from original discovery queue pending exact proof review",
+      "next": "Audit external proof and exact scope, replace resolved discovery target"
+    },
+    {
+      "id": "a_n_is_defined_for_all_n",
+      "field": "OEIS",
+      "name": "A117545",
+      "progress_index": 0,
+      "phase": "registered",
+      "evidence": "candidate",
+      "next": "Review exact formal specification and prior literature"
+    },
+    {
+      "id": "PerfectCuboid",
+      "field": "Mathematics",
+      "name": "Perfect Cuboid",
+      "progress_index": 40,
+      "phase": "verified partial reduction",
+      "evidence": "CI #12 parity and modulo-three necessary conditions",
+      "next": "Search stronger modular obstructions; no contradiction yet"
+    },
+    {
+      "id": "ErdosGyarfas",
+      "field": "Mathematics",
+      "name": "Erdős–Gyárfás",
+      "progress_index": 40,
+      "phase": "verified partial reduction",
+      "evidence": "CI #12 graph embedding and K4",
+      "next": "Seek structural reduction for graphs of minimum degree three"
+    },
+    {
+      "id": "ErdosStraus",
+      "field": "Mathematics",
+      "name": "Erdős–Straus",
+      "progress_index": 40,
+      "phase": "verified partial reduction",
+      "evidence": "CI #12 prime-only Mordell reduction",
+      "next": "Resolve remaining prime classes without circular assumption"
+    },
+    {
+      "id": "LonelyRunner",
+      "field": "Mathematics",
+      "name": "Lonely Runner",
+      "progress_index": 20,
+      "phase": "special case only",
+      "evidence": "CI #12 one relative runner; full specification not yet formalized",
+      "next": "Specify modular distance and simultaneous runners"
+    },
+    {
+      "id": "SIC",
+      "field": "Physics",
+      "name": "SIC-POVM",
+      "progress_index": 20,
+      "phase": "model precursor",
+      "evidence": "CI #12 tetrahedral geometry; no full operator model",
+      "next": "Define full SIC-POVM statement and dimension-specific construction"
+    },
+    {
+      "id": "AME",
+      "field": "Physics",
+      "name": "Maximal multipartite entanglement",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Binary/ternary purity and Bell algebra are precursors, not AME existence",
+      "next": "Select precise n,d and balanced marginal requirements"
+    },
+    {
+      "id": "Dim3",
+      "field": "Physics",
+      "name": "Emergence of three spatial dimensions",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Verified conditional algebra is not a physical derivation",
+      "next": "State independent physical assumptions; derive lower dimension bound"
+    },
+    {
+      "id": "Arrow",
+      "field": "Physics",
+      "name": "Arrow of time",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Verified periodic-orbit obstruction, not complete physical explanation",
+      "next": "Specify statistical model, entropy and initial conditions"
+    },
+    {
+      "id": "E01",
+      "field": "Economics",
+      "name": "EFX existence for four additive agents and arbitrary finite goods",
+      "progress_index": 40,
+      "phase": "verified partial reduction",
+      "evidence": "CI #12 EFX small-goods case and bundle certificate; published frontier four agents nine goods; serial greedy proof m=n+1 below",
+      "next": "Formal universal statement; extend finite goods cases or find counterexample."
+    },
+    {
+      "id": "E02",
+      "field": "Economics",
+      "name": "EFX existence for arbitrary number of additive agents",
+      "progress_index": 40,
+      "phase": "verified partial reduction",
+      "evidence": "CI #12 EFX small-goods case and bundle certificate; published frontier four agents nine goods; serial greedy proof m=n+1 below",
+      "next": "Generalize E01; avoid general monotone and chores variants."
+    },
+    {
+      "id": "E03",
+      "field": "Economics",
+      "name": "Market equilibrium with indivisible goods",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Applied registry; baseline model lemmas do not resolve broad research direction",
+      "next": "Find precise valuation restrictions guaranteeing existence."
+    },
+    {
+      "id": "E04",
+      "field": "Economics",
+      "name": "Nash social welfare approximation",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Applied registry; baseline model lemmas do not resolve broad research direction",
+      "next": "Pin current approximation bounds and valuation model."
+    },
+    {
+      "id": "E05",
+      "field": "Economics",
+      "name": "Dynamic market stability with adjustment lags",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Applied registry; baseline model lemmas do not resolve broad research direction",
+      "next": "Specify nonlinear supply and demand and prove convergence or cycles."
+    },
+    {
+      "id": "E06",
+      "field": "Economics",
+      "name": "Public debt sustainability under growth and interest uncertainty",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Applied registry; baseline model lemmas do not resolve broad research direction",
+      "next": "Bound debt trajectories under explicit stochastic/interval assumptions."
+    },
+    {
+      "id": "E07",
+      "field": "Economics",
+      "name": "Systemic financial contagion",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Applied registry; baseline model lemmas do not resolve broad research direction",
+      "next": "Study clearing network uniqueness under bankruptcy costs."
+    },
+    {
+      "id": "E08",
+      "field": "Economics",
+      "name": "Fair and efficient taxation under heterogeneous responses",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Applied registry; baseline model lemmas do not resolve broad research direction",
+      "next": "Define social welfare, incentives and feasible tax rules; derive impossibility or bounds."
+    },
+    {
+      "id": "B01",
+      "field": "Biology",
+      "name": "Phylogenetic network identifiability beyond restricted classes",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Applied registry; baseline model lemmas do not resolve broad research direction",
+      "next": "Derive identifiable subclasses or prove indistinguishability."
+    },
+    {
+      "id": "B02",
+      "field": "Biology",
+      "name": "Full phylogenetic network identifiability",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Applied registry; baseline model lemmas do not resolve broad research direction",
+      "next": "Review hypotheses and extend finite graph results."
+    },
+    {
+      "id": "B03",
+      "field": "Biology",
+      "name": "Evolutionary fixation on heterogeneous graphs",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Applied registry; baseline model lemmas do not resolve broad research direction",
+      "next": "Bound absorption probabilities for specified graph families."
+    },
+    {
+      "id": "B04",
+      "field": "Biology",
+      "name": "Coexistence in ecological interaction networks",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Applied registry; baseline model lemmas do not resolve broad research direction",
+      "next": "Find sufficient persistence conditions for specified discrete dynamics."
+    },
+    {
+      "id": "B05",
+      "field": "Biology",
+      "name": "Gene regulatory network identifiability",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Applied registry; baseline model lemmas do not resolve broad research direction",
+      "next": "Construct input-output equivalence and distinguishing experiments."
+    },
+    {
+      "id": "B06",
+      "field": "Biology",
+      "name": "Protein folding inverse problems",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Applied registry; baseline model lemmas do not resolve broad research direction",
+      "next": "Define a discrete energy landscape and uniqueness/complexity questions; not a claim to predict real proteins."
+    },
+    {
+      "id": "B07",
+      "field": "Biology",
+      "name": "Multicellular pattern formation",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Applied registry; baseline model lemmas do not resolve broad research direction",
+      "next": "Study linear stability and nonlinear pattern persistence in reaction diffusion models."
+    },
+    {
+      "id": "B08",
+      "field": "Biology",
+      "name": "Aging and damage accumulation",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Applied registry; baseline model lemmas do not resolve broad research direction",
+      "next": "Specify stochastic repair/damage processes and derive lifetime bounds, not human lifespan forecasts."
+    },
+    {
+      "id": "M01",
+      "field": "Medicine",
+      "name": "Adaptive cancer therapy under evolutionary resistance",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Applied registry; baseline model lemmas do not resolve broad research direction",
+      "next": "Prove properties of abstract population models and robust control, not treatment recommendations."
+    },
+    {
+      "id": "M02",
+      "field": "Medicine",
+      "name": "Tumor model identifiability",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Applied registry; baseline model lemmas do not resolve broad research direction",
+      "next": "Test parameter symmetries and observation requirements."
+    },
+    {
+      "id": "M03",
+      "field": "Medicine",
+      "name": "Epidemic identifiability with prior immunity and under-reporting",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Applied registry; baseline model lemmas do not resolve broad research direction",
+      "next": "Known nonidentifiability result is baseline; seek additional measurement conditions."
+    },
+    {
+      "id": "M04",
+      "field": "Medicine",
+      "name": "Robust epidemic control on heterogeneous networks",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Applied registry; baseline model lemmas do not resolve broad research direction",
+      "next": "Derive thresholds and worst-case bounds for explicit model."
+    },
+    {
+      "id": "M05",
+      "field": "Medicine",
+      "name": "Antimicrobial resistance population dynamics",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Applied registry; baseline model lemmas do not resolve broad research direction",
+      "next": "Analyze coexistence and selection under abstract assumptions, no experimental protocol."
+    },
+    {
+      "id": "M06",
+      "field": "Medicine",
+      "name": "Alzheimer disease progression models",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Applied registry; baseline model lemmas do not resolve broad research direction",
+      "next": "Study identifiability and stability of abstract progression models, no diagnostic claim."
+    },
+    {
+      "id": "M07",
+      "field": "Medicine",
+      "name": "Cardiac electrophysiology and arrhythmia dynamics",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Applied registry; baseline model lemmas do not resolve broad research direction",
+      "next": "Study existence and stability of simplified excitable systems."
+    },
+    {
+      "id": "M08",
+      "field": "Medicine",
+      "name": "Medical diagnostic decision theory and identifiability",
+      "progress_index": 0,
+      "phase": "scope needed",
+      "evidence": "Applied registry; baseline model lemmas do not resolve broad research direction",
+      "next": "Bound predictive value under prevalence uncertainty; no individual diagnosis."
+    }
+  ]
+}
