@@ -14,7 +14,7 @@ theorem lag_pair_bound (x a b : ℕ → ℝ) (ρ B : ℝ)
     rw [he i]
     calc
       _ ≤ |a i*x (i+1)|+|b i*x i| := abs_sub _ _
-      _ ≤ |a i|*D+|b i|*D := by
+      _ ≤ |a i| * D+|b i| * D := by
         rw [abs_mul,abs_mul]
         exact add_le_add (mul_le_mul_of_nonneg_left hy (abs_nonneg _))
           (mul_le_mul_of_nonneg_left hx (abs_nonneg _))
@@ -48,7 +48,8 @@ theorem neutral_path (N : ℕ) (p : ℕ → ℝ) (h0 : p 0 = 0) (hN : p N = 1)
     have hn : N ≠ 0 := by intro h; rw [h,h0] at hN; norm_num at hN
     exact_mod_cast hn
   have hu : (N:ℝ)*p 1 = 1 := (he N le_rfl).symm.trans hN
-  rw [div_eq_iff hz,he i hi]
+  apply (eq_div_iff hz).mpr
+  rw [he i hi]
   linear_combination (i:ℝ)*hu
 
 -- M02. Exact samples from an abstract two-mode signal, with no clinical

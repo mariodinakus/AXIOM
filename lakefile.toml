@@ -3,9 +3,9 @@ version = "0.1.0"
 defaultTargets = ["Axiom"]
 
 [[require]]
-name = "mathlib"
-git = "https://github.com/leanprover-community/mathlib4.git"
-rev = "v4.36.0"
+name = "three_squares"
+git = "https://github.com/jtraverso/three-squares-gauss-legendre.git"
+rev = "783ec66b0db2ff2acf75cc2cd22a9e69737411b5"
 
 [[require]]
 name = "Physlib"
@@ -13,9 +13,9 @@ git = "https://github.com/leanprover-community/physlib.git"
 rev = "9dca6d9983e26ee5c4f7d78fb76cc866ce4b37f0"
 
 [[require]]
-name = "three_squares"
-git = "https://github.com/jtraverso/three-squares-gauss-legendre.git"
-rev = "783ec66b0db2ff2acf75cc2cd22a9e69737411b5"
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.36.0"
 
 [[lean_lib]]
 name = "Axiom"

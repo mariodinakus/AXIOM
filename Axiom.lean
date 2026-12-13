@@ -21,4 +21,6 @@ import Axiom.SharedRanking
 import Axiom.AppliedSteps
 import Axiom.SunFactor
 import Axiom.SunLegendre
+import Axiom.QuantumCuts
+import Axiom.DiscreteSteps
 import Axiom.Audit

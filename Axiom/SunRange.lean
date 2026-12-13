@@ -39,7 +39,7 @@ theorem sun_gate_avoids (n t : ℕ) (hg : SunGate n t) (ht : t^4 ≤ 26*n) :
     omega
   have hd : 64 ∣ 26*n-t^4 := by
     refine ⟨4^i*(8*j+7),?_⟩
-    rw [h,show i.succ.succ.succ=i+3 by omega,pow_add]
+    rw [h,show i+1+1+1=i+3 by omega,pow_add]
     ring
   omega
 

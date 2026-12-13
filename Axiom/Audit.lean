@@ -1,3 +1,5 @@
+import Axiom.DiscreteSteps
+import Axiom.QuantumCuts
 import Axiom.SunLegendre
 import Axiom.SunFactor
 import Axiom.AppliedSteps
@@ -198,3 +200,16 @@ import Axiom.Medicine
 #print axioms Axiom.ResearchCases.sun_legendre
 #print axioms Axiom.ResearchCases.sun_all_large
 #print axioms Axiom.ResearchCases.sun_zero_iff_small
+#print axioms Axiom.qutrit_six_counts
+#print axioms Axiom.qutrit_flat_cut
+#print axioms Axiom.ame_four_qutrit_exists
+#print axioms Axiom.tetra_tomography
+#print axioms Axiom.dimension_from_modes
+#print axioms Axiom.mixing_gain
+#print axioms Axiom.mixing_gain_nonnegative
+#print axioms Axiom.egyptian_pair_iff
+#print axioms Axiom.straus_integer_mordell
+#print axioms Axiom.cuboid_odd_leg
+#print axioms Axiom.cuboid_odd_edge
+#print axioms Axiom.residue_runners
+#print axioms Axiom.powerCycle_or_seven
