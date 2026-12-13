@@ -38,13 +38,13 @@ theorem tetra_effects_sic (t : ℝ) (ht : 3*t^2=1) : QubitSIC (tetraEffects t) :
     fin_cases i <;> simp [tetraEffects,HermTwo.rankOneEffect,ha,hb] <;>
       (repeat' apply And.intro) <;> nlinarith
   · simp [Fin.sum_univ_succ,tetraEffects]
-    <;> ring
+    ring
   · simp [Fin.sum_univ_succ,tetraEffects]
-    <;> ring
+    ring
   · simp [Fin.sum_univ_succ,tetraEffects]
-    <;> ring
+    ring
   · simp [Fin.sum_univ_succ,tetraEffects]
-    <;> ring
+    ring
   · intro i j hij
     fin_cases i <;> fin_cases j <;> first | exact (hij rfl).elim |
       (simp [traceProduct,tetraEffects]; nlinarith)

@@ -1,3 +1,4 @@
+import Axiom.SerialChoice
 import Axiom.QuantumCases
 import Axiom.SunSquares
 import Axiom.FiniteSieve
@@ -151,3 +152,6 @@ import Axiom.Medicine
 #print axioms Axiom.qubit_sic_exists
 #print axioms Axiom.diagonal_flat
 #print axioms Axiom.ame_three_all_dimensions
+#print axioms Axiom.Economics.serial_choice
+#print axioms Axiom.Economics.efx_one_extra
+#print axioms Axiom.Economics.efx_up_to_one_extra

@@ -112,7 +112,7 @@ theorem sun_reduced_iff :
   · intro h
     have aux (n : ℕ) (hn : ¬ SunExceptional n) : SunRep n := by
       induction n using Nat.strong_induction_on with
-      | h n ih =>
+      | ind n ih =>
         by_cases h0 : n = 0
         · subst n
           exact ⟨0,0,0,0,0,by decide,by decide⟩
@@ -124,7 +124,9 @@ theorem sun_reduced_iff :
           apply hn
           refine ⟨k+1,a,ha,?_⟩
           rw [show 4*(k+1)+3=4*k+3+4 by omega,pow_add]
-          nlinarith
+          calc
+            32*m = 16*(2*m) := by ring
+            _ = _ := by rw [he]; ring
         · exact h n hd hn
     intro n
     exact ⟨fun hz => by by_contra he; exact hz (aux n he),sun_exceptional_zero n⟩
