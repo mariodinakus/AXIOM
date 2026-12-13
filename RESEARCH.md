@@ -6,9 +6,9 @@ Proof status: DRAFT → kernel checked → statement fidelity reviewed. Novelty 
 |---|---|---|---|
 | Erdős (20) | Candidate IDs in research/targets.json; excludes accepted cases listed in benchmark README | literature triage | none |
 | OEIS (50) | Candidate IDs in research/targets.json; not verified open today | literature triage | none |
-| Perfect cuboid | mod-4 obstruction | draft | known |
+| Perfect cuboid | at most one odd edge | kernel checked | known |
 | Erdős–Gyárfás | K4 base case, full statement | draft | known |
-| Erdős–Straus | multiples of 2 and 3, full statement | draft | known |
+| Erdős–Straus | reduction to primes ≡ 1 mod 24 | kernel checked | known |
 | Lonely runner | one relative runner | draft | known |
 | SIC-POVM | tetrahedral Bloch geometry | draft | known |
 | Maximal entanglement | Bell reduced entries | draft | known |
@@ -34,3 +34,12 @@ Added 24 targets, including the documented EFX open conjecture family, and nine 
 
 ## Parallel sprint 1
 CI run 49045458141 failed because real division in debtNext and selection required noncomputable definitions. Patched both. Added 15 theorem drafts (36 audit targets total): classical Straus residue and scaling reductions, cuboid parity, positive runner time, cycle monotonicity, quantum algebra, general reversible no-go, dimension-2 counterexample to uniqueness from stability alone, EFX for at most one good per agent, debt iff, strict selection, feasible SIR positivity, explicit observation nonidentifiability. All are known/elementary or baseline results, not claimed novel. A325046 is flagged for prior-proof scope review (OEIS links Sela Fried 2025). No full open conjecture resolved; Erdős and OEIS registry needs further exact statement triage. Straus reference: https://arxiv.org/abs/2508.07383. CI required before verification.
+
+## Sprint 2 — first green build
+CI run 49047337369 succeeded: `lake build` passed and all 42 audited theorems depend only on `propext`, `Classical.choice`, `Quot.sound`. All 42 are now **kernel checked**. Statement fidelity review is still pending. Fixed the EFX injectivity proof (run 49045793091). New theorems, all known/classical and not novel:
+- `cuboid_at_most_one_odd`: a perfect cuboid has at most one odd edge.
+- `straus_two_mod_three`, `straus_five_mod_eight`: classical identities for n ≡ 2 (mod 3) and n ≡ 5 (mod 8).
+- `straus_not_one_mod_24`: every n ≥ 2 with n ≢ 1 (mod 24) is covered.
+- `erdos_straus_iff_primes_one_mod_24`: the full conjecture is equivalent to its prime cases p ≡ 1 (mod 24). This is a reformulation and does not resolve the conjecture.
+- `one_runner_nearest`: one-runner case with the true circle metric (distance to the nearest integer).
+No open conjecture is resolved.
