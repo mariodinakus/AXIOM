@@ -63,4 +63,17 @@ theorem sir_infected_nonincrease (s i r f g : ℝ) :
   change i+f-g ≤ i ↔ f ≤ g
   constructor <;> intro h <;> linarith
 
+
+-- Two-compartment observations can be identified if both independently
+-- measured reporting coefficients are known and distinct.
+theorem two_channel_identifiable (q r x y u v : ℝ) (hqr : q ≠ r)
+    (h₁ : x+y=u+v) (h₂ : q*x+r*y=q*u+r*v) :
+    x=u ∧ y=v := by
+  have hz : (q-r)*(x-u)=0 := by
+    have ht : r*(x+y-u-v)=0 := by rw [show x+y-u-v=0 by linarith]; ring
+    nlinarith [ht,h₂]
+  rcases mul_eq_zero.mp hz with h | h
+  · exact (hqr (sub_eq_zero.mp h)).elim
+  · constructor <;> linarith
+
 end Axiom.Medicine

@@ -137,7 +137,8 @@
       "key": "A070823_conjecture",
       "id": "A070823",
       "url": "https://oeis.org/A070823",
-      "status": "candidate"
+      "status": "external counterexample reported to squarefree-factor subclaim; scope and divisibility subclaim pending",
+      "evidence": "https://github.com/KitaKen1/oeis-a070823-counterexample/blob/51399770e734616c6463be034e41f7469991d752/lean/OeisA70823CounterexampleFC.lean"
     },
     {
       "key": "A096535_occurs_infinitely_often",
@@ -239,7 +240,8 @@
       "key": "A277223_conjecture",
       "id": "A277223",
       "url": "https://oeis.org/A277223",
-      "status": "candidate"
+      "status": "external Lean refutation reported 2026-11-28; excluded pending statement audit",
+      "evidence": "https://lefttosolve.com/p/oeis-a277223"
     },
     {
       "key": "A279056_conjecture_ii",

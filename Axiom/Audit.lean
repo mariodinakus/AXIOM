@@ -58,3 +58,16 @@ import Axiom.Medicine
 #print axioms Axiom.Biology.selection_interval
 #print axioms Axiom.Medicine.reporting_identifiable_fixed
 #print axioms Axiom.Medicine.sir_infected_nonincrease
+#print axioms Axiom.straus_73_mod_120
+#print axioms Axiom.straus_97_mod_120
+#print axioms Axiom.straus_25_mod_120
+#print axioms Axiom.straus_outside_two_mod_120
+#print axioms Axiom.straus_remaining_mod_120
+#print axioms Axiom.cuboid_two_multiples_three
+#print axioms Axiom.periodic_monotone_constant
+#print axioms Axiom.tetrahedral_center
+#print axioms Axiom.purity_three_lower
+#print axioms Axiom.Economics.debt_path_nonincrease
+#print axioms Axiom.Economics.debt_buffer
+#print axioms Axiom.Biology.selection_complement
+#print axioms Axiom.Medicine.two_channel_identifiable

@@ -59,4 +59,21 @@ theorem closed_chain_constant (a b c : ℝ)
     (hab : a ≤ b) (hbc : b ≤ c) (hca : c ≤ a) : a = b ∧ b = c := by
   constructor <;> linarith
 
+
+-- No strictly increasing observable along a periodic orbit of any period.
+theorem periodic_monotone_constant {α : Type*} (T : α → α)
+    (S : α → ℝ) (hS : ∀ x, S x ≤ S (T x)) (x : α)
+    (k : ℕ) (hk : (T^[k+1]) x = x) : S (T x) = S x := by
+  have hmono : ∀ (n : ℕ) (y : α), S y ≤ S ((T^[n]) y) := by
+    intro n
+    induction n with
+    | zero => intro y; simp
+    | succ n ih =>
+      intro y
+      rw [Function.iterate_succ_apply]
+      exact le_trans (hS y) (ih (T y))
+  have h := hmono k (T x)
+  rw [← Function.iterate_succ_apply, hk] at h
+  exact le_antisymm h (hS x)
+
 end Axiom

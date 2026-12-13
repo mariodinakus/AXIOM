@@ -48,4 +48,16 @@ theorem binary_purity_equality (p : ℝ) :
     rw [h]
     norm_num
 
+
+-- An exact algebraic witness for tetrahedral frame centering.
+theorem tetrahedral_center :
+    (1:ℝ)+1+(-1)+(-1)=0 ∧
+    (1:ℝ)+(-1)+1+(-1)=0 ∧
+    (1:ℝ)+(-1)+(-1)+1=0 := by norm_num
+
+-- General finite equal-weight purity bound, without a physical-state claim.
+theorem purity_three_lower (a b c : ℝ) (h : a+b+c=1) :
+    1/3 ≤ a^2+b^2+c^2 := by
+  nlinarith [sq_nonneg (a-b),sq_nonneg (a-c),sq_nonneg (b-c),congrArg (fun x : ℝ => x*x) h]
+
 end Axiom

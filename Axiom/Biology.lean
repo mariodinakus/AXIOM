@@ -53,4 +53,12 @@ theorem selection_interval (p w₁ w₂ : ℝ) (hp : 0 ≤ p) (hp1 : p ≤ 1)
     have h := mul_nonneg (sub_nonneg.mpr hp1) hw₂
     linarith
 
+
+-- Odds-ratio identity in a two-type selection model.
+theorem selection_complement (p w₁ w₂ : ℝ) (hd : p*w₁+(1-p)*w₂ ≠ 0) :
+    1-selection p w₁ w₂ = ((1-p)*w₂)/(p*w₁+(1-p)*w₂) := by
+  unfold selection
+  field_simp
+  <;> ring
+
 end Axiom.Biology

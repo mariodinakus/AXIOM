@@ -85,4 +85,19 @@ theorem efx_four_at_most_four (m : ℕ) (hm : m ≤ 4)
     (v : Fin 4 → Fin m → ℝ) (hv : ∀ i g, 0 ≤ v i g) :
     ∃ a : Fin m → Fin 4, EFX v a := efx_small_goods 4 m hm v hv
 
+
+-- A uniform one-step debt contraction propagates over all time steps.
+theorem debt_path_nonincrease (b : ℕ → ℝ) (h : ∀ t, b (t+1) ≤ b t)
+    (t : ℕ) : b t ≤ b 0 := by
+  induction t with
+  | zero => exact le_rfl
+  | succ t ih => exact le_trans (h t) ih
+
+-- Robust sufficient fiscal condition with a nonnegative uncertainty buffer.
+theorem debt_buffer (b r g s δ : ℝ) (hg : 0 < 1+g)
+    (hδ : 0 ≤ δ) (hs : (r-g)*b+δ ≤ s) :
+    debtNext b r g s ≤ b := by
+  apply debt_nonincrease b r g s hg
+  linarith
+
 end Axiom.Economics

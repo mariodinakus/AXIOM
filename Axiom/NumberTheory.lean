@@ -161,4 +161,73 @@ theorem cuboid_pair_mod_three (a b c : ℕ) (ha : a % 3 ≠ 0)
   rw [Nat.add_mod,ha',hb'] at hh
   rcases square_mod_three c with hc | hc <;> omega
 
+
+-- Classical congruence families modulo 120.
+theorem straus_73_mod_120 (k : ℕ) : Egyptian (120*k+73) := by
+  refine ⟨2*(18*k+11), 5*(18*k+11)*(120*k+73), 10*(18*k+11), by positivity, by positivity, by positivity, ?_⟩
+  push_cast
+  have h₁ : 18*(k : ℚ)+11 ≠ 0 := by positivity
+  have h₂ : 120*(k : ℚ)+73 ≠ 0 := by positivity
+  field_simp
+  <;> ring
+
+theorem straus_97_mod_120 (k : ℕ) : Egyptian (120*k+97) := by
+  refine ⟨5*(6*k+5), 2*(6*k+5)*(120*k+97), 10*(6*k+5)*(120*k+97), by positivity, by positivity, by positivity, ?_⟩
+  push_cast
+  have h₁ : 6*(k : ℚ)+5 ≠ 0 := by positivity
+  have h₂ : 120*(k : ℚ)+97 ≠ 0 := by positivity
+  field_simp
+  <;> ring
+
+theorem straus_25_mod_120 (k : ℕ) : Egyptian (120*k+25) := by
+  have h : Egyptian (5*(24*k+5)) := straus_scale 5 _ (by positivity) (straus_five_mod_eight 0)
+  convert h using 1 <;> omega
+
+theorem straus_outside_two_mod_120 (n : ℕ) (hn : 2 ≤ n)
+    (h₁ : n % 120 ≠ 1) (h₂ : n % 120 ≠ 49) : Egyptian n := by
+  by_cases h : n % 24 = 1
+  · have hc : n % 120 = 25 ∨ n % 120 = 73 ∨ n % 120 = 97 := by omega
+    rcases hc with h25 | h73 | h97
+    · have he : n = 120*(n/120)+25 := by omega
+      rw [he]
+      exact straus_25_mod_120 _
+    · have he : n = 120*(n/120)+73 := by omega
+      rw [he]
+      exact straus_73_mod_120 _
+    · have he : n = 120*(n/120)+97 := by omega
+      rw [he]
+      exact straus_97_mod_120 _
+  · exact straus_outside_one_mod_24 n hn h
+
+theorem straus_remaining_mod_120 :
+    ErdosStraus ↔ (∀ n : ℕ, 2 ≤ n → (n % 120 = 1 ∨ n % 120 = 49) → Egyptian n) := by
+  constructor
+  · intro h n hn _
+    exact h n hn
+  · intro h n hn
+    by_cases h₁ : n % 120 = 1
+    · exact h n hn (Or.inl h₁)
+    by_cases h₂ : n % 120 = 49
+    · exact h n hn (Or.inr h₂)
+    exact straus_outside_two_mod_120 n hn h₁ h₂
+
+-- In a cuboid, at least two edges must be multiples of three.
+theorem cuboid_two_multiples_three (a b c x y z : ℕ)
+    (hxy : a^2+b^2=x^2) (hxz : a^2+c^2=y^2) (hyz : b^2+c^2=z^2) :
+    (a%3=0 ∧ b%3=0) ∨ (a%3=0 ∧ c%3=0) ∨ (b%3=0 ∧ c%3=0) := by
+  by_cases ha : a%3=0
+  · by_cases hb : b%3=0
+    · exact Or.inl ⟨ha,hb⟩
+    · have hc : c%3=0 := by
+        by_contra hc
+        exact cuboid_pair_mod_three b c z hb hc hyz
+      exact Or.inr (Or.inl ⟨ha,hc⟩)
+  · have hb : b%3=0 := by
+      by_contra hb
+      exact cuboid_pair_mod_three a b x ha hb hxy
+    have hc : c%3=0 := by
+      by_contra hc
+      exact cuboid_pair_mod_three a c y ha hc hxz
+    exact Or.inr (Or.inr ⟨hb,hc⟩)
+
 end Axiom
