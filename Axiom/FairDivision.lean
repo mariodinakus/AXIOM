@@ -27,7 +27,7 @@ theorem cycle_permutation (hn : 0 < n) (f : Fin n → Fin n) :
   obtain ⟨hne,hsub⟩ := (Finset.mem_filter.mp hs).2
   have hi : s.image f ∈ C := by
     refine Finset.mem_filter.mpr ⟨Finset.mem_univ _, hne.image f, ?_⟩
-    exact Finset.image_mono hsub
+    exact Finset.image_mono f hsub
   have he : s.image f = s := Finset.eq_of_subset_of_card_le hsub (hmin _ hi)
   let p := fun j => if j ∈ s then f j else j
   have hp : Function.Surjective p := by

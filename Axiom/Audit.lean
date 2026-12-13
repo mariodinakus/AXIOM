@@ -1,3 +1,4 @@
+import Axiom.IntegerCertificates
 import Axiom.FairDivision
 import Axiom.Runners
 import Axiom.ResearchCases
@@ -118,3 +119,10 @@ import Axiom.Medicine
 #print axioms Axiom.Economics.efx_append_minimum
 #print axioms Axiom.Economics.efx_common_minimum
 #print axioms Axiom.Economics.efx_identical
+#print axioms Axiom.residual_pair_iff
+#print axioms Axiom.egyptian_from_pair
+#print axioms Axiom.square_mod_five
+#print axioms Axiom.cuboid_five
+#print axioms Axiom.powerCycle_common_neighbours
+#print axioms Axiom.ResearchCases.pascal_consecutive_condition
+#print axioms Axiom.ResearchCases.pascal_no_four_consecutive
