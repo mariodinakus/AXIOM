@@ -17,3 +17,6 @@ CI #9 passed 81 audit targets. A335226 now has an exact NTT test through 1,000,0
 
 ## Sprint 7
 CI #12 passed 85 targets. Progress tracker covers all 102 entries. Local Erdős #7 sieve improves to 20 survivors, but literature already excludes the entire range; downgrade brute force as a novelty strategy. EFX serial greedy m=n+1 proof written, not kernel formalized. See SPRINT7.md.
+
+## Sprint 8
+A289827 added to active work (index 20), finite-length but unbounded-start wheel bound; literature connects the full target to prime tuple conjectures, so do not equate 290 exclusions with nearness to full proof. Run #14 passed 86 targets. Seven new drafts pending CI.

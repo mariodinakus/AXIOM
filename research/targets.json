@@ -262,7 +262,8 @@
       "key": "A289827_conjecture_bounded_by_10",
       "id": "A289827",
       "url": "https://oeis.org/A289827",
-      "status": "candidate"
+      "status": "Exact periodic wheel exclusion for all 290 candidate lengths m=11..300 and n>=m; longer lengths remain; novelty not established",
+      "evidence": "scripts/sprint8_wheel.py; https://oeis.org/A289827"
     },
     {
       "key": "A301376_conjecture",

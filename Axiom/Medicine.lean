@@ -90,4 +90,15 @@ theorem two_channel_recovery (q r x y s t : ℝ) (hqr : q ≠ r)
     rw [← hs, ← ht]
     ring
 
+
+-- Robust recovery bound for a calibrated scalar observation with bounded noise.
+-- Pure mathematical result; no individual or clinical accuracy claim.
+theorem calibrated_observation_error (q x y ε : ℝ) (hq : 0 < q)
+    (h : |q*x-q*y| ≤ ε) : |x-y| ≤ ε/q := by
+  apply (le_div_iff₀ hq).2
+  have he : |q*x-q*y|=q*|x-y| := by
+    rw [show q*x-q*y=q*(x-y) by ring, abs_mul, abs_of_pos hq]
+  rw [he] at h
+  linarith
+
 end Axiom.Medicine

@@ -2,13 +2,13 @@
   "as_of": "2026-12-13",
   "note": "Ordinal milestone index, not probability of truth, percentage of proof, or guaranteed distance to solution. 0 registered/scope needed; 20 precise statement or exact finite experiment/special case; 40 verified partial reduction; 60 full approach with explicit independently attackable gaps; 80 full candidate proof pending kernel/scope audit; 100 verified complete solution with exact scope. null means external result/scope review. Broad research directions cannot earn progress for unrelated model lemmas.",
   "verified_baseline": {
-    "commit": "c76ca5b8d04a4c266dcfa3dd2eb90a2755428774",
-    "run": 49047487799,
-    "theorems": 85
+    "commit": "a8a4a5b750dc2bff78ee97ab3b0c225558572126",
+    "run": 49047849095,
+    "theorems": 86
   },
   "counts": {
-    "0": 83,
-    "20": 4,
+    "0": 82,
+    "20": 5,
     "40": 7,
     "null": 8
   },
@@ -386,10 +386,10 @@
       "id": "A289827_conjecture_bounded_by_10",
       "field": "OEIS",
       "name": "A289827",
-      "progress_index": 0,
-      "phase": "registered",
-      "evidence": "candidate",
-      "next": "Review exact formal specification and prior literature"
+      "progress_index": 20,
+      "phase": "exact periodic finite certificate",
+      "evidence": "Exact periodic wheel exclusion for all 290 candidate lengths m=11..300 and n>=m; longer lengths remain; novelty not established",
+      "next": "Extend wheel or analytic bounds to m>300; check literature before novelty claim; Lean bridge from wheel to prime counts pending"
     },
     {
       "id": "A301376_conjecture",

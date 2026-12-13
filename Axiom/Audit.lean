@@ -93,3 +93,10 @@ import Axiom.Medicine
 #print axioms Axiom.ResearchCases.goldbach_six
 #print axioms Axiom.ResearchCases.goldbach_gap_certificate
 #print axioms Axiom.ResearchCases.cover_3465_arithmetic_certificate
+#print axioms Axiom.Economics.identical_efx_transfer_descent
+#print axioms Axiom.Economics.zero_transfer_potential
+#print axioms Axiom.ResearchCases.wheel_six_small_intervals
+#print axioms Axiom.ResearchCases.wheel_six_periodic
+#print axioms Axiom.Biology.transfer_difference
+#print axioms Axiom.Medicine.calibrated_observation_error
+#print axioms Axiom.involution_uniform_growth_impossible

@@ -85,4 +85,14 @@ theorem recurrence_forbids_strict_growth {α : Type*} (T : α → α)
   rw [periodic_monotone_constant T S hS x k hk]
   exact lt_irrefl _
 
+
+-- Quantitative version of the two-step reversible obstruction.
+theorem involution_uniform_growth_impossible {α : Type*} (T : α → α)
+    (S : α → ℝ) (x : α) (hT : ∀ y, T (T y)=y) (δ : ℝ)
+    (hδ : 0 < δ) (hS : ∀ y, S y+δ ≤ S (T y)) : False := by
+  have h₁ := hS x
+  have h₂ := hS (T x)
+  rw [hT x] at h₂
+  linarith
+
 end Axiom

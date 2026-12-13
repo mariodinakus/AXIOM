@@ -77,4 +77,11 @@ theorem selection_odds (p w₁ w₂ : ℝ) (hp : 0 < p) (hp1 : p < 1)
   field_simp
   <;> ring
 
+
+-- Abstract discrete population transfer contracts a difference by a known factor.
+theorem transfer_difference (x y p : ℝ) :
+    (transfer x y p).1 - (transfer x y p).2 = x-y-2*p*x := by
+  simp [transfer]
+  <;> ring
+
 end Axiom.Biology

@@ -129,4 +129,18 @@ theorem efx_small_bundle_certificate {n m : ℕ}
   · rw [hh,Finset.sum_singleton]
     exact hv'
 
+
+-- Identical valuations: moving a good from a richer bundle to a poorer
+-- one strictly decreases the quadratic potential when EFX is violated.
+theorem identical_efx_transfer_descent (x y w : ℝ)
+    (hw : 0 < w) (h : x < y-w) :
+    (x+w)^2+(y-w)^2 < x^2+y^2 := by
+  have hh : 0 < w*(y-w-x) := mul_pos hw (by linarith)
+  nlinarith [hh]
+
+-- Zero-valued goods do not affect the quadratic potential. A secondary
+-- tie-breaker on bundle cardinality is necessary for strong EFX.
+theorem zero_transfer_potential (x y : ℝ) :
+    (x+0)^2+(y-0)^2=x^2+y^2 := by ring
+
 end Axiom.Economics

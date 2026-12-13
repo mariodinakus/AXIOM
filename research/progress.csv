@@ -40,7 +40,7 @@ id,field,name,progress_index,phase,evidence,next
 "A277223_conjecture","OEIS","A277223","","external result or scope review","external Lean refutation reported 2026-11-28; excluded pending statement audit","Audit external proof and exact scope, replace resolved discovery target"
 "A279056_conjecture_ii","OEIS","A279056","0","registered","candidate","Review exact formal specification and prior literature"
 "A281977_verified_up_to_1e6","OEIS","A281977","0","registered","candidate","Review exact formal specification and prior literature"
-"A289827_conjecture_bounded_by_10","OEIS","A289827","0","registered","candidate","Review exact formal specification and prior literature"
+"A289827_conjecture_bounded_by_10","OEIS","A289827","20","exact periodic finite certificate","Exact periodic wheel exclusion for all 290 candidate lengths m=11..300 and n>=m; longer lengths remain; novelty not established","Extend wheel or analytic bounds to m>300; check literature before novelty claim; Lean bridge from wheel to prime counts pending"
 "A301376_conjecture","OEIS","A301376","0","registered","candidate","Review exact formal specification and prior literature"
 "A306477_conjecture","OEIS","A306477","0","registered","candidate","Review exact formal specification and prior literature"
 "A308403.conjecture_1_verified_up_to_10_pow_10","OEIS","A308403","","external result or scope review","counterexample 4551086841 already reported in original OEIS; separate bounded verification and unbounded conjecture; no novelty","Audit external proof and exact scope, replace resolved discovery target"

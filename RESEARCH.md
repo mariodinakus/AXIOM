@@ -52,3 +52,6 @@ Verified CI #9 on commit 1f591480a0566d70b175db61f318cb8f09255cee: 81 audit targ
 
 ## Parallel sprint 7
 CI #12 successful (85 theorem targets). Exact local covering sieve reduces 44 survivors to 20, including exclusion of 3465; literature audit shows stronger known bounds, so this is reproduction only. Added a numerical Lean certificate draft (86 total audit targets), written special-case EFX proof, and a 102-entry progress tracker with milestone percentages, not probabilities. No new complete open conjecture solution and no new physics, biology or medicine proof in this sprint; all fields remain tracked. See research/SPRINT7.md for evidence and limitations.
+
+## Sprint 8
+Run #14 passed 86 targets. A289827: exact integer wheel computations excluded lengths 11..300 for starts n>=m; longer lengths remain, novelty not established. Seven Lean drafts added (93 audit targets), including small wheel and EFX potential lemmas, model error bound, population identity and reversible obstruction. Updated progress registry. No full open conjecture resolved. See research/SPRINT8.md.

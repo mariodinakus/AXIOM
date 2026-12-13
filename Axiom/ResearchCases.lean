@@ -79,4 +79,24 @@ theorem cover_3465_arithmetic_certificate :
     (1617 : ℕ) + (264+308+168+231+132+84+66+77+42+44+24+28+33+21+12+11+6+7+4+3+1) = 3183 ∧
     (3183 : ℕ) < 3465 := by decide
 
+
+-- Small wheel certificate: prime candidates > 3 lie in residues 1 or 5 mod 6.
+-- This counts candidate offsets, not primes, and does not assert global A289827.
+def wheelSixCount (r m : ℕ) : ℕ :=
+  ((Finset.range m).filter (fun k => (r+k)%6=1 ∨ (r+k)%6=5)).card
+
+theorem wheel_six_small_intervals :
+    ∀ r : Fin 6, wheelSixCount r.val 11 ≤ 4 ∧
+      wheelSixCount r.val 12 ≤ 4 ∧ wheelSixCount r.val 13 ≤ 5 ∧
+      wheelSixCount r.val 14 ≤ 5 := by decide
+
+theorem wheel_six_periodic (r m : ℕ) :
+    wheelSixCount r m = wheelSixCount (r%6) m := by
+  unfold wheelSixCount
+  congr 1
+  ext k
+  simp only [Finset.mem_filter]
+  have h : (r+k)%6=((r%6)+k)%6 := by omega
+  rw [h]
+
 end Axiom.ResearchCases
