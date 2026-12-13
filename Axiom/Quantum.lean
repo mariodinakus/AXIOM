@@ -22,4 +22,15 @@ theorem bell_reduced_entries (a : ℝ) (ha : a*a = 1/2) :
     a*a + 0*0 = 1/2 ∧ a*0 + 0*a = 0 ∧ 0*0 + a*a = 1/2 := by
   simpa [ha]
 
+
+-- For real Schmidt amplitudes, equal reduced diagonal weights follow
+-- from normalization and equality of squared amplitudes.
+theorem equal_schmidt_weights (a b : ℝ) (hn : a^2+b^2=1)
+    (he : a^2=b^2) : a^2=1/2 ∧ b^2=1/2 := by
+  constructor <;> linarith
+
+theorem dot3_symmetric (a b : ℝ × ℝ × ℝ) : dot3 a b = dot3 b a := by
+  unfold dot3
+  ring
+
 end Axiom

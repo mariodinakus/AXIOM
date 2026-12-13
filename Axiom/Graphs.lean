@@ -25,4 +25,10 @@ theorem complete_four_cycle : PowerCycle (fun i j : Fin 4 => i ≠ j) := by
   subst j
   fin_cases i <;> norm_num at h
 
+
+theorem powerCycle_supergraph {n : ℕ} {a b : Fin n → Fin n → Prop}
+    (h : ∀ i j, a i j → b i j) (hc : PowerCycle a) : PowerCycle b := by
+  obtain ⟨k,hk,f,hf,he⟩ := hc
+  exact ⟨k,hk,f,hf,fun i j hij => h _ _ (he i j hij)⟩
+
 end Axiom

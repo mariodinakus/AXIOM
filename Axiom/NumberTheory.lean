@@ -55,4 +55,36 @@ theorem one_runner (v : ℝ) (hv : v ≠ 0) : ∃ t : ℝ, t*v = 1/2 := by
   field_simp
   <;> ring
 
+
+-- Classical residue class n = 3 mod 4.
+theorem straus_three_mod_four (k : ℕ) : Egyptian (4*k+3) := by
+  refine ⟨k+1, 2*(k+1)*(4*k+3), 2*(k+1)*(4*k+3), by omega, by positivity, by positivity, ?_⟩
+  push_cast
+  have h₁ : (k : ℚ)+1 ≠ 0 := by positivity
+  have h₂ : 4*(k : ℚ)+3 ≠ 0 := by positivity
+  field_simp
+  <;> ring
+
+-- A solution propagates to all positive multiples.
+theorem straus_scale (n k : ℕ) (hk : 0 < k) (h : Egyptian n) : Egyptian (n*k) := by
+  obtain ⟨x,y,z,hx,hy,hz,he⟩ := h
+  refine ⟨x*k,y*k,z*k,Nat.mul_pos hx hk,Nat.mul_pos hy hk,Nat.mul_pos hz hk,?_⟩
+  simp only [Nat.cast_mul, ← div_div]
+  rw [he, add_div, add_div]
+
+-- A perfect cuboid cannot have even two odd edges.
+theorem cuboid_first_pair_obstruction (a b x : ℕ) (h : a^2+b^2=x^2) :
+    ¬ ((a % 4 = 1 ∨ a % 4 = 3) ∧ (b % 4 = 1 ∨ b % 4 = 3)) := by
+  rintro ⟨ha,hb⟩
+  exact no_two_odd_squares a b x ha hb h
+
+-- A single runner at positive time (absolute speed formulation).
+theorem one_runner_positive (v : ℝ) (hv : v ≠ 0) :
+    ∃ t : ℝ, 0 < t ∧ t*|v| = 1/2 := by
+  have ha : 0 < |v| := abs_pos.mpr hv
+  refine ⟨1/(2*|v|), by positivity, ?_⟩
+  have hn : |v| ≠ 0 := ne_of_gt ha
+  field_simp
+  <;> ring
+
 end Axiom

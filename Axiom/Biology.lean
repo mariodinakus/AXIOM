@@ -17,7 +17,7 @@ theorem transfer_nonnegative (x y p : ℝ) (hx : 0 ≤ x) (hy : 0 ≤ y)
   · exact add_nonneg hy (mul_nonneg hp hx)
 
 -- One-step selection in a two-type population, no mutation or density effects.
-def selection (p w₁ w₂ : ℝ) : ℝ :=
+noncomputable def selection (p w₁ w₂ : ℝ) : ℝ :=
   p*w₁ / (p*w₁+(1-p)*w₂)
 
 theorem selection_advantage (p w₁ w₂ : ℝ) (hp : 0 ≤ p) (hp1 : p ≤ 1)
@@ -27,6 +27,17 @@ theorem selection_advantage (p w₁ w₂ : ℝ) (hp : 0 ≤ p) (hp1 : p ≤ 1)
   apply (le_div_iff₀ hden).2
   have h : 0 ≤ p*(1-p)*(w₁-w₂) :=
     mul_nonneg (mul_nonneg hp (sub_nonneg.mpr hp1)) (sub_nonneg.mpr hw)
+  nlinarith [h]
+
+
+-- Strict interior fitness advantage in the simple two-type selection model.
+theorem selection_strict (p w₁ w₂ : ℝ) (hp : 0 < p) (hp1 : p < 1)
+    (hw : w₂ < w₁) (hden : 0 < p*w₁+(1-p)*w₂) :
+    p < selection p w₁ w₂ := by
+  unfold selection
+  apply (lt_div_iff₀ hden).2
+  have h : 0 < p*(1-p)*(w₁-w₂) :=
+    mul_pos (mul_pos hp (sub_pos.mpr hp1)) (sub_pos.mpr hw)
   nlinarith [h]
 
 end Axiom.Biology

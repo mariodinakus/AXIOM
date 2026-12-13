@@ -417,7 +417,8 @@
       "key": "a325046_odd_terms_at_k_times_k_plus_1",
       "id": "A325046",
       "url": "https://oeis.org/A325046",
-      "status": "candidate"
+      "status": "prior proof reported; exact scope review required",
+      "evidence": "https://oeis.org/A325046 (links to Sela Fried, 2025 proof of a conjecture; compare exact implication before removing)"
     },
     {
       "key": "a_n_is_defined_for_all_n",

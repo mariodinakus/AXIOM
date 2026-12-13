@@ -22,7 +22,7 @@ def EFXGeneral : Prop :=
     (∀ i g, 0 ≤ v i g) → ∃ a : Fin m → Fin n, EFX v a
 
 -- Known one-step real debt-ratio identity with growth factor 1+g.
-def debtNext (b r g s : ℝ) : ℝ := ((1+r)*b-s)/(1+g)
+noncomputable def debtNext (b r g s : ℝ) : ℝ := ((1+r)*b-s)/(1+g)
 
 theorem debt_nonincrease (b r g s : ℝ) (hg : 0 < 1+g)
     (hs : (r-g)*b ≤ s) : debtNext b r g s ≤ b := by
@@ -40,5 +40,35 @@ theorem linear_market_unique (a b c d p q : ℝ) (hb : 0 < b) (hd : 0 < d)
 
 -- Simple clearing balance, not a general equilibrium theorem.
 theorem aggregate_balance (x y z : ℝ) (h : x+y=z) : z-x=y := by linarith
+
+
+-- An injective allocation (at most one good per agent) is EFX.
+theorem efx_injective {n m : ℕ} (v : Fin n → Fin m → ℝ)
+    (a : Fin m → Fin n) (hv : ∀ i g, 0 ≤ v i g)
+    (ha : Function.Injective a) : EFX v a := by
+  intro i j g hg
+  have hz : Finset.sum (Finset.univ.filter (fun h => a h = j ∧ h ≠ g)) (v i) = 0 := by
+    apply Finset.sum_eq_zero
+    intro h hh
+    have hm := Finset.mem_filter.mp hh
+    exact (hm.2.2 (ha (hm.2.1.trans hg.symm))).elim
+  rw [hz]
+  unfold bundleValue
+  exact Finset.sum_nonneg (fun h _ => hv i h)
+
+theorem efx_small_goods (n m : ℕ) (hm : m ≤ n) (v : Fin n → Fin m → ℝ)
+    (hv : ∀ i g, 0 ≤ v i g) : ∃ a : Fin m → Fin n, EFX v a := by
+  let a : Fin m → Fin n := fun i => ⟨i.val, lt_of_lt_of_le i.isLt hm⟩
+  refine ⟨a, efx_injective v a hv ?_⟩
+  intro i j h
+  apply Fin.ext
+  exact congrArg Fin.val h
+
+-- The debt stabilization inequality is necessary as well as sufficient.
+theorem debt_nonincrease_iff (b r g s : ℝ) (hg : 0 < 1+g) :
+    debtNext b r g s ≤ b ↔ (r-g)*b ≤ s := by
+  unfold debtNext
+  rw [div_le_iff₀ hg]
+  constructor <;> intro h <;> nlinarith
 
 end Axiom.Economics

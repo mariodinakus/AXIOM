@@ -31,3 +31,6 @@ Build and print axioms; reject placeholders and nonstandard axioms. Initial proo
 
 ## Applied research expansion — 2026-12-13
 Added 24 targets, including the documented EFX open conjecture family, and nine baseline theorem drafts. See [applied ledger](research/APPLIED.md). No new scientific discoveries claimed; all nine drafts require CI.
+
+## Parallel sprint 1
+CI run 49045458141 failed because real division in debtNext and selection required noncomputable definitions. Patched both. Added 15 theorem drafts (36 audit targets total): classical Straus residue and scaling reductions, cuboid parity, positive runner time, cycle monotonicity, quantum algebra, general reversible no-go, dimension-2 counterexample to uniqueness from stability alone, EFX for at most one good per agent, debt iff, strict selection, feasible SIR positivity, explicit observation nonidentifiability. All are known/elementary or baseline results, not claimed novel. A325046 is flagged for prior-proof scope review (OEIS links Sela Fried 2025). No full open conjecture resolved; Erdős and OEIS registry needs further exact statement triage. Straus reference: https://arxiv.org/abs/2508.07383. CI required before verification.

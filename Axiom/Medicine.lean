@@ -28,4 +28,21 @@ theorem retained_mass_bound (x y a b : ℝ) (hx : 0 ≤ x) (hy : 0 ≤ y)
   have h₂ := mul_le_mul_of_nonneg_right hb hy
   linarith
 
+
+-- Positivity of the compartment update under feasible flows.
+theorem sir_nonnegative (s i r f g : ℝ)
+    (hf : 0 ≤ f) (hg : 0 ≤ g) (hr : 0 ≤ r)
+    (hfs : f ≤ s) (hgi : g ≤ i+f) :
+    0 ≤ (sirStep s i r f g).1 ∧ 0 ≤ (sirStep s i r f g).2.1 ∧
+      0 ≤ (sirStep s i r f g).2.2 := by
+  exact ⟨sub_nonneg.mpr hfs, sub_nonneg.mpr hgi, add_nonneg hr hg⟩
+
+-- Explicit nonidentifiability even with admissible reporting fractions.
+theorem reporting_nonidentifiable :
+    ∃ q₁ q₂ x₁ x₂ : ℝ, 0 < q₁ ∧ q₁ ≤ 1 ∧ 0 < q₂ ∧ q₂ ≤ 1 ∧
+      0 < x₁ ∧ 0 < x₂ ∧ q₁ ≠ q₂ ∧ x₁ ≠ x₂ ∧
+      observed q₁ x₁ = observed q₂ x₂ := by
+  refine ⟨1/2,1/4,2,4,?_⟩
+  norm_num [observed]
+
 end Axiom.Medicine

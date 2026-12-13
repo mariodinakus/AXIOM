@@ -29,4 +29,19 @@ theorem no_universal_monotonicity :
 theorem observable_increases_somewhere :
     observable false < observable (flip false) := by decide
 
+
+-- General no-go: an involutive evolution cannot strictly increase a
+-- globally monotone observable anywhere.
+theorem involution_monotone_constant {α : Type*} (T : α → α)
+    (S : α → ℝ) (hT : ∀ x, T (T x) = x)
+    (hS : ∀ x, S x ≤ S (T x)) (x : α) : S (T x) = S x := by
+  have h := hS (T x)
+  rw [hT x] at h
+  exact le_antisymm h (hS x)
+
+-- Linear radial stability alone leaves d=2 as well as d=3.
+theorem two_dimensions_not_excluded (k : ℝ) (hk : 0 < k) :
+    0 < k*(4-2) ∧ 0 < k*(4-3) := by
+  constructor <;> nlinarith
+
 end Axiom
