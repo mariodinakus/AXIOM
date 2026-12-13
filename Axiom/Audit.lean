@@ -1,3 +1,4 @@
+import Axiom.SunTransfer
 import Axiom.SunPositive
 import Axiom.SerialChoice
 import Axiom.QuantumCases
@@ -165,3 +166,8 @@ import Axiom.Medicine
 #print axioms Axiom.ResearchCases.sun_sign_even
 #print axioms Axiom.ResearchCases.sun_scale_16
 #print axioms Axiom.ResearchCases.sun_reduced_16
+#print axioms Axiom.ResearchCases.sun_mod_three
+#print axioms Axiom.ResearchCases.sun_transfer_B
+#print axioms Axiom.ResearchCases.sun_transfer_C
+#print axioms Axiom.ResearchCases.sun_transfer
+#print axioms Axiom.ResearchCases.sun_window_rep

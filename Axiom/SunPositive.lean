@@ -41,7 +41,7 @@ theorem sun_sign_25 (n t : ℕ) (h : 25*(n:ℤ) ≤ ((t:ℤ)^2)^2)
 theorem sun_even_dot (x y z w : ℤ) (he : 2 ∣ x^2+y^2+z^2+w^2) :
     2 ∣ x+y-z+w := by
   have aux (a : ℤ) : a^2%2 = a%2 := by
-    rw [Int.pow_emod]
+    rw [pow_two,Int.mul_emod]
     rcases (show a%2=0 ∨ a%2=1 by omega) with ha|ha <;> rw [ha] <;> decide
   have hx := aux x
   have hy := aux y
