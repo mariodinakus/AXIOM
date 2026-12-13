@@ -23,4 +23,6 @@ import Axiom.SunFactor
 import Axiom.SunLegendre
 import Axiom.QuantumCuts
 import Axiom.DiscreteSteps
+import Axiom.CountingSteps
+import Axiom.PrimePowers
 import Axiom.Audit

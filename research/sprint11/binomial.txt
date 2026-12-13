@@ -1,0 +1,1 @@
+N=896315812331399 c4=12110 c6=928 c8=275 feasible_triples=2755643831 representations=0

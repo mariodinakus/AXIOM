@@ -1,0 +1,6 @@
+M=17000000000 x_max=192 triples=2266877952
+gap 344
+gap 8
+gap 24
+gap 40
+represented=15937499996 max_late_w=1214 gaps=4 unexpected=0

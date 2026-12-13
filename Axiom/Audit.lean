@@ -1,3 +1,5 @@
+import Axiom.PrimePowers
+import Axiom.CountingSteps
 import Axiom.DiscreteSteps
 import Axiom.QuantumCuts
 import Axiom.SunLegendre
@@ -213,3 +215,11 @@ import Axiom.Medicine
 #print axioms Axiom.cuboid_odd_edge
 #print axioms Axiom.residue_runners
 #print axioms Axiom.powerCycle_or_seven
+#print axioms Axiom.ResearchCases.cover_overlap
+#print axioms Axiom.ResearchCases.pascal_left_mono
+#print axioms Axiom.ResearchCases.pascal_gap
+#print axioms Axiom.ResearchCases.pascal_nonconsecutive_bounds
+#print axioms Axiom.ResearchCases.cube_difference_not_prime
+#print axioms Axiom.ResearchCases.cube_multiple_zero
+#print axioms Axiom.ResearchCases.odd_cube_counterexamples
+#print axioms Axiom.ResearchCases.a084046_disproof

@@ -84,7 +84,7 @@ theorem residue_runners (k : ℕ) (v : ℝ) (hv : 0 < v) :
     · exact le_trans (by omega) (neg_le_abs _)
     · exact le_trans (by omega) (le_abs_self _)
   rw [show 1/(((k:ℝ)+1)*v)*((j:ℝ)*v)-(z:ℝ)=
-      ((j:ℝ)-((k:ℝ)+1)*z)/((k:ℝ)+1) by field_simp; ring,
+      ((j:ℝ)-((k:ℝ)+1)*z)/((k:ℝ)+1) by field_simp,
     abs_div,abs_of_pos hp]
   exact div_le_div_of_nonneg_right (by exact_mod_cast he) hp.le
 
