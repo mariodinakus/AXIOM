@@ -1,3 +1,5 @@
+import Axiom.FairDivision
+import Axiom.Runners
 import Axiom.ResearchCases
 import Axiom.NumberTheory
 import Axiom.Graphs
@@ -107,3 +109,12 @@ import Axiom.Medicine
 #print axioms Axiom.Medicine.two_channel_noise_bound
 #print axioms Axiom.Biology.selection_endpoints
 #print axioms Axiom.two_step_growth_bound
+#print axioms Axiom.middle_third_clear
+#print axioms Axiom.ordered_two_runners
+#print axioms Axiom.two_runners
+#print axioms Axiom.harmonic_runners
+#print axioms Axiom.Economics.cycle_permutation
+#print axioms Axiom.Economics.unenvied_assignment
+#print axioms Axiom.Economics.efx_append_minimum
+#print axioms Axiom.Economics.efx_common_minimum
+#print axioms Axiom.Economics.efx_identical
