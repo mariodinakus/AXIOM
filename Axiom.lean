@@ -19,4 +19,6 @@ import Axiom.SunTransfer
 import Axiom.SunRange
 import Axiom.SharedRanking
 import Axiom.AppliedSteps
+import Axiom.SunFactor
+import Axiom.SunLegendre
 import Axiom.Audit

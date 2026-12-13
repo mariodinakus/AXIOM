@@ -1,3 +1,5 @@
+import Axiom.SunLegendre
+import Axiom.SunFactor
 import Axiom.AppliedSteps
 import Axiom.SharedRanking
 import Axiom.SunRange
@@ -185,3 +187,14 @@ import Axiom.Medicine
 #print axioms Axiom.two_mode_determinant
 #print axioms Axiom.two_mode_identifiable
 #print axioms Axiom.two_mode_three_samples_fail
+#print axioms Axiom.ResearchCases.sun_check_thirteen
+#print axioms Axiom.ResearchCases.sun_residue_table
+#print axioms Axiom.ResearchCases.sun_rows_lift
+#print axioms Axiom.ResearchCases.sun_factor
+#print axioms Axiom.ResearchCases.sun_aligned
+#print axioms Axiom.ResearchCases.sun_three_to_class
+#print axioms Axiom.ResearchCases.sun_large
+#print axioms Axiom.ResearchCases.sun_classification_conditional
+#print axioms Axiom.ResearchCases.sun_legendre
+#print axioms Axiom.ResearchCases.sun_all_large
+#print axioms Axiom.ResearchCases.sun_zero_iff_small
