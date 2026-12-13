@@ -1,3 +1,5 @@
+import Axiom.FiniteSieve
+import Axiom.ModelBounds
 import Axiom.IntegerCertificates
 import Axiom.FairDivision
 import Axiom.Runners
@@ -126,3 +128,14 @@ import Axiom.Medicine
 #print axioms Axiom.powerCycle_common_neighbours
 #print axioms Axiom.ResearchCases.pascal_consecutive_condition
 #print axioms Axiom.ResearchCases.pascal_no_four_consecutive
+#print axioms Axiom.finite_reversible_constant
+#print axioms Axiom.radial_force_linearization
+#print axioms Axiom.radial_restoring_iff
+#print axioms Axiom.debt_envelope
+#print axioms Axiom.competition_box
+#print axioms Axiom.competition_persistence
+#print axioms Axiom.predictive_worst_corner
+#print axioms Axiom.two_channel_both_noisy
+#print axioms Axiom.ResearchCases.cover_density
+#print axioms Axiom.ResearchCases.prime_window_six
+#print axioms Axiom.ResearchCases.prime_window_11_to_14

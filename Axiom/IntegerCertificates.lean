@@ -97,7 +97,7 @@ theorem powerCycle_common_neighbours {n : ℕ} (adj : Fin n → Fin n → Prop)
   · have hxb := (hs b x).mp hbx
     have hya := (hs a y).mp hay
     intro i j h
-    fin_cases i <;> fin_cases j <;> norm_num [f,hax,hxb,hby,hya] at h ⊢
+    fin_cases i <;> fin_cases j <;> norm_num at h <;> simp [f,hax,hxb,hby,hya]
 
 namespace ResearchCases
 
