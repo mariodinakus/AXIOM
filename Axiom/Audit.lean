@@ -1,3 +1,4 @@
+import Axiom.Sprint11
 import Axiom.SerialChoice
 import Axiom.QuantumCases
 import Axiom.SunSquares
@@ -155,3 +156,21 @@ import Axiom.Medicine
 #print axioms Axiom.Economics.serial_choice
 #print axioms Axiom.Economics.efx_one_extra
 #print axioms Axiom.Economics.efx_up_to_one_extra
+#print axioms Axiom.Sprint11.smooth8_one
+#print axioms Axiom.Sprint11.smooth8_two
+#print axioms Axiom.Sprint11.localQ_shift_y
+#print axioms Axiom.Sprint11.localQ_shift_z
+#print axioms Axiom.Sprint11.localQ_shift_w
+#print axioms Axiom.Sprint11.pascal_middle_index
+#print axioms Axiom.Sprint11.append_slack_iff
+#print axioms Axiom.Sprint11.array_pair_01
+#print axioms Axiom.Sprint11.array_pair_02
+#print axioms Axiom.Sprint11.array_pair_03
+#print axioms Axiom.Sprint11.array_pair_12
+#print axioms Axiom.Sprint11.array_pair_13
+#print axioms Axiom.Sprint11.array_pair_23
+#print axioms Axiom.Sprint11.variable_contraction_two
+#print axioms Axiom.Sprint11.pressure_box
+#print axioms Axiom.Sprint11.twoState_fixed
+#print axioms Axiom.Sprint11.twoState_unique
+#print axioms Axiom.Sprint11.twoState_error
