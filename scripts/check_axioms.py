@@ -5,7 +5,7 @@ import re
 import sys
 
 allowed = {"propext", "Classical.choice", "Quot.sound"}
-expected = 140
+expected = 158
 audit = Path(__file__).resolve().parents[1] / "Axiom" / "Audit.lean"
 names = re.findall(r"^#print axioms\s+(\S+)\s*$", audit.read_text(), re.M)
 if len(names) != expected or len(set(names)) != expected:
