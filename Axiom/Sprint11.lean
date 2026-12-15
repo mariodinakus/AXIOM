@@ -194,4 +194,82 @@ theorem twoState_error (a b x y : ℝ) :
   unfold twoState
   ring
 
+
+-- Orthogonal integer change of variables with squared scale 26.
+theorem sun_orthogonal_norm (x y z w : ℤ) :
+    (x+3*y+4*z)^2+(-3*x+y+4*w)^2+(-4*x+z-3*w)^2+
+      (-4*y+3*z+w)^2 = 26*(x^2+y^2+z^2+w^2) := by
+  ring
+
+theorem sun_inverse_norm (a b c d : ℤ) :
+    (a-3*b-4*c)^2+(3*a+b-4*d)^2+(4*a+c+3*d)^2+
+      (4*b-3*c+d)^2 = 26*(a^2+b^2+c^2+d^2) := by
+  ring
+
+theorem sun_inverse_linear (a b c d : ℤ) :
+    (a-3*b-4*c)+3*(3*a+b-4*d)+4*(4*a+c+3*d)=26*a := by
+  ring
+
+-- The near-maximal linear form forces nonnegativity in the three
+-- coordinates with nonzero coefficients; the fourth can change sign.
+theorem sun_positive_cap (x y z w n a : ℝ)
+    (hn : x^2+y^2+z^2+w^2=n)
+    (ha : x+3*y+4*z=a) (ha0 : 0 ≤ a)
+    (hcap : 25*n ≤ a^2) : 0 ≤ x ∧ 0 ≤ y ∧ 0 ≤ z := by
+  have hn0 : 0 ≤ n := by nlinarith [sq_nonneg x,sq_nonneg y,sq_nonneg z,sq_nonneg w]
+  have helper (s : ℝ) (hs : a < s) (hbound : s^2 ≤ 25*n) : False := by
+    have hh : 0 < (s-a)*(s+a) := mul_pos (sub_pos.mpr hs) (by linarith)
+    nlinarith only [hh,hbound,hcap]
+  refine ⟨?_,?_,?_⟩
+  · by_contra! hx
+    apply helper (3*y+4*z) (by linarith) 
+    nlinarith [sq_nonneg (4*y-3*z),sq_nonneg x,sq_nonneg w]
+  · by_contra! hy
+    apply helper (x+4*z) (by linarith)
+    nlinarith [sq_nonneg (4*x-z),sq_nonneg y,sq_nonneg w]
+  · by_contra! hz
+    apply helper (x+3*y) (by linarith)
+    nlinarith [sq_nonneg (3*x-y),sq_nonneg z,sq_nonneg w]
+
+-- Full finite-horizon variable-contraction inequality, not only two steps.
+theorem variable_contraction_product (x r : ℕ → ℝ) (D : ℝ)
+    (hr : ∀ t, 0 ≤ r t)
+    (hx : ∀ t, x (t+1) ≤ r t*x t+(1-r t)*D) (t : ℕ) :
+    x t ≤ D+(x 0-D)*(∏ j ∈ Finset.range t, r j) := by
+  induction t with
+  | zero => simp
+  | succ t ih =>
+    rw [Finset.prod_range_succ]
+    have h := mul_le_mul_of_nonneg_left ih (hr t)
+    calc
+      x (t+1) ≤ r t*x t+(1-r t)*D := hx t
+      _ ≤ r t*(D+(x 0-D)*(∏ j ∈ Finset.range t, r j))+(1-r t)*D := by linarith only [h]
+      _ = _ := by ring
+
+-- Two-step market stability: each two updates contract the maximum.
+theorem market_lag_two_step (a b x y z u R : ℝ)
+    (hR : 0 ≤ R) (hr : |a|+|b| ≤ R) (hR1 : R ≤ 1)
+    (hz : z=a*y-b*x) (hu : u=a*z-b*y) :
+    max |z| |u| ≤ R*max |x| |y| := by
+  let M := max |x| |y|
+  have hM : 0 ≤ M := (abs_nonneg x).trans (le_max_left _ _)
+  have bound (p q : ℝ) (hp : |p| ≤ M) (hq : |q| ≤ M) :
+      |a*q-b*p| ≤ R*M := by
+    calc
+      |a*q-b*p| ≤ |a*q|+|b*p| := abs_sub _ _
+      _ = |a|*|q|+|b|*|p| := by rw [abs_mul,abs_mul]
+      _ ≤ |a|*M+|b|*M := add_le_add
+        (mul_le_mul_of_nonneg_left hq (abs_nonneg a))
+        (mul_le_mul_of_nonneg_left hp (abs_nonneg b))
+      _ = (|a|+|b|)*M := by ring
+      _ ≤ R*M := mul_le_mul_of_nonneg_right hr hM
+  have hzb : |z| ≤ R*M := by
+    rw [hz]
+    exact bound x y (le_max_left _ _) (le_max_right _ _)
+  have hzM : |z| ≤ M := hzb.trans (by nlinarith [mul_le_mul_of_nonneg_right hR1 hM])
+  have hub : |u| ≤ R*M := by
+    rw [hu]
+    exact bound y z (le_max_right _ _) hzM
+  exact max_le hzb hub
+
 end Axiom.Sprint11
