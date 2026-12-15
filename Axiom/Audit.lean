@@ -1,3 +1,4 @@
+import Axiom.Sprint13
 import Axiom.Sprint11
 import Axiom.SerialChoice
 import Axiom.QuantumCases
@@ -180,3 +181,9 @@ import Axiom.Medicine
 #print axioms Axiom.Sprint11.sun_positive_cap
 #print axioms Axiom.Sprint11.variable_contraction_product
 #print axioms Axiom.Sprint11.market_lag_two_step
+#print axioms Axiom.Sprint13.inverse_mod13
+#print axioms Axiom.Sprint13.inverse_mod26
+#print axioms Axiom.Sprint13.efx_no_fixed_order_extension
+#print axioms Axiom.Sprint13.efx_complete_witness
+#print axioms Axiom.Sprint13.efx_partial_witness
+#print axioms Axiom.Sprint13.twoState_iterate
