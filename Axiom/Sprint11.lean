@@ -152,7 +152,7 @@ theorem variable_contraction_two (x y z D r s : ℝ)
   have h := mul_le_mul_of_nonneg_left h₁ hs
   calc
     z ≤ s*y+(1-s)*D := h₂
-    _ ≤ s*(r*x+(1-r)*D)+(1-s)*D := add_le_add_right h _
+    _ ≤ s*(r*x+(1-r)*D)+(1-s)*D := by linarith only [h]
     _ = D+s*r*(x-D) := by ring
 
 -- B04: invariant interval for a coordinate under aggregate competition.
