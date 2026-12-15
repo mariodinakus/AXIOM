@@ -1,3 +1,4 @@
+import Axiom.Sprint15
 import Axiom.Sprint14
 import Axiom.Sprint13
 import Axiom.Sprint11
@@ -195,3 +196,11 @@ import Axiom.Medicine
 #print axioms Axiom.Sprint14.quaternion_inverse_x
 #print axioms Axiom.Sprint14.quaternion_inverse_y
 #print axioms Axiom.Sprint14.quaternion_inverse_z
+#print axioms Axiom.Sprint15.balanced_even_prefix
+#print axioms Axiom.Sprint15.heavy_recipient_empty
+#print axioms Axiom.Sprint15.heavy_recourse_lower_bound
+#print axioms Axiom.Sprint15.heavy_recourse_attained
+#print axioms Axiom.Sprint15.recourse_four_prefix
+#print axioms Axiom.Sprint15.recourse_four_required
+#print axioms Axiom.Sprint15.recourse_four_attained
+#print axioms Axiom.Sprint15.five_pair_iff
