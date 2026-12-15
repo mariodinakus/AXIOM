@@ -257,8 +257,8 @@ theorem market_lag_two_step (a b x y z u R : ℝ)
       |a*q-b*p| ≤ R*M := by
     calc
       |a*q-b*p| ≤ |a*q|+|b*p| := abs_sub _ _
-      _ = |a|*|q|+|b|*|p| := by rw [abs_mul,abs_mul]
-      _ ≤ |a|*M+|b|*M := add_le_add
+      _ = |a| * |q|+|b| * |p| := by rw [abs_mul,abs_mul]
+      _ ≤ |a| * M+|b| * M := add_le_add
         (mul_le_mul_of_nonneg_left hq (abs_nonneg a))
         (mul_le_mul_of_nonneg_left hp (abs_nonneg b))
       _ = (|a|+|b|)*M := by ring
