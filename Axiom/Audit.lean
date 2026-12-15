@@ -174,3 +174,9 @@ import Axiom.Medicine
 #print axioms Axiom.Sprint11.twoState_fixed
 #print axioms Axiom.Sprint11.twoState_unique
 #print axioms Axiom.Sprint11.twoState_error
+#print axioms Axiom.Sprint11.sun_orthogonal_norm
+#print axioms Axiom.Sprint11.sun_inverse_norm
+#print axioms Axiom.Sprint11.sun_inverse_linear
+#print axioms Axiom.Sprint11.sun_positive_cap
+#print axioms Axiom.Sprint11.variable_contraction_product
+#print axioms Axiom.Sprint11.market_lag_two_step
