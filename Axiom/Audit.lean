@@ -1,3 +1,7 @@
+import Axiom.Sprint15
+import Axiom.Sprint14
+import Axiom.Sprint13
+import Axiom.Sprint11
 import Axiom.SerialChoice
 import Axiom.QuantumCases
 import Axiom.SunSquares
@@ -155,3 +159,48 @@ import Axiom.Medicine
 #print axioms Axiom.Economics.serial_choice
 #print axioms Axiom.Economics.efx_one_extra
 #print axioms Axiom.Economics.efx_up_to_one_extra
+#print axioms Axiom.Sprint11.smooth8_one
+#print axioms Axiom.Sprint11.smooth8_two
+#print axioms Axiom.Sprint11.localQ_shift_y
+#print axioms Axiom.Sprint11.localQ_shift_z
+#print axioms Axiom.Sprint11.localQ_shift_w
+#print axioms Axiom.Sprint11.pascal_middle_index
+#print axioms Axiom.Sprint11.append_slack_iff
+#print axioms Axiom.Sprint11.array_pair_01
+#print axioms Axiom.Sprint11.array_pair_02
+#print axioms Axiom.Sprint11.array_pair_03
+#print axioms Axiom.Sprint11.array_pair_12
+#print axioms Axiom.Sprint11.array_pair_13
+#print axioms Axiom.Sprint11.array_pair_23
+#print axioms Axiom.Sprint11.variable_contraction_two
+#print axioms Axiom.Sprint11.pressure_box
+#print axioms Axiom.Sprint11.twoState_fixed
+#print axioms Axiom.Sprint11.twoState_unique
+#print axioms Axiom.Sprint11.twoState_error
+#print axioms Axiom.Sprint11.sun_orthogonal_norm
+#print axioms Axiom.Sprint11.sun_inverse_norm
+#print axioms Axiom.Sprint11.sun_inverse_linear
+#print axioms Axiom.Sprint11.sun_positive_cap
+#print axioms Axiom.Sprint11.variable_contraction_product
+#print axioms Axiom.Sprint11.market_lag_two_step
+#print axioms Axiom.Sprint13.inverse_mod13
+#print axioms Axiom.Sprint13.inverse_mod26
+#print axioms Axiom.Sprint13.efx_no_fixed_order_extension
+#print axioms Axiom.Sprint13.efx_complete_witness
+#print axioms Axiom.Sprint13.efx_partial_witness
+#print axioms Axiom.Sprint13.twoState_iterate
+#print axioms Axiom.Sprint14.efx_two_recourse_partial
+#print axioms Axiom.Sprint14.efx_two_recourse_required
+#print axioms Axiom.Sprint14.efx_two_recourse_attained
+#print axioms Axiom.Sprint14.quaternion_rotation_norm
+#print axioms Axiom.Sprint14.quaternion_inverse_x
+#print axioms Axiom.Sprint14.quaternion_inverse_y
+#print axioms Axiom.Sprint14.quaternion_inverse_z
+#print axioms Axiom.Sprint15.balanced_even_prefix
+#print axioms Axiom.Sprint15.heavy_recipient_empty
+#print axioms Axiom.Sprint15.heavy_recourse_lower_bound
+#print axioms Axiom.Sprint15.heavy_recourse_attained
+#print axioms Axiom.Sprint15.recourse_four_prefix
+#print axioms Axiom.Sprint15.recourse_four_required
+#print axioms Axiom.Sprint15.recourse_four_attained
+#print axioms Axiom.Sprint15.five_pair_iff
